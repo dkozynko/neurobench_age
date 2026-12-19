@@ -1,0 +1,1101 @@
+{
+  "project_date": "2026-12-19",
+  "search_date_utc": "2026-12-19",
+  "coverage": "Окрема перевірка новизни вже оціненого пілота. Без нижньої межі дати. Цільове оновлення від 2026-11-23 до дня пошуку включно, фактична повнота індексування невідома. Дата пошуку не є кінцевою датою повного покриття.",
+  "claim": "За незмінної цілі H, центрованої за H, чи є при прогнозуванні з трьох електродів порядок ризиків C<B<A у F та B<C<A у X, де B додає виміряну четверту позицію, а C — повний CAR? Чи зберігається порядок після заміни CAR64 на середнє H без обох четвірок?",
+  "prior": {
+    "log": "resting_eeg_topic_search_20261123_search_log.json",
+    "report": "resting_eeg_topic_search_20261123_uk.md",
+    "scope": "Ширший пошук 23.11 описував ризик CAR, Yoo, Zhou, RESIT, FAVC і DSF. Це перший окремий журнал для A/B/C. Попередньої повної синхронізації за всіма джерелами для цієї гіпотези не встановлено.",
+    "update": "Повторно перевірено Yoo, Zhou й посилання. Для CC-DAN звірено v1 і v2. Враховано грудневі Han, Lee, журнальну версію Yoo та листопадове обговорення DSF. Сама чутливість реконструкції до доступу через референс не є обґрунтованою заявкою на новизну."
+  },
+  "sources": {
+    "execution": "Початкові c1, a1 та w1 виконано паралельно. Продовження по назвах, версіях, суміжній ЕКГ й графу цитування. Пошукові записи можуть повторюватись і не є кількістю прочитаних статей.",
+    "consensus": {
+      "method": "search, потім fetch за id для використаних результатів. Числа rank локальні для кожного запиту. Факти про методи перевірено окремо за текстами, де вказано.",
+      "queries": [
+        {
+          "key": "c1",
+          "query": "Does common average referencing before channel reduction leak information in EEG channel reconstruction or spatial super-resolution from sparse electrodes? papers:50",
+          "returned": 50,
+          "fetched": []
+        },
+        {
+          "key": "c2",
+          "query": "EEG channel completion imputation observed-set average reference hidden electrodes leakage effect of reference on interpolation RESIT CC-DAN EEG reconstruction papers:50",
+          "returned": 50,
+          "fetched": [
+            {
+              "rank": 1,
+              "id": "w:f8eef6d6-389c-4ddd-8ab2-935e2d7af152",
+              "title": "Coordinate-conditioned detector-atom network for montage-agnostic EEG channel completion: zero-shot transfer and a regime map",
+              "url": "https://consensus.app/papers/higashi-coordinateconditioned-detectoratom-network-for/w:f8eef6d6-389c-4ddd-8ab2-935e2d7af152/?utm_source=chatgpt",
+              "cited_by_reported": "0"
+            },
+            {
+              "rank": 2,
+              "id": "w:2031bdaa-6225-4673-a91c-dcb6b95ee875",
+              "title": "Reference Electrode Standardization Interpolation Technique (RESIT): A Novel Interpolation Method for Scalp EEG",
+              "url": "https://consensus.app/papers/dong-zhao-reference-electrode-standardization-interpolation/w:2031bdaa-6225-4673-a91c-dcb6b95ee875/?utm_source=chatgpt",
+              "cited_by_reported": "58"
+            },
+            {
+              "rank": 3,
+              "id": "w:ac8fa133-6fa5-481a-b183-2f09c0350584",
+              "title": "ZUNA: Flexible EEG Superresolution with Position-Aware Diffusion Autoencoders",
+              "url": "https://consensus.app/papers/warner-mago-zuna-flexible-eeg-superresolution-with/w:ac8fa133-6fa5-481a-b183-2f09c0350584/?utm_source=chatgpt",
+              "cited_by_reported": "5"
+            },
+            {
+              "rank": 7,
+              "id": "w:eb6d580d-efd0-4664-907b-9e38d6e41681",
+              "title": "The Statistics of EEG Unipolar References: Derivations and Properties",
+              "url": "https://consensus.app/papers/hu-yao-the-statistics-of-eeg-unipolar-references/w:eb6d580d-efd0-4664-907b-9e38d6e41681/?utm_source=chatgpt",
+              "cited_by_reported": "49"
+            },
+            {
+              "rank": 10,
+              "id": "w:b643aab1-43d0-4c7e-aefb-3f318546b954",
+              "title": "Virtual EEG-electrodes: Convolutional neural networks as a method for upsampling or restoring channels",
+              "url": "https://consensus.app/papers/svantesson-olausson-virtual-eegelectrodes-convolutional-neural/w:b643aab1-43d0-4c7e-aefb-3f318546b954/?utm_source=chatgpt",
+              "cited_by_reported": "48"
+            },
+            {
+              "rank": 13,
+              "id": "w:1e74a853-c3f2-4a75-93ca-3aa4eff5296a",
+              "title": "Assigning channel weights using an attention mechanism: an EEG interpolation algorithm",
+              "url": "https://consensus.app/papers/liu-wang-assigning-channel-weights-using-an-attention/w:1e74a853-c3f2-4a75-93ca-3aa4eff5296a/?utm_source=chatgpt",
+              "cited_by_reported": "24"
+            },
+            {
+              "rank": 17,
+              "id": "w:84c2a2a1-0585-4121-93d5-841208a9279e",
+              "title": "Reconstruction of EEG from limited channel acquisition using estimated signal correlation",
+              "url": "https://consensus.app/papers/ramakrishnan-satyanarayana-reconstruction-of-eeg-from-limited-channel/w:84c2a2a1-0585-4121-93d5-841208a9279e/?utm_source=chatgpt",
+              "cited_by_reported": "34"
+            },
+            {
+              "rank": 18,
+              "id": "w:5e60df6f-8f8a-4fae-bd73-9d51bf5151bd",
+              "title": "Virtual EEG channel inference from four frontal electrodes for wearable EEG augmentation",
+              "url": "https://consensus.app/papers/xiao-virtual-eeg-channel-inference-from-four-frontal/w:5e60df6f-8f8a-4fae-bd73-9d51bf5151bd/?utm_source=chatgpt",
+              "cited_by_reported": "0"
+            }
+          ]
+        },
+        {
+          "key": "c3",
+          "query": "Reference Coordinates Output Perturbations Information Loss in EEG Decoding rest-to-task transfer sparse-to-full reconstruction CROSS EEG montage common average referencing year:2026-2026 papers:50",
+          "returned": 50,
+          "fetched": [
+            {
+              "rank": 1,
+              "id": "w:a23106ba-d8fd-42f3-ae79-5bd20a0f8872",
+              "title": "Reference Coordinates, Output Perturbations, and Information Loss in EEG Decoding",
+              "url": "https://consensus.app/papers/zhou-fu-reference-coordinates-output-perturbations-and/w:a23106ba-d8fd-42f3-ae79-5bd20a0f8872/?utm_source=chatgpt",
+              "cited_by_reported": "0"
+            },
+            {
+              "rank": 3,
+              "id": "w:7e62c607-366a-48fd-ac36-4082a6bd813d",
+              "title": "Rest-to-task transfer of sparse-to-full EEG reconstruction for cognitive-load decoding",
+              "url": "https://consensus.app/papers/yoo-jang-resttotask-transfer-of-sparsetofull-eeg/w:7e62c607-366a-48fd-ac36-4082a6bd813d/?utm_source=chatgpt",
+              "cited_by_reported": "0"
+            }
+          ]
+        },
+        {
+          "key": "c4",
+          "query": "How does average EEG reference before hiding channels distort reconstruction risk against a real fourth electrode in 3 to 4 channel frontal or distributed montages? date:2026-11-2026-12 papers:50",
+          "returned": 50,
+          "fetched": [
+            {
+              "rank": 1,
+              "id": "w:2e6d54f8-77b9-45ff-8b78-9ca2ae126c2f",
+              "title": "Adaptation and evaluation of virtual EEG electrodes for low-channel EEG-based BCI in major depressive disorder",
+              "url": "https://consensus.app/papers/han-jang-adaptation-and-evaluation-of-virtual-eeg/w:2e6d54f8-77b9-45ff-8b78-9ca2ae126c2f/?utm_source=chatgpt",
+              "cited_by_reported": "0"
+            },
+            {
+              "rank": 3,
+              "id": "w:49a4a707-03ac-4ca3-a857-8bd3aa399fe9",
+              "title": "Beyond Reconstruction Error: Evaluating Missing-Channel EEG Recovery by Prediction Preservation in Brain-Computer Interfaces",
+              "url": "https://consensus.app/papers/lee-kang-beyond-reconstruction-error-evaluating/w:49a4a707-03ac-4ca3-a857-8bd3aa399fe9/?utm_source=chatgpt",
+              "cited_by_reported": "0"
+            }
+          ]
+        },
+        {
+          "key": "c5",
+          "query": "Rethinking EEG Spatial Super-Resolution as Dynamic State Decomposition and Filtering 16 visible electrodes average reference all electrodes",
+          "returned": 10,
+          "fetched": [
+            {
+              "rank": 1,
+              "id": "w:5dab0aa6-1bc0-4bac-a31c-fd6c52f3bb19",
+              "title": "Rethinking EEG Spatial Super-Resolution as Dynamic State Decomposition and Filtering",
+              "url": "https://consensus.app/papers/liu-zhou-rethinking-eeg-spatial-superresolution-as-dynamic/w:5dab0aa6-1bc0-4bac-a31c-fd6c52f3bb19/?utm_source=chatgpt",
+              "cited_by_reported": "0"
+            }
+          ]
+        },
+        {
+          "key": "c6",
+          "query": "RIGS-EEG Does Reference-Invariant Graph-Spectral Reconstruction Improve Missing EEG Channel Recovery?",
+          "returned": 10,
+          "fetched": []
+        }
+      ]
+    },
+    "arxiv": {
+      "method": "web.literature_search_query. matched_records — унікальні arXiv-ідентифікатори у фрагментах видачі на запит. Фрагменти переказані пошуковиком. Для основних робіт звірено первинний HTML і дати arXiv.",
+      "queries": [
+        {
+          "key": "a1",
+          "queries": [
+            "EEG spatial super resolution missing channel reconstruction common average referencing before channel selection leakage",
+            "EEG channel imputation interpolation re-referencing low density montage"
+          ],
+          "matched_records": [
+            "2605.14698",
+            "2609.36609",
+            "2611.27970",
+            "2303.06376",
+            "2604.02362",
+            "2602.18478",
+            "2004.04107",
+            "2512.13717",
+            "2608.17620",
+            "2408.08065",
+            "2510.10733",
+            "2606.26506",
+            "2611.31194",
+            "2609.30582",
+            "2609.22092",
+            "2612.23663",
+            "2410.11339",
+            "2611.22752",
+            "2606.03998",
+            "2103.13862"
+          ]
+        },
+        {
+          "key": "a2",
+          "queries": [
+            "\"observed-set\" \"reference\" EEG completion hidden channel leakage CAR input all electrodes",
+            "\"reference leakage\" EEG reconstruction channel selection re-reference electrodes missing superresolution information loss common average",
+            "EEG imputation missing electrodes reference coordinates projection full montage reference recovery missing channels"
+          ],
+          "matched_records": [
+            "2609.30582",
+            "2602.02238",
+            "2602.18478",
+            "2607.29007",
+            "2601.17883",
+            "2610.35246",
+            "2612.24876",
+            "2612.23663",
+            "2607.03844",
+            "2611.22752",
+            "2610.20942",
+            "2309.16746",
+            "2606.26506",
+            "2607.27308"
+          ]
+        },
+        {
+          "key": "a3",
+          "queries": [
+            "\"reference\" \"leakage\" EEG electrode subsampling electrode selection before masking common average channels observed montage electrode mask pooling test",
+            "\"Reference Coordinates, Output Perturbations\" \"reference\" decoders appendix electrode masks rank matched reference EEG",
+            "\"EEG\" imputation offset all channels average target EEG electrode leakage unseen channels channel dropout electrode reference montage all electrodes CAR"
+          ],
+          "matched_records": [
+            "2611.22752",
+            "2609.30582",
+            "2610.35246",
+            "2606.11415",
+            "2607.06629",
+            "2611.17031",
+            "2610.23620",
+            "2612.24876",
+            "2510.21585",
+            "2611.28856"
+          ]
+        },
+        {
+          "key": "a4",
+          "queries": [
+            "\"Beyond Reconstruction Error\" \"hidden\" \"ZUNA\" reference hidden dependence normalization audit Lee channel observed-only",
+            "EEG sparse montage reconstruction masking reference leakage \"reference\" \"observed-only\" \"channels\" \"virtual EEG\" FAVC-Net EEG electrode selection 2026 December"
+          ],
+          "matched_records": [
+            "2612.12584",
+            "2606.11415",
+            "2609.30582",
+            "2602.18478",
+            "2608.26998",
+            "2612.23663",
+            "2406.15269",
+            "2210.06290",
+            "2609.04007",
+            "2607.27308"
+          ]
+        },
+        {
+          "key": "a5",
+          "queries": [
+            "\"Rethinking EEG Spatial Super-Resolution\" all electrode reference visible electrode only referencing electrodes hidden leakage 16 EEG",
+            "\"hidden-electrode\" \"average reference\" EEG spatial super-resolution sparse montage affected \"visible\" methods DSF target"
+          ],
+          "matched_records": [
+            "2610.24528",
+            "2609.30582",
+            "2602.17011",
+            "2105.12916"
+          ]
+        },
+        {
+          "key": "a6",
+          "queries": [
+            "RIGS-EEG: Does Reference-Invariant Graph-Spectral Reconstruction Improve Missing EEG Channel Recovery?"
+          ],
+          "matched_records": [
+            "2509.02746",
+            "2606.03998",
+            "2408.07083",
+            "2612.12584",
+            "2612.23663",
+            "2510.26756",
+            "2407.20250",
+            "2311.07868",
+            "2611.22752",
+            "2609.39413"
+          ]
+        }
+      ]
+    },
+    "web": {
+      "method": "web.search_query. Читання за URL із видачі, первинні HTML, архіви й метадані також через curl.",
+      "queries": [
+        {
+          "key": "w1",
+          "queries": [
+            "EEG \"average reference\" \"leakage\" sparse reconstruction channel selection full montage referencing data leakage",
+            "EEG \"reference\" \"channel reconstruction\" average re-referencing sparse electrodes selection information leakage super resolution",
+            "EEG sparse montage \"re-referencing\" \"super-resolution\" before channel selection reference electrode information leak"
+          ]
+        },
+        {
+          "key": "w2",
+          "queries": [
+            "\"reference leakage\" EEG super resolution EEG reconstruction montage observed channels",
+            "\"observed-set\" \"reference\" EEG channel completion leakage \"CC-DAN\" \"CAR\"",
+            "\"reconstruction\" EEG \"average reference\" hidden channels \"leakage\" unobserved subset contamination reconstruction sparse references"
+          ]
+        },
+        {
+          "key": "w3",
+          "queries": [
+            "EEG channel \"interpolation\" effect of reference choice electrode reference choice \"average\" RESIT signal recovery electrode interpolation comparison reference",
+            "\"reference\" \"channel\" sparse EEG reconstruction few electrode configuration common average reference measured electrode reference channel reduction \"MUSE\" CROSS",
+            "\"EEG\" \"reconstruction\" few electrodes effect of \"reference\" \"limited channel acquisition\" montage sparse"
+          ]
+        },
+        {
+          "key": "w4",
+          "queries": [
+            "\"Virtual EEG channel inference from four frontal electrodes\" \"reference\" EEG average",
+            "\"Reference Coordinates, Output Perturbations\" \"EEG\" decoding rank electrode arxiv site:arxiv.org",
+            "\"Rest-to-task transfer of sparse-to-full\" supplementary materials EEG reference site:iopscience.iop.org"
+          ]
+        },
+        {
+          "key": "w5",
+          "queries": [
+            "before masking information leakage \"average reference\" EEG imputation channels unseen electrodes hidden channels \"common average\"",
+            "\"channel selection\" \"common average reference\" EEG \"information leakage\" \"channels\" all electrodes leakage BCI",
+            "\"information leakage\" \"lead reconstruction\" ECG Wilson central terminal sparse leads aggregated unmeasured leads limb leads reconstruction"
+          ]
+        },
+        {
+          "key": "w6",
+          "queries": [
+            "\"Virtual EEG channel inference from four frontal electrodes\" Xiao doi FAVC-Net supplementary EEG",
+            "\"FAVC-Net\" reference scheme \"electrodes\" \"frontal\" training EEG \"reference\""
+          ]
+        },
+        {
+          "key": "w7",
+          "queries": [
+            "\"Wilson central terminal\" \"reconstruction\" reference 12 lead ECG reconstruction \"limb\" precordial reference error different independent leads smartwatch reference reconstruction"
+          ]
+        },
+        {
+          "key": "w8",
+          "queries": [
+            "\"Reference Coordinates, Output Perturbations, and Information Loss\" cited by electrode EEG",
+            "\"Coordinate-conditioned detector-atom\" \"Higashi\" EEG cited by reference CC-DAN EEG eeg-channel completion Higashi arxiv citations",
+            "\"Rest-to-task transfer of sparse-to-full\" \"Cited by\" EEG reconstruction common reference EEG \"configuration\""
+          ]
+        },
+        {
+          "key": "w9",
+          "queries": [
+            "\"10.3389/fnins.2023.1251677\" EEG reference EEG reconstruction",
+            "\"Virtual EEG channel inference from four frontal electrodes\" \"cited\" references wearable EEG augmentation",
+            "\"10.1007/s10548-021-00844-2\" EEG reference interpolation RESIT 2026 citation reference reconstruction interpolation"
+          ]
+        },
+        {
+          "key": "w10",
+          "queries": [
+            "\"Virtual EEG-electrodes\" Svantesson 2021 average of reference electrodes common EEG F3 F4 P3 P4 recovery",
+            "\"Assigning channel weights using an attention mechanism\" \"reference\" EEG average reconstruction interpolation cited data",
+            "\"EEG\" interpolation channel \"performs\" \"average reference\" hidden masking data leakage CAR interpolation EEG \"bad channels\" data leakage"
+          ]
+        },
+        {
+          "key": "w11",
+          "queries": [
+            "\"EEG\" \"channel\" \"leakage\" \"common average\" \"reconstruction\" \"electrodes\" full montage reference OR \"all channels\" reference or \"observed\" after:2026-11-22",
+            "\"EEG\" \"reference\" \"observed channels\" \"super-resolution\" referencing sparse EEG reconstruction after:2026-11-22"
+          ]
+        },
+        {
+          "key": "w12",
+          "queries": [
+            "\"Adaptation and evaluation of virtual EEG electrodes\" \"reference\" average CAR reference AND \"CROSS\" Han EEG MDD",
+            "\"10.3389/fbioe.2026.1938312\" cited by virtual EEG electrodes \"reference\" full",
+            "\"Virtual EEG-electrodes\" \"reference\" \"Svantesson\" \"all\" EEG reference EEG common average reference F3 F4 P3 P4 4 electrodes "
+          ]
+        },
+        {
+          "key": "w13",
+          "queries": [
+            "\"Adaptation and evaluation of virtual EEG electrodes\" \"Han\" \"Cited by\" 1938312 supplementary table S1",
+            "\"10.3389/fbioe.2026.1938312\" supplementary materials figshare table S1 data",
+            "\"Rest-to-task transfer\" \"EEG\" received accepted date December 11 Yoo et al. \"2026\" J Neural Engineering accepted"
+          ]
+        },
+        {
+          "key": "w14",
+          "queries": [
+            "\"FBIOE-14-1938312\" \"DataSheet1\" \"figshare\" EEG",
+            "\"10.3389/fbioe.2026.1938312.s001\" Han",
+            "\"When Does Spatiotemporal Graph Smoothing Improve\" EEG channel reconstruction reference average EEG masked channels leakage",
+            "\"reference\" \"Svantesson\" \"Virtual EEG-electrodes\" average reference synthesis full montage 4 available channels 2021"
+          ]
+        },
+        {
+          "key": "w15",
+          "queries": [
+            "\"Beyond Reconstruction Error\" \"Jiwoon Lee\" \"ZUNA\" \"audit\" references cited observed-only real BCI",
+            "\"hidden\" EEG \"observed-only\" average reference \"mask\" ZUNA leakage EEG reconstruction channels",
+            "\"Spherical Splines and Average Referencing in Scalp Electroencephalography\" channels measurement common average interpolation montage"
+          ]
+        },
+        {
+          "key": "w16",
+          "queries": [
+            "\"Xiao\" \"Virtual EEG channel inference\" FAVC-Net arxiv 2605.29263 replacement version references preprocessing",
+            "\"Svantesson\" \"Virtual EEG-electrodes\" 109126 \".pdf\" average referenced common EEG input channels all average before reconstruction"
+          ]
+        },
+        {
+          "key": "w17",
+          "queries": [
+            "\"When Does Spatiotemporal Graph Smoothing\" \"reference\" EEG preprocessing \"paired\" reconstruction",
+            "\"Rethinking EEG Spatial Super-Resolution\" averages masking Q2 leakage reference CAR channels",
+            "\"Adaptation and evaluation of virtual EEG electrodes\" references \"target-independent\" hidden EEG reference aggregate 4 channels"
+          ]
+        },
+        {
+          "key": "w18",
+          "queries": [
+            "\"Lee\" \"Beyond Reconstruction Error: Evaluating Missing-Channel EEG Recovery by Prediction Preservation in Brain-Computer Interfaces\" \"cited\"",
+            "\"observed-only\" \"reference\" \"EEG\" \"ZUNA\" \"leakage\" 2026 \"reconstruction\"",
+            "\"reference\" \"Svantesson\" \"Virtual EEG-electrodes\" channel \"average reference\" EEG reconstruction EEG common reference correlation input signals average"
+          ]
+        },
+        {
+          "key": "w19",
+          "queries": [
+            "\"Rethinking EEG Spatial Super-Resolution as Dynamic State Decomposition and Filtering\" \"visible-electrode\" \"reference\" \"cited\"",
+            "\"hidden-electrode signals\" \"DSF\" \"visible electrodes\" reference EEG reconstruction preprocessed all electrodes benchmark",
+            "\"EEG\" \"visible-only referencing\" random sparse average reference hidden electrodes channel leakage supervision 16 electrode EEG"
+          ]
+        },
+        {
+          "key": "w20",
+          "queries": [
+            "\"RIGS-EEG\" \"Reference-Invariant\" EEG channel reconstruction graph hidden channels \"reference\" EEG average leakage",
+            "\"Reference-Invariant Graph-Spectral Reconstruction\" \"OpenReview\" EEG interpolation channels leakage"
+          ]
+        }
+      ]
+    }
+  },
+  "citations": {
+    "consensus": {
+      "attempted": [
+        "get_references",
+        "get_citations"
+      ],
+      "batch": {
+        "paper_ids": [
+          "w:f8eef6d6-389c-4ddd-8ab2-935e2d7af152",
+          "w:a23106ba-d8fd-42f3-ae79-5bd20a0f8872",
+          "w:7e62c607-366a-48fd-ac36-4082a6bd813d",
+          "w:2031bdaa-6225-4673-a91c-dcb6b95ee875",
+          "w:5e60df6f-8f8a-4fae-bd73-9d51bf5151bd",
+          "w:1e74a853-c3f2-4a75-93ca-3aa4eff5296a",
+          "w:b643aab1-43d0-4c7e-aefb-3f318546b954",
+          "w:eb6d580d-efd0-4664-907b-9e38d6e41681"
+        ],
+        "sort": "recency_weighted",
+        "page_size": 20,
+        "page": 0
+      },
+      "outcome": "Обидві пакетні операції недоступні за поточним тарифом. Пізніші знахідки перевірено безпосередньо в OpenAlex."
+    },
+    "openalex": {
+      "method": "Зведення за DOI, ідентифікаторами робіт та розв'язаними посиланнями. Бібліографія в тексті має перевагу перед графом. Перші вісім записів перевірено разом, Lee і DSF додано з наступних переходів. Для першого пакета OpenAlex повернув 111 різних цитуючих робіт. Показник cited_by_count може відрізнятися від фактичного числа ребер у видачі. Нуль означає тільки відсутність індексованих цитувань у цьому зрізі. У графі може бракувати дискусій, неопублікованих текстів та посилань на інші версії.",
+      "seed_requests": [
+        "https://api.openalex.org/works?filter=doi:10.48550/arXiv.2609.30582%7C10.48550/arXiv.2611.22752%7C10.1088/1741-2552/aec3d8%7C10.3389/fbioe.2026.1938312%7C10.3389/fnins.2023.1251677%7C10.1088/1361-6579/aeba34%7C10.1007/s10548-021-00844-2%7C10.1016/j.jneumeth.2021.109126&select=id,doi,title,publication_date,cited_by_count,referenced_works",
+        "https://api.openalex.org/works/https://doi.org/10.48550/arXiv.2612.12584?select=id,doi,title,publication_date,cited_by_count,referenced_works",
+        "https://api.openalex.org/works/https://doi.org/10.48550/arXiv.2610.24528?select=id,doi,title,publication_date,cited_by_count,referenced_works"
+      ],
+      "backward": "https://api.openalex.org/works?filter=openalex_id:<ідентифікатори з referenced_works, розділені %7C>&select=id,doi,title&per_page=100",
+      "backward_batch_sizes": [
+        85,
+        85,
+        85,
+        3,
+        44
+      ],
+      "forward_requests": [
+        "https://api.openalex.org/works?filter=cites:W3157518718%7CW3134896108%7CW4386926910%7CW7162777718%7CW7214650030%7CW7235858725%7CW7235876336%7CW7250373933&select=id,doi,title,publication_date,referenced_works&per_page=200&sort=publication_date:desc",
+        "https://api.openalex.org/works?filter=cites:W7248879646&select=id,doi,title,publication_date&per_page=100",
+        "https://api.openalex.org/works?filter=cites:W7223033836&select=id,doi,title,publication_date&per_page=100"
+      ],
+      "trails": [
+        {
+          "seed": "Dong, RESIT",
+          "id": "W3157518718",
+          "doi": "https://doi.org/10.1007/s10548-021-00844-2",
+          "refs_indexed": 30,
+          "refs_titles_resolved": 30,
+          "unresolved_references": [],
+          "selected_backward_links": [
+            "https://doi.org/10.1088/0967-3334/22/4/305"
+          ],
+          "forward_index_count": 58,
+          "forward_edges_returned": 57,
+          "selected_forward_links": [
+            "https://doi.org/10.48550/arxiv.2612.12584",
+            "https://doi.org/10.48550/arxiv.2611.22752",
+            "https://doi.org/10.1109/jbhi.2024.3498916",
+            "https://doi.org/10.3389/fnins.2023.1251677"
+          ]
+        },
+        {
+          "seed": "Svantesson",
+          "id": "W3134896108",
+          "doi": "https://doi.org/10.1016/j.jneumeth.2021.109126",
+          "refs_indexed": 53,
+          "refs_titles_resolved": 51,
+          "unresolved_references": [
+            "https://openalex.org/W7097474599",
+            "https://openalex.org/W7099483918"
+          ],
+          "selected_backward_links": [
+            "https://doi.org/10.3390/s19235317"
+          ],
+          "forward_index_count": 49,
+          "forward_edges_returned": 48,
+          "selected_forward_links": [
+            "https://doi.org/10.48550/arxiv.2612.23663",
+            "https://doi.org/10.3389/fbioe.2026.1938312",
+            "https://doi.org/10.48550/arxiv.2612.12584",
+            "https://doi.org/10.1088/1741-2552/aec3d8",
+            "https://doi.org/10.1088/1361-6579/aeba34",
+            "https://doi.org/10.48550/arxiv.2609.30582",
+            "https://doi.org/10.2139/ssrn.7268503",
+            "https://doi.org/10.3389/fnins.2023.1251677"
+          ]
+        },
+        {
+          "seed": "Liu, AMACW",
+          "id": "W4386926910",
+          "doi": "https://doi.org/10.3389/fnins.2023.1251677",
+          "refs_indexed": 47,
+          "refs_titles_resolved": 47,
+          "unresolved_references": [],
+          "selected_backward_links": [
+            "https://doi.org/10.1007/s10548-021-00844-2",
+            "https://doi.org/10.1016/j.jneumeth.2021.109126"
+          ],
+          "forward_index_count": 24,
+          "forward_edges_returned": 23,
+          "selected_forward_links": [
+            "https://doi.org/10.48550/arxiv.2612.12584",
+            "https://doi.org/10.1088/1741-2552/aec3d8",
+            "https://doi.org/10.1088/1361-6579/aeba34",
+            "https://doi.org/10.2139/ssrn.7268503"
+          ]
+        },
+        {
+          "seed": "Xiao",
+          "id": "W7162777718",
+          "doi": "https://doi.org/10.1088/1361-6579/aeba34",
+          "refs_indexed": 34,
+          "refs_titles_resolved": 34,
+          "unresolved_references": [],
+          "selected_backward_links": [
+            "https://doi.org/10.3390/s19235317",
+            "https://doi.org/10.1016/j.jneumeth.2021.109126",
+            "https://doi.org/10.3389/fnins.2023.1251677"
+          ],
+          "forward_index_count": 0,
+          "forward_edges_returned": 0,
+          "selected_forward_links": []
+        },
+        {
+          "seed": "Higashi",
+          "id": "W7214650030",
+          "doi": "https://doi.org/10.48550/arxiv.2609.30582",
+          "refs_indexed": 24,
+          "refs_titles_resolved": 23,
+          "unresolved_references": [
+            "https://openalex.org/W7101945305"
+          ],
+          "selected_backward_links": [
+            "https://doi.org/10.3390/s19235317",
+            "https://doi.org/10.48550/arxiv.2602.17011",
+            "https://doi.org/10.1016/j.jneumeth.2021.109126"
+          ],
+          "forward_index_count": 0,
+          "forward_edges_returned": 0,
+          "selected_forward_links": []
+        },
+        {
+          "seed": "Zhou",
+          "id": "W7235858725",
+          "doi": "https://doi.org/10.48550/arxiv.2611.22752",
+          "refs_indexed": 19,
+          "refs_titles_resolved": 18,
+          "unresolved_references": [
+            "https://openalex.org/W7101945305"
+          ],
+          "selected_backward_links": [
+            "https://doi.org/10.1088/0967-3334/22/4/305",
+            "https://doi.org/10.1007/s10548-021-00844-2",
+            "https://doi.org/10.1007/s10548-019-00706-y"
+          ],
+          "forward_index_count": 0,
+          "forward_edges_returned": 0,
+          "selected_forward_links": []
+        },
+        {
+          "seed": "Yoo",
+          "id": "W7235876336",
+          "doi": "https://doi.org/10.1088/1741-2552/aec3d8",
+          "refs_indexed": 63,
+          "refs_titles_resolved": 63,
+          "unresolved_references": [],
+          "selected_backward_links": [
+            "https://doi.org/10.3390/s19235317",
+            "https://doi.org/10.1016/j.jneumeth.2021.109126",
+            "https://doi.org/10.1007/s10548-019-00706-y",
+            "https://doi.org/10.3389/fnins.2023.1251677"
+          ],
+          "forward_index_count": 0,
+          "forward_edges_returned": 0,
+          "selected_forward_links": []
+        },
+        {
+          "seed": "Han",
+          "id": "W7250373933",
+          "doi": "https://doi.org/10.3389/fbioe.2026.1938312",
+          "refs_indexed": 41,
+          "refs_titles_resolved": 41,
+          "unresolved_references": [],
+          "selected_backward_links": [
+            "https://doi.org/10.3390/s19235317",
+            "https://doi.org/10.1016/j.jneumeth.2021.109126",
+            "https://doi.org/10.1007/s10548-006-0011-0"
+          ],
+          "forward_index_count": 0,
+          "forward_edges_returned": 0,
+          "selected_forward_links": []
+        },
+        {
+          "seed": "Lee",
+          "id": "W7248879646",
+          "doi": "https://doi.org/10.48550/arxiv.2612.12584",
+          "refs_indexed": 49,
+          "refs_titles_resolved": 48,
+          "unresolved_references": [
+            "https://openalex.org/W6941207236"
+          ],
+          "selected_backward_links": [
+            "https://doi.org/10.3390/s19235317",
+            "https://doi.org/10.1007/s10548-021-00844-2",
+            "https://doi.org/10.1016/j.jneumeth.2021.109126",
+            "https://doi.org/10.3389/fnins.2023.1251677",
+            "https://doi.org/10.1007/s10548-006-0011-0",
+            "https://doi.org/10.3389/fninf.2015.00016",
+            "https://doi.org/10.48550/arxiv.2602.18478",
+            "https://doi.org/10.48550/arxiv.2607.27308"
+          ],
+          "forward_index_count": 0,
+          "forward_edges_returned": 0,
+          "selected_forward_links": []
+        },
+        {
+          "seed": "Liu, DSF",
+          "id": "W7223033836",
+          "doi": "https://doi.org/10.48550/arxiv.2610.24528",
+          "refs_indexed": 17,
+          "refs_titles_resolved": 17,
+          "unresolved_references": [],
+          "selected_backward_links": [
+            "https://doi.org/10.48550/arxiv.2602.17011"
+          ],
+          "forward_index_count": 0,
+          "forward_edges_returned": 0,
+          "selected_forward_links": []
+        }
+      ]
+    }
+  },
+  "primary": [
+    {
+      "title": "Adaptation and evaluation of virtual EEG electrodes for low-channel EEG-based BCI in major depressive disorder",
+      "doi": "https://doi.org/10.3389/fbioe.2026.1938312",
+      "consensus": "c4[1]",
+      "url": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2026.1938312/full",
+      "version": "Журнальна стаття, 11.12.2026",
+      "access": "Повний HTML доступний, прочитано цільові розділи та результати",
+      "read": "§§2.1, 2.3–2.8, рис. 1, §§3.1–3.5, табл. 7, §4.3. Перевірено CAR21 до вибору 4, цільове SD при відновленні масштабу тесту, 57 людей і 5 фолдів.",
+      "supplement": "Прочитано Data Sheet 1, S1–S3, особливо зіставлення A–B у S3. Після невдалих шляхів Frontiers отримано видавничий DOCX за DOI 10.3389/fbioe.2026.1938312.s001 через Figshare, 35296390, файл 72490213.",
+      "difference": "Конфігурації A=X і B=F з різними 17 цільовими позиціями. Незалежний від цілі референс не перевіряли.",
+      "other_urls": [
+        "https://api.figshare.com/v2/articles?resource_doi=10.3389%2Ffbioe.2026.1938312",
+        "https://api.figshare.com/v2/articles/35296390",
+        "https://ndownloader.figshare.com/files/72490213"
+      ]
+    },
+    {
+      "title": "Rest-to-task transfer of sparse-to-full EEG reconstruction for cognitive-load decoding",
+      "doi": "https://doi.org/10.1088/1741-2552/aec3d8",
+      "consensus": "c3[3]",
+      "url": "https://iopscience.iop.org/article/10.1088/1741-2552/aec3d8",
+      "version": "Журнальна стаття, 11.12.2026. 18.11 — прийняття, див. титульну сторінку у w13.",
+      "access": "Повний HTML доступний, прочитано цільові розділи та результати",
+      "read": "§§2.1, 2.3–2.6, рис. 3, §§3.1–3.2, табл. 1, рис. 4–5. Вхід і цілі за 4 виміряними, окремий CAR21 як еталон. 67 учасників після QC для спокою, 6 фолдів, 35 з N-back.",
+      "supplement": "На сторінці видавця та у пошуку не виявлено окремого додатка. Заява про доступність стосується даних за запитом.",
+      "difference": "Зміна переможця CNN/сплайн між DSI та CROSS за PSD не є заміною референсу четвертим контактом.",
+      "other_urls": []
+    },
+    {
+      "title": "Coordinate-conditioned detector-atom network for montage-agnostic EEG channel completion: zero-shot transfer and a regime map",
+      "doi": "https://doi.org/10.48550/arxiv.2609.30582",
+      "consensus": "c2[1]",
+      "url": "https://arxiv.org/html/2609.30582v2",
+      "version": "Препринт. v1 24.09, v2 10.12.2026. Значення моделі з ціллю CAR вже є у v1.",
+      "access": "Повний HTML доступний, прочитано цільові розділи та результати",
+      "read": "§§2.1, 3.2, 3.5–3.7, 4.1, 4.4, 4.6, рис. 1, табл. 4, 7 та обмеження. Перевірено рядок CAR для цілі у BCI IV-1 та IV-2a.",
+      "supplement": "Частково опрацьовано вбудовані Appendix B, S1, S2, особливо табл. S2 і S6.",
+      "difference": "Змінювали референс цілі. Ефекту додаткового входу за тієї самої цілі це не доводить.",
+      "other_urls": [
+        "https://arxiv.org/abs/2609.30582",
+        "https://arxiv.org/html/2609.30582v1"
+      ]
+    },
+    {
+      "title": "Beyond Reconstruction Error: Evaluating Missing-Channel EEG Recovery by Prediction Preservation in Brain-Computer Interfaces",
+      "doi": "https://doi.org/10.48550/arxiv.2612.12584",
+      "consensus": "c4[3]",
+      "url": "https://arxiv.org/html/2612.12584v1",
+      "version": "Препринт, v1 08.12.2026. Повідомлено про подання в IEEE.",
+      "access": "Повний HTML доступний, прочитано цільові розділи та результати",
+      "read": "§§2.1–2.8, 3.1–3.5, рис. 5, табл. 1 та обмеження. PhysioNet, рухова уява, 79/30 людей. Виправлено одночасно кілька операцій.",
+      "supplement": "Перевірено вбудовані A.1, A.5, B і C, зокрема рис. A8 й табл. A11. Архів реалізації не аудитовано.",
+      "difference": "Виявлення впливу прихованих значень і тест заміною вже є у власній реалізації ZUNA цих авторів. Немає ізольованої оцінки C проти B.",
+      "other_urls": [
+        "https://arxiv.org/abs/2612.12584"
+      ]
+    },
+    {
+      "title": "Reference Coordinates, Output Perturbations, and Information Loss in EEG Decoding",
+      "doi": "https://doi.org/10.48550/arxiv.2611.22752",
+      "consensus": "c3[1]",
+      "url": "https://arxiv.org/html/2611.22752v1",
+      "version": "Препринт, v1 17.11.2026.",
+      "access": "Повний HTML доступний, прочитано цільові розділи та результати",
+      "read": "§§2.1–2.4, 3.6, табл. 1, рис. 5. Повне центроване поле як ціль. Після вилучення — центрування за видимими, декодування рухової уяви та NMSE.",
+      "supplement": "Вбудований додаток S1, S2, S8, табл. 2, 24, 26, 28. Окремий архів коду й даних FS2 не переглянуто.",
+      "difference": "Різні маски однакового рангу для інших цілей. Випробувані раніше тестові учасники.",
+      "other_urls": [
+        "https://arxiv.org/abs/2611.22752"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "label": "DSF [c5, 1]",
+      "urls": [
+        "https://arxiv.org/abs/2610.24528",
+        "https://arxiv.org/html/2610.24528v1",
+        "https://acceptodds.com/papers/iclr2027-8201",
+        "https://openreview.net/forum?id=IA2OZKNjfU"
+      ],
+      "access": "arXiv v1 17.10.2026, §§4.1–4.2, табл. 1, Appendix D. Відповідь Q2 щодо обох CAR за 16 видимих на SEED і PhysioNet прочитано у копії AcceptOdds, OpenReview API 403. Не прирівнювати до додатка v1."
+    },
+    {
+      "label": "RIGS-EEG",
+      "urls": [
+        "https://acceptodds.com/papers/iclr2027-32684#comment-kth8FNdmTe",
+        "https://openreview.net/pdf?id=4KoN3KmndE"
+      ],
+      "access": "Підказка з розділу related у DSF, не цитатне ребро. Анотація та фрагменти рецензій і відповідей на AcceptOdds, 14.11.2026, [2] про адитивну еквіваріантність. PDF OpenReview 403."
+    },
+    {
+      "label": "RESIT [c2, 2]",
+      "urls": [
+        "https://link.springer.com/article/10.1007/s10548-021-00844-2",
+        "https://static-content.springer.com/esm/art%3A10.1007%2Fs10548-021-00844-2/MediaObjects/10548_2021_844_MOESM1_ESM.docx"
+      ],
+      "access": "Стаття, методи та Results, рис. 2–4, DOCX S1–S4. EC/P300, відновлення розсіяних і суміжних позицій, 2–85%. Порівнювали методи інтерполяції."
+    },
+    {
+      "label": "Liu 2023 [c2, 13]",
+      "urls": [
+        "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2023.1251677/full"
+      ],
+      "access": "Стаття, §§4.2–4.4, рис. 5–6, табл. 3–5. Середній референс перед зануленням за описом. Не встановлює величини ефекту. Окремого додатка не знайдено."
+    },
+    {
+      "label": "FAVC [c2, 18]",
+      "urls": [
+        "https://iopscience.iop.org/article/10.1088/1361-6579/aeba34",
+        "https://arxiv.org/abs/2605.29263"
+      ],
+      "access": "Xiao. Анотація статті від 23.11, чотири лобові позиції F, і метадані тематично спорідненого препринту v3 від 04.07. Повного журнального тексту та додатка не перевірено. HTML v3 повернув 404. Не рахували як два незалежні докази."
+    },
+    {
+      "label": "Svantesson [c2, 10], Hu [c2, 7]",
+      "urls": [
+        "https://doi.org/10.1016/j.jneumeth.2021.109126",
+        "https://doi.org/10.1007/s10548-019-00706-y"
+      ],
+      "access": "Бібліографія, анотації й пошукові фрагменти. Не свідчення негативного результату щодо референсу."
+    },
+    {
+      "label": "Lee, цитування ZUNA1.1",
+      "urls": [
+        "https://arxiv.org/html/2607.27308v1"
+      ],
+      "access": "Вибірково текст моделі, перевірка термінів. Висновок про виправлення стосується роботи Lee."
+    },
+    {
+      "label": "Інші переходи OpenAlex",
+      "urls": [
+        "https://arxiv.org/html/2612.23663v1",
+        "https://doi.org/10.2139/ssrn.7268503",
+        "https://doi.org/10.1007/s10548-006-0011-0"
+      ],
+      "access": "STAR-EEG v1 15.12 — перевірено терміни у тексті. Рукопис про згладжування — тільки метадані, не підтвердження змісту. Про сферичні сплайни та референс — лише анотація."
+    },
+    {
+      "label": "Не ЕЕГ",
+      "urls": [
+        "https://doi.org/10.1155/2015/586397"
+      ],
+      "access": "w7, фрагмент опису приладу та рис. 3. Потенціал клеми Вільсона обчислюють за трьома сигналами кінцівок. Аналогія залежності від складу вимірювань."
+    }
+  ],
+  "dataset": {
+    "release": "https://physionet.org/content/eegmmidb/1.0.0/",
+    "manifest": "https://physionet.org/files/eegmmidb/1.0.0/RECORDS",
+    "doi": "10.13026/C28G6P",
+    "access": "Сторінка PhysioNet, відкритий доступ за ODC-By 1.0, вихідні EDF+ з анотаціями, 64 ЕЕГ 160 Гц, 14 серій, перші дві — EO і EC. RECORDS містить 1526 рядків і всі 218 R01/R02 для S001–S109. Це 109 людей, кількість окремих візитів не встановлено. За acquisition.json підтверджено 218 EDF у пілоті, повторного завантаження EDF або обчислення немає."
+  },
+  "limits": "Цільовий пошук. Метадані OpenAlex, пошуковий ранг або нуль цитувань не підтверджують відсутності публікації. Публічні коди і дані досліджень не відтворювали. Для arXiv та IOP частина прямих відкриттів через web не спрацювала, основні HTML отримано з офіційних URL через curl. Рецензовані публікації, препринти та дискусії розмежовані.",
+  "findings": "resting_eeg_reference_novelty_20261219_uk.md",
+  "assembled_utc": "2026-12-19 10:54:36 UTC",
+  "coordinator_and_reviewer": {
+    "reviewed_on": "2026-12-19",
+    "scope": "Supplementary targeted review of operator equivalence, input vs target referencing, evidence from author responses, and new work since the broader search of 23 November. No EEG evaluation.",
+    "previous_local_review": "resting_eeg_topic_search_20261123_uk.md",
+    "date_limits": "No start date for historical searches. Targeted update from 2026-11-24 to 2026-12-19 inclusive. Date filters were advisory. Publication and version dates were checked separately for key hits.",
+    "coordinator_queries": [
+      {
+        "service": "arXiv full-text search",
+        "queries": [
+          "EEG super-resolution \"average reference\" missing channel leakage reference channel reconstruction data leakage",
+          "EEG masked channels \"re-referencing\" reconstruction reference leakage"
+        ]
+      },
+      {
+        "service": "web",
+        "queries": [
+          "EEG reconstruction \"average reference\" \"leakage\" channels interpolation spatial super resolution missing",
+          "EEG channels \"data leakage\" \"re-referencing\" interpolation high-density EEG super-resolution",
+          "\"EEG\" interpolation \"reference choice\" channel reconstruction average reference unseen electrodes"
+        ]
+      },
+      {
+        "service": "web",
+        "queries": [
+          "\"EEG\" interpolation \"reference\" \"missing channels\" average re-reference low to high density electrodes few electrodes bias",
+          "\"average reference\" EEG channel reconstruction \"leakage\" sparse to dense \"observed\" montage",
+          "EEG reconstruction of missing EEG channels \"influence\" average scalp potentials reference errors interpolation electrode positioning electrode density"
+        ]
+      },
+      {
+        "service": "web",
+        "queries": [
+          "\"Coordinate-conditioned detector-atom\" reference leakage CC-DAN EEG \"CAR\" electrodes",
+          "\"EEG\" \"spatial\" EEG reference shift hidden channels low-density upsampling \"leaks\" site:arxiv.org EEG super-resolution",
+          "\"EEG\" \"all-electrode\" reference hidden electrodes reconstruction observed-set CAR"
+        ]
+      },
+      {
+        "service": "web",
+        "queries": [
+          "interpolation validation target leakage change of reference \"reference\" multivariate spatial interpolation held-out preprocessing centering test data data leakage masking",
+          "\"leakage\" normalization \"masked\" reconstruction missing sensor spatio-temporal Kriging time series imputation normalization observed data mean information leakage normalization masked modelling"
+        ]
+      },
+      {
+        "service": "arXiv full-text search",
+        "queries": [
+          "\"leakage\" \"normalization\" \"masking\" normalization masked values mean masked observation time series imputation statistics normalization leakage masked input data",
+          "\"reference leakage\" average reference rank EEG interpolation decoding channel selection reference channel sparsity"
+        ]
+      },
+      {
+        "service": "web",
+        "queries": [
+          "\"2611.22752\" EEG reference EEG channels",
+          "\"average reference\" \"leakage\" channel selection EEG \"channels\" all-channel CAR test electrodes information leaks EEG motor imagery",
+          "\"re-referencing\" EEG \"information leakage\" channel selection EEG classification missing electrodes noisy average"
+        ]
+      },
+      {
+        "service": "web",
+        "queries": [
+          "sparse ECG reconstruction information leakage \"wilson central terminal\" leads precordial reference reconstruction hidden electrodes error information lead reconstruction ECG reduced lead set",
+          "ECG \"reconstruction\" \"Wilson central terminal\" measured leads \"reconstruction accuracy\" common electrode missing reference chest leads information"
+        ]
+      },
+      {
+        "service": "web",
+        "queries": [
+          "\"Reference Coordinates, Output Perturbations\" pdf EEG decoding reduced electrodes dropping channels eeg information loss reference Chan",
+          "\"Reference Coordinates\" EEG \"2611.22752\" electrodes selection reduced channels site:zga-arxiv.unionpdf.com"
+        ]
+      },
+      {
+        "service": "web",
+        "queries": [
+          "\"CROSS\" \"DSI\" 21 channels Yoo EEG \"reference\" EEG reconstructions N-back aec3d8 sparse full 4 electrode montage results",
+          "\"10.1088/1741-2552/aec3d8\" EEG Yoo supplemental material"
+        ]
+      },
+      {
+        "service": "web",
+        "queries": [
+          "EEG average rereference channel selection \"prior to\" simulated system full montage subset reference \"leakage\" channels scalp data reconstruction reference electrode",
+          "\"EEG\" electrodes \"reference leakage\" reference selection effects dense sparse channel \"reconstruction\" EEG matching interpolation sparse-to-dense EEG reference Fp1 Fp2 F3 F4 P3 P4",
+          "\"EEG\" \"channel selection\" \"common average\" information artificially removed electrodes unfair performance reference influence selected subset all channels data leakage"
+        ]
+      },
+      {
+        "service": "arXiv full-text search",
+        "queries": [
+          "EEG montage harmonization missing-channel interpolation reference sparse to dense channel reconstruction 2026 EEG leakage full common average electrodes",
+          "\"common average reference\" \"EEG\" electrodes sparse virtual reference data leakage reconstruction signal electrodes re-referencing to retained subset"
+        ],
+        "recency_days": 27
+      },
+      {
+        "service": "web",
+        "queries": [
+          "after:2026-11-23 before:2026-12-20 EEG \"reference\" \"channel reconstruction\" masking observed channel reconstruction full waveform electrodes sparse EEG CAR",
+          "after:2026-11-23 before:2026-12-20 sparse EEG spatial super-resolution interpolation channel \"unobserved\" CAR sparse-to-dense leakage cross dataset electrodes EEG reconstruction \"average\"",
+          "\"observed-set\" EEG reconstruction reference input information \"Higashi\" CC-DAN arXiv supplementary datasets average reference latest version"
+        ]
+      },
+      {
+        "service": "web",
+        "queries": [
+          "\"average reference\" \"electrode selection\" leakage \"channel selection\" EEG decoders reduced EEG re-referenced recalculated \"full set\" accuracy information subset EEG sparse before selection",
+          "\"channel selection\" \"CAR\" \"all channels\" EEG reference EEG devices re-reference \"selected channels\" BCI data leakage average subset all channels electrodes before after selection BCI"
+        ]
+      },
+      {
+        "service": "web",
+        "queries": [
+          "Svantesson reconstruction EEG 4 channels 21 average re-reference sparse montage all four channels using electrodes reference low density selection",
+          "\"four electrodes\" \"reconstruction\" EEG Fp1 Fp2 P3 P4 CNN reference interpolation sparse electrodes CLEAN EEG 2026 \"re-referenced\" scalp"
+        ]
+      },
+      {
+        "service": "web",
+        "queries": [
+          "\"1938312\" EEG reference bias common target channels leakage EEG spatial reconstruction \"reference\" 21 channels limitations",
+          "\"EEG\" reconstruction \"reference\" \"optimistic\" four electrodes common-average reference 21 bias full montage target channels reference leakage spatial reconstruction EEG before:2026-12-20",
+          "\"sparse\" \"reconstruction\" EEG \"information leakage\" \"target channels\" common-average reference four supplied channels reference leakage"
+        ]
+      },
+      {
+        "service": "web",
+        "queries": [
+          "\"Svantesson\" \"reconstruction\" EEG 4 electrode 21 channel wearable CNN reference channels reconstruction transform sparse-to-dense original 4 channel Svantesson 2025"
+        ]
+      },
+      {
+        "service": "web",
+        "queries": [
+          "site:frontiersin.figshare.com \"Adaptation and evaluation of virtual EEG electrodes\" supplementary Han 1938312",
+          "\"1938312\" supplementary EEG Han table supplementary material frontiers file figshare dataset",
+          "\"Adaptation and evaluation of virtual EEG\" supplement data sheet \"Han\" 21 electrode \"reference\" 2026"
+        ]
+      },
+      {
+        "service": "web",
+        "queries": [
+          "RIGS-EEG Does Reference-Invariant Graph-Spectral Reconstruction Improve Missing EEG Channel Recovery? formal \"reference\" EEG ablation mask channel recovery CAR",
+          "\"Rethinking EEG Spatial Super-Resolution\" \"CAR\" leakage full reference \"0.3864\" dynamic decomposition DSF EEG reviews leakage",
+          "EEG \"reference leakage\" site:openreview.net leakage hidden electrodes average reference \"CAR\" sparse-to-dense EEG SR high density"
+        ]
+      },
+      {
+        "service": "arXiv full-text search",
+        "queries": [
+          "EEG \"reference\" \"hidden\" channel leakage \"ZUNA\" preprocessing masks versus visible-only normalization protocol channel reconstruction EEG recovery \"hidden\" 2612.12584",
+          "EEG preprocessing \"common average\" \"information leakage\" \"hidden\" channel interpolation ZUNA superresolution benchmarks gap leakage reference hidden electrodes"
+        ]
+      },
+      {
+        "service": "web",
+        "queries": [
+          "\"RIGS-EEG\" reference invariant leakage scalp EEG masked RIGS site:acceptodds.com",
+          "\"RIGS-EEG\" reference graph interpolation sensor reading EEG missing channel reference ablation",
+          "site:acceptodds.com EEG \"reference\" \"leakage\" all-channel CAR reconstruction sparse EEG Zuna EEG super resolution"
+        ]
+      },
+      {
+        "service": "web",
+        "queries": [
+          "\"2612.12584\" \"ZUNA\" EEG leakage hidden values output predictions average reference \"mask\"",
+          "\"ZUNA\" \"leakage\" EEG sparse re-reference \"reconstruction\" \"hidden\" EEG spatial reference EEG 2026 Lee arxiv reconstruction",
+          "EEG reconstruction \"visible-only\" \"reference\" data leakage hidden channel masks \"channels\" scalp leakage data average reference ZUNA interpolation"
+        ]
+      },
+      {
+        "service": "web",
+        "queries": [
+          "\"Beyond Reconstruction Error: Evaluating Missing-Channel EEG\" leakage reference inputs preprocessing hidden values pre-mask \"ZUNA\" reconstruction Lee",
+          "\"Rethinking EEG Spatial Super-Resolution as Dynamic State Decomposition and Filtering\" \"electrode\" CAR reference DSF EEG reconstruction training"
+        ]
+      },
+      {
+        "service": "web",
+        "queries": [
+          "\"hidden electrodes\" \"reference\" EEG \"masking\" reconstruction EEG super resolution \"visible electrodes\" electrode mean reference \"reference\" performance",
+          "\"EEG\" \"reference\" \"observed channels\" \"leakage\" EEG channel recovery data imputation hidden electroencephalography masking site:acceptodds.com",
+          "\"EEG\" \"reconstruction\" \"reference\" \"leakage\" EEG-channel interpolation hidden channels masked EEG re-referencing site:openreview.net spatial super-resolution"
+        ]
+      },
+      {
+        "service": "arXiv full-text search",
+        "queries": [
+          "\"Rethinking EEG Spatial Super-Resolution as Dynamic State Decomposition and Filtering\" \"electrode\" references CAR visible recalculated DSF normalisation preprocessing common average reference"
+        ]
+      },
+      {
+        "service": "web",
+        "queries": [
+          "\"Adaptation and evaluation of virtual EEG electrodes\" \"reconstruction\" \"common average\" 1938312 sparse-to-full Fp1 citations December 2026 BCI",
+          "\"Beyond Reconstruction Error\" \"ZUNA 1.1\" \"hidden\" EEG average reference preprocessing citations \"masked\" visible channels missing December 2026 super-resolution",
+          "\"Coordinate-conditioned detector-atom\" \"average reference\" citations Higashi EEG 2609.30582 electrode recovery"
+        ]
+      },
+      {
+        "service": "web",
+        "queries": [
+          "\"RIGS-EEG\" \"shift\" reviewers reference equivariance visible channels fixed mask \"RIGS\" missing channel recovery common-reference EEG model common signal",
+          "\"RIGS-EEG\" \"4KoN3KmndE\" openreview 2026 missing EEG channels \"common\" potential"
+        ]
+      }
+    ],
+    "reviewer_main_queries": [
+      "\"reference leakage\" EEG sparse \"channel\" reconstruction",
+      "\"EEG\" virtual EEG electrodes reconstruction \"reference\" \"Svantesson\"",
+      "\"1938312\" EEG reference \"average\"",
+      "\"reference\" \"before masking\" EEG \"average reference\" channel masking",
+      "\"Rethinking EEG Spatial Super-Resolution\"",
+      "\"CC-DAN\" \"CAR target\" 4.4",
+      "EEG referential matrix rank memoryless re-referencing montage transformation Yao"
+    ],
+    "additional_evidence": [
+      {
+        "source": "ICLR 2027 #8201, DSF, author reply to yWBK, W2 / Q2, 2026-11-15",
+        "url": "https://openreview.net/forum?id=IA2OZKNjfU&noteId=mjTOt9cgrs",
+        "access": "Author reply and table read via a public copy. OpenReview presented a browser challenge, original not independently verified.",
+        "copy": "https://acceptodds.com/papers/iclr2027-8201",
+        "related_title": "https://arxiv.org/abs/2610.24528",
+        "preprint_access": "Coordinator matched title and abstract. Researcher separately reviewed the preprint sections in related. The CAR comparison quoted here comes from the author reply.",
+        "comparison": "4x layout, DSF retrained. NMSE with all-electrode reference versus 16 visible electrodes: SEED 0.3875 vs 0.3864, PhysioNet 0.1334 vs 0.1393. No claim of fixed Y, inferential difference or equivalence."
+      },
+      {
+        "source": "Hu et al., The Statistics of EEG Unipolar References",
+        "url": "https://doi.org/10.1007/s10548-019-00706-y",
+        "access": "Partial text, equations 12–14",
+        "comparison": "Re-referencing and rank, not the empirical risk contrast."
+      },
+      {
+        "source": "Svantesson et al., 2021",
+        "url": "https://doi.org/10.1016/j.jneumeth.2021.109126",
+        "copy": "https://www.diva-portal.org/smash/get/diva2%3A1538020/FULLTEXT01.pdf",
+        "access": "Partial text, methods §2.2, Table 1, GN1",
+        "citation_trail": "Cited by Han et al. (Fig. 1A, §2.4) and Yoo et al. (§2.3.1, [34]).",
+        "comparison": "GN1 uses the X positions and an already average-referenced TUH corpus. No inference about the precise reference pool on that basis."
+      },
+      {
+        "source": "Assigning channel weights using an attention mechanism: an EEG interpolation algorithm",
+        "url": "https://doi.org/10.3389/fnins.2023.1251677",
+        "access": "Partial text, §4.2 and Fig. 5",
+        "comparison": "Average referencing precedes masking. MMI evaluation described for participant #1. Not the 73-person resting EEG evaluation."
+      },
+      {
+        "source": "Kim et al., Discretizing Continuous Time Series for Imputation with Masked Diffusion Training",
+        "url": "https://arxiv.org/abs/2608.19119",
+        "copy": "https://borowiecki.dev/pdf/2608.19119",
+        "access": "Partial text, §3.1 Instance-Adaptive Normalization",
+        "comparison": "Non-EEG precedent. Normalization uses only observed samples to avoid leaking masked values."
+      },
+      {
+        "source": "RIGS-EEG, ICLR 2027 #32684",
+        "url": "https://openreview.net/forum?id=4KoN3KmndE&noteId=kth8FNdmTe",
+        "access": "Reviewer and coordinator saw indexed abstract. Researcher read mirrored author reply of 2026-11-14, item 2. Original PDF not verified.",
+        "comparison": "Equivariance to common shift with mask fixed and weights invariant to that shift. Not enough to rule out overlap in other analyses.",
+        "copy": "https://acceptodds.com/papers/iclr2027-32684#comment-kth8FNdmTe"
+      },
+      {
+        "source": "STAR-EEG",
+        "url": "https://arxiv.org/abs/2612.23663",
+        "access": "Partial text only, inspected indexed PDF for CAR, reference, leakage and masking",
+        "comparison": "Screened for recent sparse-to-dense reconstruction work. Insufficient to determine the exact reference domain."
+      }
+    ],
+    "evidence_limits": "Additional sources are leads and targeted checks outside the main paper set. Supplementary files for these secondary leads were not assessed separately. No citation counts inferred from web search. Rewritten search summaries were used only for discovery.",
+    "integrated_at_utc": "2026-12-19 10:57:16 UTC",
+    "assessment": "Загальна чутливість до референсу відома. Порівняння користі додаткового виміру та недоступного середнього зі зміною переваги між двома монтажами й спільною ціллю залишається потенційним вузьким внеском. Пріоритет не встановлено."
+  }
+}
