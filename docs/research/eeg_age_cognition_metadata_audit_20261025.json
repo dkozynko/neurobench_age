@@ -1,0 +1,138 @@
+{
+  "audit_date": "2026-10-25",
+  "scope": "Public metadata inspection only; no raw EEG downloaded or QC performed. Counts are not final analytic sample sizes.",
+  "ds006780": {
+    "source": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds006780/main/participants.tsv",
+    "sha256": "4cd88d950e956bef9cf86c96db68e9be0ab6d30b4e9866b6dd184f2f1baa9838",
+    "rows": 136,
+    "unique_participants": 136,
+    "rest_flag_rows": 130,
+    "rest_age_fsiq_present": 117,
+    "rest_target_nonmissing": {
+      "fsiq": 117,
+      "cpt_response_style": 117,
+      "mabc_total_ss": 113,
+      "srs2_total_t": 117
+    },
+    "rest_groups": {
+      "TD": 40,
+      "ASD": 63,
+      "ASD SIBLING": 26,
+      "NAN": 1
+    },
+    "age_range": [
+      7.9,
+      14.5
+    ],
+    "fsiq_range": [
+      65.0,
+      142.0
+    ]
+  },
+  "lemon": {
+    "source": "https://ftp.gwdg.de/pub/misc/MPI-Leipzig_Mind-Brain-Body-LEMON/",
+    "raw_eeg_directory_participants": 220,
+    "cognitive_files": {
+      "TAP-Working%20Memory.csv": {
+        "url": "https://ftp.gwdg.de/pub/misc/MPI-Leipzig_Mind-Brain-Body-LEMON/Behavioural_Data_MPILMBB_LEMON/Cognitive_Test_Battery_LEMON/TAP_Working_Memory/TAP-Working%20Memory.csv",
+        "rows": 227,
+        "columns": [
+          "ID",
+          "TAP_WM_1",
+          "TAP_WM_2",
+          "TAP_WM_3",
+          "TAP_WM_4",
+          "TAP_WM_5",
+          "TAP_WM_6",
+          "TAP_WM_7",
+          "TAP_WM_8",
+          "TAP_WM_9",
+          "TAP_WM_10",
+          "TAP_WM_11",
+          "TAP_WM_12"
+        ],
+        "identified_subjects": 227,
+        "raw_eeg_intersection": 219,
+        "nonempty_counts": {
+          "ID": 227,
+          "TAP_WM_1": 226,
+          "TAP_WM_2": 226,
+          "TAP_WM_3": 225,
+          "TAP_WM_4": 226,
+          "TAP_WM_5": 225,
+          "TAP_WM_6": 227,
+          "TAP_WM_7": 227,
+          "TAP_WM_8": 226,
+          "TAP_WM_9": 227,
+          "TAP_WM_10": 226,
+          "TAP_WM_11": 227,
+          "TAP_WM_12": 13
+        }
+      },
+      "TMT.csv": {
+        "url": "https://ftp.gwdg.de/pub/misc/MPI-Leipzig_Mind-Brain-Body-LEMON/Behavioural_Data_MPILMBB_LEMON/Cognitive_Test_Battery_LEMON/TMT/TMT.csv",
+        "rows": 227,
+        "columns": [
+          "ID",
+          "TMT_1",
+          "TMT_2",
+          "TMT_3",
+          "TMT_4",
+          "TMT_5",
+          "TMT_6",
+          "TMT_7",
+          "TMT_8"
+        ],
+        "identified_subjects": 227,
+        "raw_eeg_intersection": 219,
+        "nonempty_counts": {
+          "ID": 227,
+          "TMT_1": 226,
+          "TMT_2": 226,
+          "TMT_3": 226,
+          "TMT_4": 5,
+          "TMT_5": 227,
+          "TMT_6": 227,
+          "TMT_7": 227,
+          "TMT_8": 9
+        }
+      },
+      "LPS.csv": {
+        "url": "https://ftp.gwdg.de/pub/misc/MPI-Leipzig_Mind-Brain-Body-LEMON/Behavioural_Data_MPILMBB_LEMON/Cognitive_Test_Battery_LEMON/LPS/LPS.csv",
+        "rows": 227,
+        "columns": [
+          "ID",
+          "LPS_1",
+          "LPS_2"
+        ],
+        "identified_subjects": 227,
+        "raw_eeg_intersection": 219,
+        "nonempty_counts": {
+          "ID": 227,
+          "LPS_1": 227,
+          "LPS_2": 5
+        }
+      }
+    }
+  },
+  "lemon_notes": [
+    "Intersection counts identify subjects with a raw EEG directory and a cognitive table row; validity of each endpoint and EEG has not been fully assessed.",
+    "TAP_WM_12, TMT_4, TMT_8 and LPS_2 are comments; low nonempty counts for these are not missing cognitive outcomes.",
+    "Published ages are 5-year bins, with primarily young and older adult groups."
+  ],
+  "ds006780_notes": [
+    "Mutable main branch; SHA-256 identifies the inspected participants table.",
+    "Resting-state completion flag does not confirm all files or signal quality.",
+    "README and participant table differ on counts, ages and IQ exclusions; resolve before inclusion criteria.",
+    "IQ instrument, score harmonization and family structure require clarification."
+  ],
+  "illustrative_power": {
+    "formula": "ceil(3 + ((1.959963984540054 + 0.8416212335729143)/atanh(r))^2)",
+    "assumptions": "One two-sided Pearson correlation test, alpha 0.05, power 0.80, independent people; not power for comparing trained models.",
+    "n_by_r": {
+      "0.1": 783,
+      "0.2": 194,
+      "0.3": 85
+    }
+  }
+}

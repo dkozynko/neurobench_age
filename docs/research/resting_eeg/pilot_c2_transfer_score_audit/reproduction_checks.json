@@ -1,0 +1,135 @@
+{
+  "checked_utc": "2026-12-19T00:25:06.649+00:00",
+  "passed": true,
+  "discrete_exact": true,
+  "atol": 1e-12,
+  "rtol": 0,
+  "absolute_errors": {
+    "source_only": {
+      "balanced_accuracy": 0.0,
+      "auc": 0.0
+    },
+    "adapted": {
+      "balanced_accuracy": 0.0,
+      "auc": 0.0
+    }
+  },
+  "expected": {
+    "independent_people": {
+      "HBN_source": 163,
+      "LEMON_calibration": 40,
+      "LEMON_test": 173
+    },
+    "role_id_sha256": {
+      "HBN_source": "60663678b46a00dbdb847a13d3eb4301a5106a507b136b611139f4785b41e2c0",
+      "LEMON_calibration": "4a859d90353a93feeeef9019edf543e13b6f73eeb8877f17e171ce6cbabd00d0",
+      "LEMON_test": "86340ab35d623865424e6c37c8d26ef51374ce5eb2411516346e224d6a327950"
+    },
+    "source_class_counts": {
+      "M": 112,
+      "F": 51
+    },
+    "test_class_counts": {
+      "M": 107,
+      "F": 66
+    },
+    "paired_discordance": {
+      "M": {
+        "only_adapted_correct": 23,
+        "only_source_only_correct": 0
+      },
+      "F": {
+        "only_adapted_correct": 0,
+        "only_source_only_correct": 16
+      }
+    },
+    "source_only": {
+      "balanced_accuracy": 0.4830076465590484,
+      "auc": 0.4342962333616539,
+      "confusion_true_by_predicted_M_F": [
+        [
+          45,
+          62
+        ],
+        [
+          30,
+          36
+        ]
+      ]
+    },
+    "adapted": {
+      "balanced_accuracy": 0.4692721608609459,
+      "auc": 0.4157462475219485,
+      "confusion_true_by_predicted_M_F": [
+        [
+          68,
+          39
+        ],
+        [
+          46,
+          20
+        ]
+      ]
+    }
+  },
+  "observed": {
+    "independent_people": {
+      "HBN_source": 163,
+      "LEMON_calibration": 40,
+      "LEMON_test": 173
+    },
+    "role_id_sha256": {
+      "HBN_source": "60663678b46a00dbdb847a13d3eb4301a5106a507b136b611139f4785b41e2c0",
+      "LEMON_calibration": "4a859d90353a93feeeef9019edf543e13b6f73eeb8877f17e171ce6cbabd00d0",
+      "LEMON_test": "86340ab35d623865424e6c37c8d26ef51374ce5eb2411516346e224d6a327950"
+    },
+    "source_class_counts": {
+      "M": 112,
+      "F": 51
+    },
+    "test_class_counts": {
+      "M": 107,
+      "F": 66
+    },
+    "paired_discordance": {
+      "M": {
+        "only_adapted_correct": 23,
+        "only_source_only_correct": 0
+      },
+      "F": {
+        "only_adapted_correct": 0,
+        "only_source_only_correct": 16
+      }
+    },
+    "source_only": {
+      "balanced_accuracy": 0.4830076465590484,
+      "auc": 0.4342962333616539,
+      "confusion_true_by_predicted_M_F": [
+        [
+          45,
+          62
+        ],
+        [
+          30,
+          36
+        ]
+      ]
+    },
+    "adapted": {
+      "balanced_accuracy": 0.4692721608609459,
+      "auc": 0.4157462475219485,
+      "confusion_true_by_predicted_M_F": [
+        [
+          68,
+          39
+        ],
+        [
+          46,
+          20
+        ]
+      ]
+    }
+  },
+  "manifest_matches": 173,
+  "verified_score_probability_and_threshold": true
+}

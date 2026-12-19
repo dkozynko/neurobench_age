@@ -1,0 +1,48 @@
+{
+  "started_utc": "2026-12-19T00:25:06.568+00:00",
+  "git_revision": "4e77ddab0719f7d6a1369f30a3c9fefdc6c93bf6",
+  "versions": {
+    "python": "3.13.11",
+    "numpy": "2.5.2",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.0",
+    "matplotlib": "3.11.1"
+  },
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "config_sha256": "12976f59e84b0fe608fd797423ecb58306ecb8ec7f89dc81f46fe29dcde7552e",
+  "code_sha256": {
+    "run_c2_transfer_score_audit.py": "7eb8307bd8be6e35d4aa17901097b131659bee35a818013e457af68895ed6bd5",
+    "plot_c2_transfer_scores.py": "e65b8b5ba038d5d651b5ffec78c4dd00430ff5cc0825b240523e0a46498ce520",
+    "run_lemon_diagnostic.py": "55fc1a9a8fb8be753daa9efedec35f6de71c1572afdb446189ecae16c48d2db7",
+    "audit_lemon_diagnostic.py": "39eb60bedd954ff6fad55a4d2eee6313161ba0643e1e46bad4d1973d99283a87",
+    "run_resting_eeg_c2.py": "ce635617e975d6f4b5c6046d9bbdec25623c0700174c15da00ff0677043ebcf2"
+  },
+  "model": "No stored model or external predictions found. Refit C2 once on HBN, no refitting in bootstrap.",
+  "cache_sha256": {
+    "hbn/cohort.npz": "418d3c50ab05e6bf8972f307696234aff5ccccb79accb74c691590f7155bd078",
+    "hbn/labels.csv": "4fe81c97bdc4bdf20102f63f8842f0df68c8bc8bb39a7857afe38f521e6a8183",
+    "lemon/cohort.npz": "89cd6077367dfcc41ea4b01072fa844302ad1f85f532f4adcbcdbe370323cd97",
+    "lemon/labels.csv": "7a4b0c9e226ce166da61db93a26188b3bf9b07d8f0f0848ba9f936095655fec9"
+  },
+  "repository_sha256": {
+    "docs/research/resting_eeg/pilot/protocol_v1.md": "3f9947ca1a1c0cb8a61cf14cd325499cf2b688a8710c6e4ae0fa3e195d478a3f",
+    "docs/research/resting_eeg/pilot/metrics.json": "dbfc2b78d93cc868bc07b1c05c1745014108c5cacd467fd9d75476ebb9a96cbb",
+    "docs/research/resting_eeg/pilot_c2_lemon_diagnostic/participant_manifest.csv": "dc9c44b4043367862219a7e2535e1c0f54cb6e69f9481e8271af09edf6a4cb6c",
+    "configs/research/resting_eeg_c2_v1.json": "107b8009648290f6f6860db5ddeb31cee76dbd761d031dd7ea027fd8ffcaf748",
+    "scripts/run_resting_eeg_c2.py": "ce635617e975d6f4b5c6046d9bbdec25623c0700174c15da00ff0677043ebcf2",
+    "scripts/resting_eeg_features.py": "257474adf6f4f335018fb6a80c1edbc5adb1f5296e1477763b47d52c6e770fe4",
+    "scripts/resting_eeg_hbn.py": "7f3191c260a7c8e945c541e1fae8c5385764c205b5d9f3bfff4376cef173ab0a",
+    "scripts/resting_eeg_lemon.py": "291aad159121ba48bffe46472d575b8151b0420a24474b247bff27e1f9cd0ba0",
+    "docs/research/resting_eeg/pilot_c2_transfer_score_audit/protocol.md": "36fc64398cc06a0f4390b71d4d70c057c06c00911bbf60cc9c031f6034f71601"
+  },
+  "bootstrap_started_utc": "2026-12-19T00:25:06.650+00:00",
+  "outputs_sha256": {
+    "reproduction_checks.json": "c9e93d16518e6f640dd15f13178eb3033d781d86abe976a9ae69fdb677b75a02",
+    "predictions.csv": "7f6e98f473e20c9e6fa6314ad2c0c7f866dd4ace2b04106c3f8a79b2ca62ed02",
+    "bootstrap_scores.csv": "15a80331992f2eedad4e074fb755ea905d6d97cfb4b760e81decdab386855a6b",
+    "metrics.json": "e8e1156df13252e150b837ec815d56a5be80f1dea153704e889ae20c08a8f501",
+    "scores.png": "ff901632372498cbef9a3922b32adb18e4f59d3f31d5bfa5f00d9811fa7ea90b"
+  },
+  "finished_utc": "2026-12-19T00:25:06.908+00:00",
+  "total_elapsed_seconds": 0.3399300000164658
+}

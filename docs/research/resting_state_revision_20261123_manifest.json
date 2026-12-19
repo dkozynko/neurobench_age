@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-23",
+  "report": "resting_state_revision_20261123_uk.md",
+  "files": [
+    {
+      "file": "resting_state_revision_20261123_additional_access.json",
+      "bytes": 23465,
+      "sha256": "2ac1e99c31bce08c26cbf9b4a6301465bfeb757dfc43b5e79d1442b08e6bd37d"
+    },
+    {
+      "file": "resting_state_revision_20261123_arxiv.json",
+      "bytes": 25629,
+      "sha256": "0a4337d39925d339c38b41b8baa18a16deba988f7dec372898c0f2251e622549"
+    },
+    {
+      "file": "resting_state_revision_20261123_data_recheck.json",
+      "bytes": 6930,
+      "sha256": "0097cec56d96ffc6ed5d59c8f2f92c59d789e74950db61c42e7e431486718586"
+    },
+    {
+      "file": "resting_state_revision_20261123_evidence.tsv",
+      "bytes": 10906,
+      "sha256": "cebd6263135f06f95d825aef239008bea6c6e1e63f13f684adfceeed70ab96da"
+    },
+    {
+      "file": "resting_state_revision_20261123_fulltext_access.json",
+      "bytes": 1715,
+      "sha256": "594024ff24cbd5520686777393a266bd7acb113826dca8b742fbde54d77ed9d8"
+    },
+    {
+      "file": "resting_state_revision_20261123_osf_data_inventory.json",
+      "bytes": 4285,
+      "sha256": "e94b96486db55ea26e34ce81343bf497dd11dc7a134d24e2bc3872fcbd07d9db"
+    },
+    {
+      "file": "resting_state_revision_20261123_osf_providers.json",
+      "bytes": 10347,
+      "sha256": "4dcce1aa7973e219a71a2daca45cd84bb3dc63336f937b07e94d5c7ffee44484"
+    },
+    {
+      "file": "resting_state_revision_20261123_protocol.md",
+      "bytes": 6090,
+      "sha256": "ba9f8a7878538be17322b17045b1045b435f221881f833b21ebf8f26ba7e30c2"
+    },
+    {
+      "file": "resting_state_revision_20261123_pubmed.json",
+      "bytes": 253504,
+      "sha256": "07daf9a7ddf3020c5d81d60670bfd258036cceaef382d2825fe27804e3407923"
+    },
+    {
+      "file": "resting_state_revision_20261123_search_log.json",
+      "bytes": 3202,
+      "sha256": "afe9b28f12610544e82663124235fabd0e6147b0248d0a88f46c7c33fba55b44"
+    },
+    {
+      "file": "resting_state_revision_20261123_title_triage.json",
+      "bytes": 41275,
+      "sha256": "4251ad950252adbfbd42b8fe2f6cb1eabf8f4a8582a1ca86f2f99830c9bb01f3"
+    },
+    {
+      "file": "resting_state_revision_20261123_uk.md",
+      "bytes": 43482,
+      "sha256": "2b42c9776a10eb7b4a050653828b60da6ca3c3ac26f6f0b2fbbe57de2178f249"
+    }
+  ],
+  "validation": {
+    "pubmed_records": 121,
+    "evidence_entries": 32,
+    "raw_eeg_qc_performed": false,
+    "training_performed": false
+  },
+  "source_snapshot_note": "The October duration/event audit is reused after a November metadata-version check; duration totals are not newly measured clean signal hours."
+}

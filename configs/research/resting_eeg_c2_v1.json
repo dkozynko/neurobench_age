@@ -1,0 +1,12 @@
+{
+  "target_calibration_people": 40,
+  "source_folds": 5,
+  "logistic_C": 1.0,
+  "logistic_max_iter": 1000,
+  "seed": 20261201,
+  "bootstrap_draws": 10000,
+  "permutation_seed": 20261202,
+  "permutations": 9999,
+  "max_test_BA_halfwidth": 0.10,
+  "max_control_p": 0.05
+}

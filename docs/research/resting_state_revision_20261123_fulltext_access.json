@@ -1,0 +1,55 @@
+[
+  {
+    "key": "STT",
+    "url": "https://www.frontiersin.org/journals/neuroinformatics/articles/10.3389/fninf.2026.1899573/full",
+    "chars": 106830,
+    "sha256": "057e4aeb7769b4188a0146a20cdc2404c3abb99f5f3330fcddb02b384becce5b",
+    "retrieved_date": "2026-11-23",
+    "status": "retrieved"
+  },
+  {
+    "key": "LRTC",
+    "url": "https://arxiv.org/html/2607.24834v1",
+    "chars": 74958,
+    "sha256": "eb4ac78840359ffb437942494737d3e8608ac1c44e25dfd0f8669031514d8883",
+    "retrieved_date": "2026-11-23",
+    "status": "retrieved"
+  },
+  {
+    "key": "INCEPT",
+    "url": "https://arxiv.org/html/2608.24597v1",
+    "chars": 195223,
+    "sha256": "625a44331a82198b763506e5da52000aa8dd7c190b33f375f06df84c3dde6ad4",
+    "retrieved_date": "2026-11-23",
+    "status": "retrieved"
+  },
+  {
+    "key": "condition_age",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0197458026001685",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "key": "clinical_age",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13536007/",
+    "chars": 163,
+    "sha256": "db0014791299688e24c31b25f72f2775b98c3e3db7d2f03e28258a17c885d73f",
+    "retrieved_date": "2026-11-23",
+    "status": "check_short_response"
+  },
+  {
+    "key": "identity",
+    "url": "https://arxiv.org/html/2606.06647v1",
+    "chars": 103281,
+    "sha256": "50b2ddcfcb2692bbc6d292badb38209bf22a0dd6edef4690b6c1e3597328df9d",
+    "retrieved_date": "2026-11-23",
+    "status": "retrieved"
+  },
+  {
+    "key": "vision",
+    "url": "https://arxiv.org/html/2611.17031v1",
+    "chars": 51301,
+    "sha256": "31aed1f182baa289a04503a4f79eb691c24607bc900c1bb3f0e18b0f192d116b",
+    "retrieved_date": "2026-11-23",
+    "status": "retrieved"
+  }
+]

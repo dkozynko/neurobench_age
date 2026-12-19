@@ -1,0 +1,97 @@
+{
+  "status": "retrospective exploratory/development",
+  "independent_people": {
+    "HBN_source": 163,
+    "LEMON_calibration": 40,
+    "LEMON_test": 173
+  },
+  "test_class_counts": {
+    "M": 107,
+    "F": 66
+  },
+  "positive_class": "F",
+  "primary": "source_only_auc",
+  "ranking": "невизначено",
+  "definitions": {
+    "auc": "P(score_F > score_M) + 0.5 P(tie), based on predicted P(F)",
+    "score": "s = w^T z + b, z standardized using HBN",
+    "D": "mean(decision score | F) - mean(decision score | M)",
+    "delta": "adapted - source_only",
+    "CI95": "Conditional percentile intervals for test people, fixed model and calibration."
+  },
+  "bootstrap": {
+    "draws": 10000,
+    "seed": 20261203,
+    "rng": "numpy.random.default_rng",
+    "sampling": "paired, people with replacement, all M draws then all F draws in C2 test order, no refit",
+    "quantiles": [
+      0.025,
+      0.975
+    ],
+    "method": "linear"
+  },
+  "results": {
+    "source_only_auc": {
+      "estimate": 0.4342962333616539,
+      "CI95": [
+        0.34890965732087226,
+        0.5233644859813084
+      ]
+    },
+    "adapted_auc": {
+      "estimate": 0.4157462475219485,
+      "CI95": [
+        0.33092608326253187,
+        0.5042480883602379
+      ]
+    },
+    "delta_auc": {
+      "estimate": -0.018549985839705407,
+      "CI95": [
+        -0.03823279524214107,
+        0.0007080147267062853
+      ]
+    },
+    "source_only_D": {
+      "estimate": -0.3509082679863792,
+      "CI95": [
+        -0.7197411169151311,
+        0.010453542960318377
+      ]
+    },
+    "adapted_D": {
+      "estimate": -0.38745269782857095,
+      "CI95": [
+        -0.7353646585419675,
+        -0.04219873079942945
+      ]
+    },
+    "delta_D": {
+      "estimate": -0.03654442984219175,
+      "CI95": [
+        -0.09416758722302224,
+        0.020208562610509413
+      ]
+    }
+  },
+  "mean_scores_and_projection_check": {
+    "source_only": {
+      "F": -0.10593232228253804,
+      "M": 0.24497594570384112,
+      "D_from_scores": -0.3509082679863792,
+      "D_from_projection": -0.3509082679863792,
+      "absolute_error": 0.0
+    },
+    "adapted": {
+      "F": -0.6507726934372137,
+      "M": -0.2633199956086427,
+      "D_from_scores": -0.38745269782857095,
+      "D_from_projection": -0.3874526978285705,
+      "absolute_error": 4.440892098500626e-16
+    },
+    "delta": {
+      "F": -0.5448403711546757,
+      "M": -0.5082959413124839
+    }
+  }
+}

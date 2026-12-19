@@ -1,0 +1,511 @@
+[
+  {
+    "key": "osf_node",
+    "url": "https://api.osf.io/v2/nodes/a759y/",
+    "status": "retrieved",
+    "bytes": 4252,
+    "content": {
+      "data": {
+        "id": "a759y",
+        "type": "nodes",
+        "attributes": {
+          "title": "Test-retest reliability of resting-state EEG in young and older adults",
+          "description": "",
+          "category": "project",
+          "custom_citation": null,
+          "date_created": "2020-09-17T13:24:40.856338",
+          "date_modified": "2023-03-23T12:32:00.376061",
+          "registration": false,
+          "preprint": false,
+          "fork": false,
+          "collection": false,
+          "tags": [],
+          "access_requests_enabled": true,
+          "node_license": null,
+          "analytics_key": "",
+          "current_user_can_comment": false,
+          "current_user_permissions": [
+            "read"
+          ],
+          "current_user_is_contributor": false,
+          "current_user_is_contributor_or_group_member": false,
+          "wiki_enabled": true,
+          "public": true,
+          "subjects": []
+        },
+        "relationships": {
+          "children": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/children/",
+                "meta": {}
+              }
+            }
+          },
+          "collected_in": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/collections/",
+                "meta": {}
+              }
+            }
+          },
+          "comments": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/comments/?filter%5Btarget%5D=a759y",
+                "meta": {}
+              }
+            }
+          },
+          "contributors": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/contributors/",
+                "meta": {}
+              }
+            }
+          },
+          "bibliographic_contributors": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/bibliographic_contributors/",
+                "meta": {}
+              }
+            }
+          },
+          "implicit_contributors": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/implicit_contributors/",
+                "meta": {}
+              }
+            }
+          },
+          "files": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/files/",
+                "meta": {}
+              }
+            }
+          },
+          "settings": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/settings/",
+                "meta": {}
+              }
+            },
+            "data": {
+              "id": "a759y",
+              "type": "node-setting"
+            }
+          },
+          "wikis": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/wikis/",
+                "meta": {}
+              }
+            }
+          },
+          "forks": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/forks/",
+                "meta": {}
+              }
+            }
+          },
+          "node_links": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/node_links/",
+                "meta": {}
+              }
+            }
+          },
+          "linked_by_nodes": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/linked_by_nodes/",
+                "meta": {}
+              }
+            }
+          },
+          "linked_by_registrations": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/linked_by_registrations/",
+                "meta": {}
+              }
+            }
+          },
+          "identifiers": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/identifiers/",
+                "meta": {}
+              }
+            }
+          },
+          "affiliated_institutions": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/institutions/",
+                "meta": {}
+              },
+              "self": {
+                "href": "https://api.osf.io/v2/nodes/a759y/relationships/institutions/",
+                "meta": {}
+              }
+            }
+          },
+          "draft_registrations": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/draft_registrations/",
+                "meta": {}
+              }
+            }
+          },
+          "registrations": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/registrations/",
+                "meta": {}
+              }
+            }
+          },
+          "region": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/regions/de-1/",
+                "meta": {}
+              }
+            },
+            "data": {
+              "id": "de-1",
+              "type": "regions"
+            }
+          },
+          "root": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/",
+                "meta": {}
+              }
+            },
+            "data": {
+              "id": "a759y",
+              "type": "nodes"
+            }
+          },
+          "logs": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/logs/",
+                "meta": {}
+              }
+            }
+          },
+          "linked_nodes": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/linked_nodes/",
+                "meta": {}
+              },
+              "self": {
+                "href": "https://api.osf.io/v2/nodes/a759y/relationships/linked_nodes/",
+                "meta": {}
+              }
+            }
+          },
+          "linked_registrations": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/linked_registrations/",
+                "meta": {}
+              },
+              "self": {
+                "href": "https://api.osf.io/v2/nodes/a759y/relationships/linked_registrations/",
+                "meta": {}
+              }
+            }
+          },
+          "view_only_links": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/view_only_links/",
+                "meta": {}
+              }
+            }
+          },
+          "citation": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/citation/",
+                "meta": {}
+              }
+            },
+            "data": {
+              "id": "a759y",
+              "type": "citation"
+            }
+          },
+          "preprints": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/preprints/",
+                "meta": {}
+              }
+            }
+          },
+          "storage": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/storage/",
+                "meta": {}
+              }
+            },
+            "data": {
+              "id": "a759y",
+              "type": "node-storage"
+            }
+          },
+          "cedar_metadata_records": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/cedar_metadata_records/",
+                "meta": {}
+              }
+            }
+          },
+          "subjects_acceptable": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/subjects/",
+                "meta": {}
+              }
+            }
+          }
+        },
+        "links": {
+          "html": "https://osf.io/a759y/",
+          "self": "https://api.osf.io/v2/nodes/a759y/",
+          "iri": "https://osf.io/a759y"
+        }
+      },
+      "meta": {
+        "version": "2.0"
+      }
+    }
+  },
+  {
+    "key": "osf_files",
+    "url": "https://api.osf.io/v2/nodes/a759y/files/osfstorage/?page[size]=100",
+    "status": "retrieved",
+    "bytes": 8674,
+    "content": [
+      {
+        "id": "5f69b4cd9e9a3d00ff6e3852",
+        "attributes": {
+          "guid": null,
+          "checkout": null,
+          "name": "Figures",
+          "kind": "folder",
+          "path": "/5f69b4cd9e9a3d00ff6e3852/",
+          "size": null,
+          "provider": "osfstorage",
+          "materialized_path": "/Figures/",
+          "last_touched": null,
+          "date_modified": null,
+          "date_created": null,
+          "extra": {
+            "hashes": {
+              "md5": null,
+              "sha256": null
+            }
+          },
+          "tags": [],
+          "current_user_can_comment": false,
+          "current_version": 1,
+          "show_as_unviewed": false
+        },
+        "links": {
+          "info": "https://api.osf.io/v2/files/5f69b4cd9e9a3d00ff6e3852/",
+          "move": "https://files.de-1.osf.io/v1/resources/a759y/providers/osfstorage/5f69b4cd9e9a3d00ff6e3852/",
+          "upload": "https://files.de-1.osf.io/v1/resources/a759y/providers/osfstorage/5f69b4cd9e9a3d00ff6e3852/",
+          "delete": "https://files.de-1.osf.io/v1/resources/a759y/providers/osfstorage/5f69b4cd9e9a3d00ff6e3852/",
+          "new_folder": "https://files.de-1.osf.io/v1/resources/a759y/providers/osfstorage/5f69b4cd9e9a3d00ff6e3852/?kind=folder",
+          "self": "https://api.osf.io/v2/files/5f69b4cd9e9a3d00ff6e3852/"
+        }
+      },
+      {
+        "id": "5f69b52468d85000d78a0fbc",
+        "attributes": {
+          "guid": null,
+          "checkout": null,
+          "name": "Figures Supplement",
+          "kind": "folder",
+          "path": "/5f69b52468d85000d78a0fbc/",
+          "size": null,
+          "provider": "osfstorage",
+          "materialized_path": "/Figures Supplement/",
+          "last_touched": null,
+          "date_modified": null,
+          "date_created": null,
+          "extra": {
+            "hashes": {
+              "md5": null,
+              "sha256": null
+            }
+          },
+          "tags": [],
+          "current_user_can_comment": false,
+          "current_version": 1,
+          "show_as_unviewed": false
+        },
+        "links": {
+          "info": "https://api.osf.io/v2/files/5f69b52468d85000d78a0fbc/",
+          "move": "https://files.de-1.osf.io/v1/resources/a759y/providers/osfstorage/5f69b52468d85000d78a0fbc/",
+          "upload": "https://files.de-1.osf.io/v1/resources/a759y/providers/osfstorage/5f69b52468d85000d78a0fbc/",
+          "delete": "https://files.de-1.osf.io/v1/resources/a759y/providers/osfstorage/5f69b52468d85000d78a0fbc/",
+          "new_folder": "https://files.de-1.osf.io/v1/resources/a759y/providers/osfstorage/5f69b52468d85000d78a0fbc/?kind=folder",
+          "self": "https://api.osf.io/v2/files/5f69b52468d85000d78a0fbc/"
+        }
+      },
+      {
+        "id": "5f9be2f487b7df04293baa36",
+        "attributes": {
+          "guid": null,
+          "checkout": null,
+          "name": "code",
+          "kind": "folder",
+          "path": "/5f9be2f487b7df04293baa36/",
+          "size": null,
+          "provider": "osfstorage",
+          "materialized_path": "/code/",
+          "last_touched": null,
+          "date_modified": null,
+          "date_created": null,
+          "extra": {
+            "hashes": {
+              "md5": null,
+              "sha256": null
+            }
+          },
+          "tags": [],
+          "current_user_can_comment": false,
+          "current_version": 1,
+          "show_as_unviewed": false
+        },
+        "links": {
+          "info": "https://api.osf.io/v2/files/5f9be2f487b7df04293baa36/",
+          "move": "https://files.de-1.osf.io/v1/resources/a759y/providers/osfstorage/5f9be2f487b7df04293baa36/",
+          "upload": "https://files.de-1.osf.io/v1/resources/a759y/providers/osfstorage/5f9be2f487b7df04293baa36/",
+          "delete": "https://files.de-1.osf.io/v1/resources/a759y/providers/osfstorage/5f9be2f487b7df04293baa36/",
+          "new_folder": "https://files.de-1.osf.io/v1/resources/a759y/providers/osfstorage/5f9be2f487b7df04293baa36/?kind=folder",
+          "self": "https://api.osf.io/v2/files/5f9be2f487b7df04293baa36/"
+        }
+      },
+      {
+        "id": "5fa904ed9c7a4e0117a03864",
+        "attributes": {
+          "guid": null,
+          "checkout": null,
+          "name": "manuscirpt",
+          "kind": "folder",
+          "path": "/5fa904ed9c7a4e0117a03864/",
+          "size": null,
+          "provider": "osfstorage",
+          "materialized_path": "/manuscirpt/",
+          "last_touched": null,
+          "date_modified": null,
+          "date_created": null,
+          "extra": {
+            "hashes": {
+              "md5": null,
+              "sha256": null
+            }
+          },
+          "tags": [],
+          "current_user_can_comment": false,
+          "current_version": 1,
+          "show_as_unviewed": false
+        },
+        "links": {
+          "info": "https://api.osf.io/v2/files/5fa904ed9c7a4e0117a03864/",
+          "move": "https://files.de-1.osf.io/v1/resources/a759y/providers/osfstorage/5fa904ed9c7a4e0117a03864/",
+          "upload": "https://files.de-1.osf.io/v1/resources/a759y/providers/osfstorage/5fa904ed9c7a4e0117a03864/",
+          "delete": "https://files.de-1.osf.io/v1/resources/a759y/providers/osfstorage/5fa904ed9c7a4e0117a03864/",
+          "new_folder": "https://files.de-1.osf.io/v1/resources/a759y/providers/osfstorage/5fa904ed9c7a4e0117a03864/?kind=folder",
+          "self": "https://api.osf.io/v2/files/5fa904ed9c7a4e0117a03864/"
+        }
+      },
+      {
+        "id": "63f7601940cecd017d76fb82",
+        "attributes": {
+          "guid": null,
+          "checkout": null,
+          "name": "data",
+          "kind": "folder",
+          "path": "/63f7601940cecd017d76fb82/",
+          "size": null,
+          "provider": "osfstorage",
+          "materialized_path": "/data/",
+          "last_touched": null,
+          "date_modified": null,
+          "date_created": null,
+          "extra": {
+            "hashes": {
+              "md5": null,
+              "sha256": null
+            }
+          },
+          "tags": [],
+          "current_user_can_comment": false,
+          "current_version": 1,
+          "show_as_unviewed": false
+        },
+        "links": {
+          "info": "https://api.osf.io/v2/files/63f7601940cecd017d76fb82/",
+          "move": "https://files.de-1.osf.io/v1/resources/a759y/providers/osfstorage/63f7601940cecd017d76fb82/",
+          "upload": "https://files.de-1.osf.io/v1/resources/a759y/providers/osfstorage/63f7601940cecd017d76fb82/",
+          "delete": "https://files.de-1.osf.io/v1/resources/a759y/providers/osfstorage/63f7601940cecd017d76fb82/",
+          "new_folder": "https://files.de-1.osf.io/v1/resources/a759y/providers/osfstorage/63f7601940cecd017d76fb82/?kind=folder",
+          "self": "https://api.osf.io/v2/files/63f7601940cecd017d76fb82/"
+        }
+      }
+    ]
+  },
+  {
+    "key": "ds004148_participants",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds004148/main/participants.tsv",
+    "status": "retrieved",
+    "bytes": 39886,
+    "sample": "participant_id\tage\tsex\tHeight\tWeight\tSAS_1stVisit\tSDS_1stVisit\tESS_1stVisit\tSAS_2ndVisit\tSDS_2ndVisit\tESS_2ndVisit\t(1)Discontinuity of Mind_session1\t(2)Theory of Mind_session1\t(3)Self_session1\t(4)Planning_session1\t(5)Sleepiness_session1\t(6)Comfort_session1\t(7)Somatic Awareness_session1\t(8)Health Concern_session1\t(9)Visual Thought_session1\t(10)Verbal Thought_session1\tKSS_session1\tPANAS-P_session1\tPANAS-N_session1\tSubtraction_Correct/Not correct_session1\tSubtraction_The final number_session1\tMusic Times of singing music lyrics_session1\tMemory_Times of recall_session1\t(1) Discontinuity of Mind_session2\t(2) Theory of Mind_session2\t(3)Self_session2\t(4)Planning_session2\t(5)Sleepiness_session2\t(6)Comfort_session2\t(7)Somatic Awareness_session2\t(8)Health Concern_session2\t(9)Visual Thought_session2\t(10)Verbal Thought_session2\tKSS_session2\tPANAS-P_session2\tPANAS-N_session2\tSubtraction_Correct/Not correct_session2\tSubtraction_The final number_session2\tMusic_Times of singing music lyrics_session2\tMemory_Times of recall_session2\t(1)Discontinuity of Mind_session3\t(2)Theory of Mind_session3\t(3)Self_session3\t(4)Planning_session3\t(5)Sleepiness_session3\t(6)Comfort_session3\t(7)Somatic Awareness_session3\t(8)Health Concern_session3\t(9)Visual Thought_session3\t(10)Verbal Thought_session3\tKSS_session3\tPANAS-P_session3\tPANAS-N_session3\tSubtraction_Correct/Not correct_session3\tSubtraction_The final number_session3\tMusic_Times of singing music lyrics_session3\tMemory_Times of recall_session3\t Mini_Item1_EO1\t Mini_Item2_EO1\t Mini_Item3_EO1\t Mini_Item4_EO1\t Mini_Item5_EO1\t Mini_Item6_EO1\t Mini_Item7_EO1\t Mini_Item8_EO1\t Mini_Item9_EO1\t Mini_Item10_EO1\t Mini_Item11_EO1\t Mini_Item12_EO1\t Mini_Item1_EC1\t Mini_Item2_EC1\t Mini_Item3_EC1\t Mini_Item4_EC1\t Mini_Item5_EC1\t Mini_Item6_EC1\t Mini_Item7_EC1\t Mini"
+  },
+  {
+    "key": "ds003775_participants",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds003775/main/participants.tsv",
+    "status": "retrieved",
+    "bytes": 8364,
+    "sample": "participant_id\tage\tsex\travlt_1\travlt_5\travlt_tot\travlt_imm\travlt_del\travlt_rec\travlt_fp\tds_forw\tds_back\tds_seq\tds_tot\ttmt_2\ttmt_3\ttmt_4\tcw_1\tcw_2\tcw_3\tcw_4\tvf_1\tvf_2\tvf_3\r\nsub-001\t29\tf\t8\t14\t64\t13\t15\t15\t1\t8\t10\t10\t28\t20\t23\t57\t33\t24\t82\t79\t45\t44\t15\r\nsub-002\t29\tf\t8\t14\t65\t13\t14\t15\t1\t8\t9\t9\t26\t23\t33\t101\t34\t29\t44\t51\t32\t36\t14\r\nsub-003\t62\tf\t6\t13\t48\t11\t9\t12\t0\t13\t10\t9\t32\t45\t43\t75\t27\t28\t93\t61\tn/a\tn/a\tn/a\r\nsub-004\t20\tf\t8\t14\t62\t13\t13\t15\t0\t10\t8\t9\t27\t18\t17\t49\t28\t20\t43\t45\t56\t54\t23\r\nsub-005\t32\tf\t13\t15\t73\t15\t15\t15\t0\t10\t11\t14\t35\t26\t19\t47\t25\t21\t42\t41\t50\t59\t19\r\nsub-006\t39\tm\t5\t11\t43\t6\t8\t15\t0\t6\t7\t8\t21\t31\t68\t145\t41\t24\t64\t68\t31\t31\t12\r\nsub-007\t37\tf\t10\t14\t63\t13\t11\t15\t0\t11\t12\t10\t33\t30\t20\t55\t27\t18\t40\t43\tn/a\tn/a\tn/a\r\nsub-008\t34\tf\t7\t12\t46\t12\t15\t14\t0\t5\t7\t5\t17\t38\t48\t56\t28\t23\t44\t63\t56\t50\t24\r\nsub-009\t19\tm\t13\t15\t72\t15\t15\t15\t0\t10\t9\t10\t29\t17\tn/a\t67\t22\t17\t43\t51\t34\t39\t12\r\nsub-010\t34\tf\t11\t15\t68\t15\t15\t15\t0\t6\t8\t8\t22\t20\t17\t55\t28\t15\t60\t48\t56\t70\t18\r\nsub-011\t46\tm\t7\t15\t59\t11\t11\t13\t1\t10\t10\t8\t28\t15\t13\t29\t26\t20\t43\t50\t45\t49\t14\r\nsub-012\t32\tm\t8\t14\t63\t15\t15\t15\t0\t11\t10\t11\t32\t15\t13\t61\t20\t18\t33\t38\t57\t67\t20\r\nsub-013\t46\tf\t7\t14\t59\t15\t15\t15\t0\t10\t11\t11\t32\t24\t18\t68\t29\t20\t43\t59\t49\t58\t20\r\nsub-014\t36\tf\t10\t14\t63\t13\t13\t15\t0\t10\t13\t9\t32\t26\t24\t52\t32\t18\t43\t43\t44\t45\t17\r\nsub-015\t29\tm\t10\t14\t61\t15\t14\t15\t0\t10\t9\t6\t25\t40\t38\t85\t30\t18\t42\t68\t52\t43\t16\r\nsub-016\t33\tm\t11\t15\t66\t14\t13\t14\t0\t11\t8\t9\t28\t17\t18\t60\t28\t20\t42\t46\t59\t49\t14\r\nsub-017\t31\tf\t13\t14\t69\t14\t14\t15\t0\t8\t7\t12\t27\t13\t13\t67\t25\t19\t38\t41\t54\t62\t20\r\nsub-018\t21\tf\t7\t14\t60\t15\t14\t15\t0\t9\t8\t9\t26\t29\t27\t74\t24\t17\t46\t43\t58\t58\t14\r\nsub-019\t48\tf\t9\t15\t64\t15\t15\t15\t0\t12\t10\t9\t31\t34\t28\t49\t28\t22\t52\t51\t46\t57\t18\r\nsub-020\t52\tf\t12\t15\t70\t15\t15\t15\t0\t11\t10\t8\t29\t31\t25\t68\t29\t20\t46\t50\t52\t42\t16\r\nsub-021\t55\tf\t6\t11\t55\t14\t14\t15\t0\t9\t9\t9\t27\t21\t16\t42\t21\t17\t44\t51\tn/a\tn/a\tn/a\r\nsub-022\t21\tm\t4\t15\t53\t15\t13\t15\t0\t10\t6\t9\t25\t36\t29\t74\t28\t19\t56\t45\t61\t51"
+  },
+  {
+    "key": "ds005305_readme",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005305/main/README",
+    "status": "retrieved",
+    "bytes": 12034,
+    "sample": "## README\r\nProject name:\tProject Microstates & Executive Functions (Project_microstates_EFs)\r\nYears: \t\t2021-2023\r\nContact person: Quentin chenot (quentinchenot@gmail.com)\r\n\r\n## Overview\r\nSummary: This study aimed to specifically explore the relationship between intrinsic brain spatio-temporal dynamics and Executive Functions.\r\nTo do so, resting-state EEG microstates were used to assess brain spatio-temporal dynamics in 140 healthy participants, while a comprehensive battery of nine cognitive function tasks was employed to evaluate their executive functions.\r\nCorrelations were computed between the EEG microstates metrics at rest and the mean score in executive function tasks.\r\n\r\n## Dataset content\r\n1160 Files, 6.38GB\r\n165 - Subjects\r\n2 - Session\r\nAvailable Tasks: Resting-State, Antisaccade, Category-Switch, Color-Shape, Dual N-back, Keep-Track, Letter-Memory, Number-Letter, Stop-Signal, Stroop\r\nAvailable Modalities: EEG\r\nIndependent variables: NA\r\nDependent variables:\r\n\tDV1: Mean score in the nine executive functions tasks (z-scored)\r\n\tDV2: resting-state EEG microstates metrics (number of occurrences, mean duration)\r\nControl variables:\r\n\tAge\r\n\tGender\r\n\tEducation\r\n\tHandedness\r\n\r\n## Methods\r\n### Subjects\r\n165 participants were recruited for this experiment. 140 constitute the final sample.\r\nRecrutment procedure: participants were recruited with flyers, mailing-lists and mouth to hear in the Toulouse University campuses.\r\nInclusion criteria: age (18-35 years); affiliation to social insurance; having read the information document about the experiment; signed informed consent form; native French language\r\nExclusion criteria: addiction (alcohol, drugs); major hearing loss; major visual deficit; including hemianopsia and color blindness; neurological or psychiatric pathology; k"
+  },
+  {
+    "key": "ds004148_readme",
+    "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds004148/main/README",
+    "status": "retrieved",
+    "bytes": 891,
+    "sample": "#  General information\n\nThis dataset contains resting(eyes closed, eyes open) and cognitive(subtraction, music, memory) state EEG recordings with 60 participants \nduring three experimental sessions together with sleep, emotion, mental health, and mind-wandering related measures \n\n#    Dataset \n\n##   Presentation\n\n     The data collection was initiated in September 2019 and was terminated in April 2021. The detailed description of the dataset is currently under working \n     by Yulin Wang, and will submit to Scientific Data for publication.\n     \n    \n\n#### EEG acquisition\n\n     * EEG system (Brain Products GmbH, Steing- rabenstr, Germany, 64 electrodes) \n     * Sampling frequency: 500Hz\n     * Impedances were kept below 5k\n\n\n## Contact\n     * If you have any questions or comments, please contact: \n     * Xu Lei: xlei@swu.edu.cn\n     * Yulin Wang: yulin.wang90.swu@gmail.com\n     "
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "experiment": "C2 HBN → LEMON transfer score audit",
+  "status": "retrospective exploratory/development",
+  "frozen_utc": "2026-12-19T00:23:45.273083+00:00",
+  "roles": {
+    "HBN_source": 163,
+    "LEMON_calibration": 40,
+    "LEMON_test": 173
+  },
+  "split": "C2-v1|<participant_id>, ascending SHA-256, first 40 calibration",
+  "model": "One deterministic C2 fit_source on all 163 HBN. Only G changes between arms.",
+  "positive_class": "F",
+  "threshold_probability_F": 0.5,
+  "reproduction_atol": 1e-12,
+  "reproduction_rtol": 0,
+  "discrete_tolerance": 0,
+  "primary": "source_only_auc",
+  "auc_null": 0.5,
+  "interpretation": "Lower bound > 0.5: positive. Upper bound < 0.5: opposite. Otherwise uncertain. Secondary results are descriptive.",
+  "delta": "adapted - source_only",
+  "D": "mean(decision score | F) - mean(decision score | M)",
+  "bootstrap": {
+    "draws": 10000,
+    "seed": 20261203,
+    "rng": "numpy.random.default_rng",
+    "sampling": "paired, people with replacement, all M draws then all F draws in C2 test order, no refit",
+    "quantiles": [
+      0.025,
+      0.975
+    ],
+    "method": "linear"
+  },
+  "cache_sha256": {
+    "hbn/cohort.npz": "418d3c50ab05e6bf8972f307696234aff5ccccb79accb74c691590f7155bd078",
+    "hbn/labels.csv": "4fe81c97bdc4bdf20102f63f8842f0df68c8bc8bb39a7857afe38f521e6a8183",
+    "lemon/cohort.npz": "89cd6077367dfcc41ea4b01072fa844302ad1f85f532f4adcbcdbe370323cd97",
+    "lemon/labels.csv": "7a4b0c9e226ce166da61db93a26188b3bf9b07d8f0f0848ba9f936095655fec9"
+  },
+  "repository_sha256": {
+    "docs/research/resting_eeg/pilot/protocol_v1.md": "3f9947ca1a1c0cb8a61cf14cd325499cf2b688a8710c6e4ae0fa3e195d478a3f",
+    "docs/research/resting_eeg/pilot/metrics.json": "dbfc2b78d93cc868bc07b1c05c1745014108c5cacd467fd9d75476ebb9a96cbb",
+    "docs/research/resting_eeg/pilot_c2_lemon_diagnostic/participant_manifest.csv": "dc9c44b4043367862219a7e2535e1c0f54cb6e69f9481e8271af09edf6a4cb6c",
+    "configs/research/resting_eeg_c2_v1.json": "107b8009648290f6f6860db5ddeb31cee76dbd761d031dd7ea027fd8ffcaf748",
+    "scripts/run_resting_eeg_c2.py": "ce635617e975d6f4b5c6046d9bbdec25623c0700174c15da00ff0677043ebcf2",
+    "scripts/resting_eeg_features.py": "257474adf6f4f335018fb6a80c1edbc5adb1f5296e1477763b47d52c6e770fe4",
+    "scripts/resting_eeg_hbn.py": "7f3191c260a7c8e945c541e1fae8c5385764c205b5d9f3bfff4376cef173ab0a",
+    "scripts/resting_eeg_lemon.py": "291aad159121ba48bffe46472d575b8151b0420a24474b247bff27e1f9cd0ba0",
+    "docs/research/resting_eeg/pilot_c2_transfer_score_audit/protocol.md": "36fc64398cc06a0f4390b71d4d70c057c06c00911bbf60cc9c031f6034f71601"
+  }
+}

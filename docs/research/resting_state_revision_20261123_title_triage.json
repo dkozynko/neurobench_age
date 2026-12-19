@@ -1,0 +1,736 @@
+{
+  "date": "2026-11-23",
+  "records": [
+    {
+      "pmid": "31782003",
+      "title": "EEG Alpha-Rhythm-Related Changes in BOLD fMRI Signal in Neurofeedback Training.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "32116262",
+      "title": "Neurophysiological Biomarkers of Parkinson's Disease.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "32170641",
+      "title": "Human brain networks: a graph theoretical analysis of cortical connectivity normative database from EEG data in healthy elderly subjects.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "32182618",
+      "title": "Test-Retest Reliability of Frontal and Parietal Alpha Asymmetry during Presentation of Emotional Face Stimuli in Healthy Subjects.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "32253926",
+      "title": "Assessing the Retest Reliability of Prefrontal EEG Markers of Brain Rhythm Slowing in the Eyes-Closed Resting State.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "32731803",
+      "title": "Resting frontal EEG asymmetry and schizotypal traits: a test-retest study.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "32799771",
+      "title": "Changes in electroencephalography complexity and functional magnetic resonance imaging connectivity following robotic hand training in chronic stroke.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "33385561",
+      "title": "Network-level macroscale structural connectivity predicts propagation of transcranial magnetic stimulation.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "33476697",
+      "title": "A Study on Resting EEG Effective Connectivity Difference before and after Neurofeedback for Children with ADHD.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "33510607",
+      "title": "Is Brain Dynamics Preserved in the EEG After Automated Artifact Removal? A Validation of the Fingerprint Method and the Automatic Removal of Cardiac Interference Approach Based on Microstate Analysis.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "34128816",
+      "title": "Brain Exercising Games With Consumer-Grade Single-Channel Electroencephalogram Neurofeedback: Pre-Post Intervention Study.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "34367364",
+      "title": "A novel index of functional connectivity: phase lag based on Wilcoxon signed rank test.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "34744685",
+      "title": "Working Memory Training and Cortical Arousal in Healthy Older Adults: A Resting-State EEG Pilot Study.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "34826504",
+      "title": "Functional connectivity using high density EEG shows competitive reliability and agreement across test/retest sessions.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "35017028",
+      "title": "Test-retest reproducibility comparison in resting and the mental task states: A sensor and source-level EEG spectral analysis.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "35350709",
+      "title": "Functional brain networks assessed with surface electroencephalography for predicting motor recovery in a neural guided intervention for chronic stroke.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "35478408",
+      "title": "A systematic data-driven approach to analyze sensor-level EEG connectivity: Identifying robust phase-synchronized network components using surface Laplacian with spectral-spatial PCA.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "35905809",
+      "title": "A reusable benchmark of brain-age prediction from M/EEG resting-state signals.",
+      "triage": "selected_for_relevance_or_methods_context",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "36368604",
+      "title": "Body into Narrative: Behavioral and Neurophysiological Signatures of Action Text Processing After Ecological Motor Training.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "36402176",
+      "title": "The new wireless EEG device Mentalab Explore is a valid and reliable system for the measurement of resting state EEG spectral features.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "36561135",
+      "title": "Predicting age from resting-state scalp EEG signals with deep convolutional neural networks on TD-brain dataset.",
+      "triage": "selected_for_relevance_or_methods_context",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "36611116",
+      "title": "Scale-Free Dynamics in Instantaneous Alpha Frequency Fluctuations: Validation, Test-Retest Reliability and Its Relationship with Task Manipulations.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "36657966",
+      "title": "Multimodal Brain Signal Complexity Predicts Human Intelligence.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "36700291",
+      "title": "Differential associations between scale-free neural dynamics and different levels of cognitive ability.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "36792002",
+      "title": "Altered electroencephalography resting state network coherence in remitted MDD.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "36894751",
+      "title": "Test-retest reliability of resting-state EEG in young and older adults.",
+      "triage": "selected_for_relevance_or_methods_context",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "36921403",
+      "title": "Validation of a suite of ERP and QEEG biomarkers in a pre-competitive, industry-led study in subjects with schizophrenia and healthy volunteers.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "36933455",
+      "title": "Decomposing age effects in EEG alpha power.",
+      "triage": "selected_for_relevance_or_methods_context",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "37369190",
+      "title": "Deep Learning in the Identification of Electroencephalogram Sources Associated with Sexual Orientation.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "37398050",
+      "title": "Improving Multichannel Raw Electroencephalography-based Diagnosis of Major Depressive Disorder by Pretraining Deep Learning Models with Single Channel Sleep Stage Data.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "37947826",
+      "title": "Cortical excitation/inhibition ratios in patients with major depression treated with electroconvulsive therapy: an EEG analysis.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "38146541",
+      "title": "Brain oscillations in reflecting motor status and recovery induced by action observation-driven robotic hand intervention in chronic stroke.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "38252572",
+      "title": "Motor Imagery Classification for Asynchronous EEG-Based Brain-Computer Interfaces.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "38438838",
+      "title": "State-transition dynamics of resting-state functional magnetic resonance imaging data: model comparison and test-to-retest analysis.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "38465844",
+      "title": "The effects of neurofeedback training for children with cerebral palsy and co-occurring attention deficits: A pilot study.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "38721435",
+      "title": "Brain-age estimation with a low-cost EEG-headset: effectiveness and implications for large-scale screening and brain optimization.",
+      "triage": "selected_for_relevance_or_methods_context",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "38746335",
+      "title": "Alterations in aperiodic and periodic EEG activity in young children with Down syndrome.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "38790286",
+      "title": "Age-Related Characteristics of Resting-State Electroencephalographic Signals and the Corresponding Analytic Approaches: A Review.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "38797002",
+      "title": "Resting state electroencephalographic brain activity in neonates can predict age and is indicative of neurodevelopmental outcome.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "38817342",
+      "title": "Reliability of resting-state electrophysiology in fragile X syndrome.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "38853932",
+      "title": "Prediction of chronological age from resting-state EEG power in the first three years of life.",
+      "triage": "selected_for_relevance_or_methods_context",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "38909899",
+      "title": "Peak Alpha Frequency in Schizophrenia, Bipolar Disorder, and Healthy Volunteers: Associations With Visual Information Processing and Cognition.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "38926837",
+      "title": "Barefoot walking improves cognitive ability in adolescents.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "39017780",
+      "title": "Test-Retest Reliability of EEG Aperiodic Components in Resting and Mental Task States.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "39116138",
+      "title": "EEG and ERP biosignatures of mild cognitive impairment for longitudinal monitoring of early cognitive decline in Alzheimer's disease.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "39116268",
+      "title": "The Mindful Brain: A Systematic Review of the Neural Correlates of Trait Mindfulness.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "39173846",
+      "title": "Alterations in aperiodic and periodic EEG activity in young children with Down syndrome.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "39289448",
+      "title": "Identifying individual brain development using multimodality brain network.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "39721149",
+      "title": "EEG-based brain age prediction in infants-toddlers: Implications for early detection of neurodevelopmental disorders.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "39789112",
+      "title": "The level of cognitive functioning in school-aged children is predicted by resting EEG Directed Phase Lag Index.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "39994940",
+      "title": "Test-retest reliability of resting-state EEG intrinsic neural timescales.",
+      "triage": "selected_for_relevance_or_methods_context",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "40090876",
+      "title": "Estimating Chronological Age From the Electrical Activity of the Brain: How EEG-Age Can Be Used as a Marker of General Brain Functioning.",
+      "triage": "selected_for_relevance_or_methods_context",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "40216216",
+      "title": "Electroencephalography estimates brain age in infants with high precision: Leveraging advanced machine learning in healthcare.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "40274925",
+      "title": "SS-EMERGE - self-supervised enhancement for multidimension emotion recognition using GNNs for EEG.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "40568246",
+      "title": "EEG microstates: Functional significance and short-term test-retest reliability.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "40674185",
+      "title": "M4CEA: A Knowledge-guided Foundation Model for Childhood Epilepsy Analysis.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "40714477",
+      "title": "EEGMamba: An EEG foundation model with Mamba.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "40800321",
+      "title": "Test-retest reliability of EEG microstate metrics for evaluating noise reductions in simultaneous EEG-fMRI.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "40912188",
+      "title": "EpilepsyFM: A domain-specific foundation model for epileptic representation learning using EEG signals.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "41041549",
+      "title": "Complexity of Resting Cortical Activity Predicts Neurophysiological Responses to Theta- Burst Stimulation but Fails to Generalize: A Rigorous Machine-Learning Approach.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "41084412",
+      "title": "A systematic review of brain health in adults with chronic pain.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "41145005",
+      "title": "Foundation models for EEG decoding: current progress and prospective research.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "41194482",
+      "title": "Test-Retest Reliability of Single Spectral Power and Spectral Power Ratios in Relative and Absolute Values.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "41336223",
+      "title": "Finetuning and Quantization of EEG-Based Foundational BioSignal Models on ECG and PPG Data for Blood Pressure Estimation.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "41336943",
+      "title": "FEMBA: Efficient and Scalable EEG Analysis with a Bidirectional Mamba Foundation Model.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "41337335",
+      "title": "Foundation Models on Wearable EEG using Self-Supervised Learning.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "41337346",
+      "title": "GEFM: Graph-Enhanced EEG Foundation Model.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "41383985",
+      "title": "EEG microstate analysis between patients with major depressive disorder, subclinical depression, and healthy controls.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "41459740",
+      "title": "Foundation Models for Neural Signal Decoding: EEG-Centered Perspectives Toward Unified Representations.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "41479845",
+      "title": "Neural networks and foundation models: two strategies for EEG-to-fMRI prediction.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "41493531",
+      "title": "Comparing aperiodic activity in consumer-grade and research-grade EEG: Reliability and association with mathematical ability.",
+      "triage": "selected_for_relevance_or_methods_context",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "41525614",
+      "title": "RUNet: A Zero-Calibration Framework for Cross-Domain EEG Decoding via Riemannian and Unsupervised Representation Learning.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "41648298",
+      "title": "Leveraging Pretrained Vision Transformers for classifying Alcohol Use Disorder using Raw Resting-State EEG.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "41666566",
+      "title": "EEG foundation models: a critical review of current progress and future directions.",
+      "triage": "selected_for_relevance_or_methods_context",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "41667015",
+      "title": "Brain complexity in motion: Multiscale entropy analysis on mobile EEG data to assess motor performance.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "41828022",
+      "title": "Deep Learning-Based Alzheimer's Disease Detection from Multi-Channel EEG Using Fused Time-Frequency Image Grids.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "41922399",
+      "title": "Acute and chronic dosing of the GABA A alpha 2,3 selective agonist BAER-101 do not alter behavior but may impact auditory-evoked EEG responses in adults with fragile X syndrome.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "41929051",
+      "title": "EEG Foundation Model Improves Online Directional Motor Imagery Brain-computer Interface Control.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "41929312",
+      "title": "SleepJEPA: Learning the latent world of sleep with at-home sleep data to estimate disease risk.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "41959077",
+      "title": "NeuroNarrator: A Generalist EEG-to-Text Foundation Model for Clinical Interpretation via Spectro-Spatial Grounding and Temporal State-Space Reasoning.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "41973581",
+      "title": "FEMBA on the Edge: Physiologically-Aware Pre-Training, Quantization, and Deployment of a Bidirectional Mamba EEG Foundation Model on an Ultra-Low Power Microcontroller.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "41997170",
+      "title": "Adapting frozen foundation models for montage-agnostic high-resolution EEG event segmentation.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42049051",
+      "title": "Cross-subject generalization for EEG decoding: a survey of deep learning methods.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42052236",
+      "title": "Foundation Model for Biological Temporal Data Dynamics with Experimental Validation.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42060433",
+      "title": "Benchmarking ERP Analysis: Manual Features, Deep Learning, and Foundation Models.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42060616",
+      "title": "Complexity of resting cortical activity predicts neurophysiological responses to theta-burst stimulation but fails to generalize: A rigorous machine-learning approach.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42077507",
+      "title": "Test-retest reliability analysis of resting-state EEG measures and their association with long-term memory in children and adults.",
+      "triage": "selected_for_relevance_or_methods_context",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42086555",
+      "title": "A dataset of EEG and ECG recordings around the onset of NREM sleep from infancy to adolescence.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42114563",
+      "title": "Computational neuroelectrophysiology and artificial intelligence for drug-resistant epilepsy: recent advances, current challenges, and future directions.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42143205",
+      "title": "Enhancing Drug Response Prediction in Epilepsy with Emerging Multimodal Models: Focus on Clinical, Pharmacologic, and Genomic Factors.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42162258",
+      "title": "Source-space EEG alpha activity reveals brain age gaps due to neurodegeneration and disparity.",
+      "triage": "selected_for_relevance_or_methods_context",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42283114",
+      "title": "EEG Profile Associated with the Developmental Outcomes of Preschool Children Born Very Preterm.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42294101",
+      "title": "The current status of foundation models in decoding inner speech from non-invasive brain signals: a mini review.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42395346",
+      "title": "State sensitivity and five-year longitudinal stability of resting-state EEG biomarker candidates in healthy adults.",
+      "triage": "selected_for_relevance_or_methods_context",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42396520",
+      "title": "Sleep EEG foundation models reveal within-stage microstructure that improves health screening beyond traditional stages.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42426257",
+      "title": "Sleep EEG foundation models reveal within-stage microstructure that improves health screening beyond traditional stages.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42451263",
+      "title": "NeuroStat: An Open-Source EEG Connectivity Platform for Randomised Controlled Trials.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42462581",
+      "title": "Test-retest reliability of early TMS-evoked potentials over fMRI-based definitions of non-motor targets.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42551560",
+      "title": "Hands-free motor imagery EEG classification via LLM multi-agents.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42574751",
+      "title": "Long-term reliability and stability of parameterized resting state EEG: evidence from a five-year follow-up.",
+      "triage": "selected_for_relevance_or_methods_context",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42576984",
+      "title": "Leveraging pretrained vision transformers for classifying alcohol use disorder using raw resting-state EEG.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42587613",
+      "title": "Early Detection Methods for Autism Spectrum Disorder: From Clinical Screening to Multimodal AI.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42590097",
+      "title": "Electrophysiological Correlates of Cognitive Dysfunction in Obsessive-Compulsive Disorder (OCD): A Systematic and Mechanistic Review of EEG, ERP, and QEEG Evidence.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42642264",
+      "title": "Toward unified and comprehensive automated electroencephalogram interpretation: a multicentre development and validation of an electroencephalogram foundation model.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42673935",
+      "title": "A unified foundation model for heterogeneous EEG signal modeling via language-aligned semi-supervised learning.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42677815",
+      "title": "SEDAT: a hybrid tokenizer for large EEG models.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42684633",
+      "title": "Muscle age acceleration shapes resting-state brain connectivity: an EEG study on older adults.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42709520",
+      "title": "SingLEM: Single-Channel Large EEG Model.",
+      "triage": "selected_for_relevance_or_methods_context",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42710299",
+      "title": "FoME: A foundation model for EEG using adaptive temporal-lateral attention scaling.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42721928",
+      "title": "EEG resting-state gamma power as a potential biomarker of excitation / inhibition imbalance in autism: Evidence from the Autism Biomarkers Consortium for Clinical Trials.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42725030",
+      "title": "Interpretable self-supervised transformers for resting-state EEG analysis in Alzheimer's disease.",
+      "triage": "selected_for_relevance_or_methods_context",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42804389",
+      "title": "EEGDM: Label-Efficient EEG Representation Learning with Generative Diffusion Model.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42815690",
+      "title": "Shared EEG functional connectivity patterns between time reproduction and working memory.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42818211",
+      "title": "A DEEP NEURAL NETWORK FOR PREDICTING CONTINUOUS HUMAN EEG ACROSS THE AUDITORY PATHWAY IN RESPONSE TO SOUND.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42866011",
+      "title": "Visual cues in MI-BCI induce biases in EEG classification models with deep learning but not with standard machine learning.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42877582",
+      "title": "Representation Learning and Foundation Models for Electroencephalography Analyses: Current trends, fundamental insights, and future directions?",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42952994",
+      "title": "Advances in artificial intelligence for brain imaging and computer-aided diagnosis of neurological diseases: a systematic literature review.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42961968",
+      "title": "A self-supervised reconstruction framework for segment-level detection of task-induced deviations in multi-channel EEG.",
+      "triage": "selected_for_relevance_or_methods_context",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42976382",
+      "title": "A comprehensive review of biosignal foundation models.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42977369",
+      "title": "Multimodal Artificial Intelligence for Sleep: Integrating Multichannel Signals for Comprehensive Assessment.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    },
+    {
+      "pmid": "42995173",
+      "title": "Evaluation of PainWaive: a consumer-grade EEG headset for remote EEG monitoring and neurofeedback research in chronic pain.",
+      "triage": "not_used_in_core_synthesis",
+      "screening_level": "single-analyst title triage; selected abstracts reviewed; not full-text eligibility adjudication"
+    }
+  ],
+  "notes": [
+    "121 unique PMIDs are not 121 independent studies.",
+    "Potential duplicate reports were identified by repeated titles; no independent-study count is asserted.",
+    "Targeted additions such as Du and Gemein were discovered outside these narrow queries and are in the evidence ledger."
+  ]
+}

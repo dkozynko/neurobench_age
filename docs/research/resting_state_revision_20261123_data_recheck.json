@@ -1,0 +1,174 @@
+{
+  "date": "2026-11-23",
+  "scope": "Public metadata; no raw EEG QC.",
+  "manifests": [
+    {
+      "dataset": "ds005505",
+      "url": "https://api.github.com/repos/OpenNeuroDatasets/ds005505/git/trees/main?recursive=1",
+      "tree_sha": "6cbc18fcc39d87de0496e410d0a0815009772e0f",
+      "old_tree_sha": "6cbc18fcc39d87de0496e410d0a0815009772e0f",
+      "unchanged_from_october": true,
+      "truncated": false
+    },
+    {
+      "dataset": "ds005506",
+      "url": "https://api.github.com/repos/OpenNeuroDatasets/ds005506/git/trees/main?recursive=1",
+      "tree_sha": "0ba0083e2103425dc7d2c763dcbb4db6ddff999a",
+      "old_tree_sha": "0ba0083e2103425dc7d2c763dcbb4db6ddff999a",
+      "unchanged_from_october": true,
+      "truncated": false
+    },
+    {
+      "dataset": "ds005507",
+      "url": "https://api.github.com/repos/OpenNeuroDatasets/ds005507/git/trees/main?recursive=1",
+      "tree_sha": "2aa69a51cfd6775e4ae0e6d7e82c01d94fcff410",
+      "old_tree_sha": "2aa69a51cfd6775e4ae0e6d7e82c01d94fcff410",
+      "unchanged_from_october": true,
+      "truncated": false
+    },
+    {
+      "dataset": "ds005508",
+      "url": "https://api.github.com/repos/OpenNeuroDatasets/ds005508/git/trees/main?recursive=1",
+      "tree_sha": "e8d72f3e5e15366841e90a59afb0f40177d9f07a",
+      "old_tree_sha": "e8d72f3e5e15366841e90a59afb0f40177d9f07a",
+      "unchanged_from_october": true,
+      "truncated": false
+    },
+    {
+      "dataset": "ds005509",
+      "url": "https://api.github.com/repos/OpenNeuroDatasets/ds005509/git/trees/main?recursive=1",
+      "tree_sha": "5cc5df364a3905200ec0578205ef06de3d4094a3",
+      "old_tree_sha": "5cc5df364a3905200ec0578205ef06de3d4094a3",
+      "unchanged_from_october": true,
+      "truncated": false
+    },
+    {
+      "dataset": "ds005510",
+      "url": "https://api.github.com/repos/OpenNeuroDatasets/ds005510/git/trees/main?recursive=1",
+      "tree_sha": "ddad3263cf4b17772b067ba2d0c0c16086262a26",
+      "old_tree_sha": "ddad3263cf4b17772b067ba2d0c0c16086262a26",
+      "unchanged_from_october": true,
+      "truncated": false
+    },
+    {
+      "dataset": "ds005511",
+      "url": "https://api.github.com/repos/OpenNeuroDatasets/ds005511/git/trees/main?recursive=1",
+      "tree_sha": "cb22956069b639c268bdf1c18887c8c483d9a44d",
+      "old_tree_sha": "cb22956069b639c268bdf1c18887c8c483d9a44d",
+      "unchanged_from_october": true,
+      "truncated": false
+    },
+    {
+      "dataset": "ds005512",
+      "url": "https://api.github.com/repos/OpenNeuroDatasets/ds005512/git/trees/main?recursive=1",
+      "tree_sha": "dafd2b033081cc9fa3b8bd4a61dc1fab0416ab8a",
+      "old_tree_sha": "dafd2b033081cc9fa3b8bd4a61dc1fab0416ab8a",
+      "unchanged_from_october": true,
+      "truncated": false
+    },
+    {
+      "dataset": "ds005514",
+      "url": "https://api.github.com/repos/OpenNeuroDatasets/ds005514/git/trees/main?recursive=1",
+      "tree_sha": "edb40fcea8f7fdb5e20615c56698311875f59081",
+      "old_tree_sha": "edb40fcea8f7fdb5e20615c56698311875f59081",
+      "unchanged_from_october": true,
+      "truncated": false
+    },
+    {
+      "dataset": "ds005515",
+      "url": "https://api.github.com/repos/OpenNeuroDatasets/ds005515/git/trees/main?recursive=1",
+      "tree_sha": "727fd9ce4526bfdffc10111349344556f6543d07",
+      "old_tree_sha": "727fd9ce4526bfdffc10111349344556f6543d07",
+      "unchanged_from_october": true,
+      "truncated": false
+    },
+    {
+      "dataset": "ds005516",
+      "url": "https://api.github.com/repos/OpenNeuroDatasets/ds005516/git/trees/main?recursive=1",
+      "tree_sha": "33816eec0a0fc02bc7028f28e45a5bc59446d374",
+      "old_tree_sha": "33816eec0a0fc02bc7028f28e45a5bc59446d374",
+      "unchanged_from_october": true,
+      "truncated": false
+    },
+    {
+      "dataset": "ds003775",
+      "url": "https://api.github.com/repos/OpenNeuroDatasets/ds003775/git/trees/main?recursive=1",
+      "tree_sha": "cb354b249827d17fa0575b2b42521ba25982c16b",
+      "old_tree_sha": "cb354b249827d17fa0575b2b42521ba25982c16b",
+      "unchanged_from_october": true,
+      "truncated": false
+    },
+    {
+      "dataset": "ds004148",
+      "url": "https://api.github.com/repos/OpenNeuroDatasets/ds004148/git/trees/main?recursive=1",
+      "tree_sha": "0c740d838a2c33feeec0b6e514aea323d0e65ca4",
+      "old_tree_sha": "0c740d838a2c33feeec0b6e514aea323d0e65ca4",
+      "unchanged_from_october": true,
+      "truncated": false
+    },
+    {
+      "dataset": "ds005385",
+      "url": "https://api.github.com/repos/OpenNeuroDatasets/ds005385/git/trees/main?recursive=1",
+      "tree_sha": "6a558cd5852503e66df9ac7fdac2f3a7f4ed5f12",
+      "old_tree_sha": "6a558cd5852503e66df9ac7fdac2f3a7f4ed5f12",
+      "unchanged_from_october": true,
+      "truncated": false
+    },
+    {
+      "dataset": "ds006780",
+      "url": "https://api.github.com/repos/OpenNeuroDatasets/ds006780/git/trees/main?recursive=1",
+      "tree_sha": "799d1502296ba5f74033734e149160c3d333e470",
+      "old_tree_sha": "799d1502296ba5f74033734e149160c3d333e470",
+      "unchanged_from_october": true,
+      "truncated": false
+    },
+    {
+      "dataset": "ds004504",
+      "url": "https://api.github.com/repos/OpenNeuroDatasets/ds004504/git/trees/main?recursive=1",
+      "tree_sha": "63b2ec152bc3cd4487d131124f10f767ebe543bc",
+      "old_tree_sha": "63b2ec152bc3cd4487d131124f10f767ebe543bc",
+      "unchanged_from_october": true,
+      "truncated": false
+    },
+    {
+      "dataset": "ds007358",
+      "url": "https://api.github.com/repos/OpenNeuroDatasets/ds007358/git/trees/main?recursive=1",
+      "tree_sha": "e66707eacf8836d009497ae836eb5fbc434af0c2",
+      "old_tree_sha": null,
+      "unchanged_from_october": null,
+      "truncated": false
+    },
+    {
+      "dataset": "ds005305",
+      "url": "https://api.github.com/repos/OpenNeuroDatasets/ds005305/git/trees/main?recursive=1",
+      "tree_sha": "c8c7a56fa5af667da5ab83c66d1ba8ebe99a6092",
+      "old_tree_sha": null,
+      "unchanged_from_october": null,
+      "truncated": false
+    },
+    {
+      "dataset": "ds004584",
+      "url": "https://api.github.com/repos/OpenNeuroDatasets/ds004584/git/trees/main?recursive=1",
+      "tree_sha": "261510fd9780d738a77fee52b906b3d56b69b74e",
+      "old_tree_sha": null,
+      "unchanged_from_october": null,
+      "truncated": false
+    },
+    {
+      "dataset": "ds005486",
+      "url": "https://api.github.com/repos/OpenNeuroDatasets/ds005486/git/trees/main?recursive=1",
+      "tree_sha": "726ada92371b46e96ecf0d3e34e6b7d5717cc4f3",
+      "old_tree_sha": null,
+      "unchanged_from_october": null,
+      "truncated": false
+    }
+  ],
+  "catalog": {
+    "source": "https://huggingface.co/spaces/EEGDash/catalog/resolve/main/dataset_summary.csv",
+    "date": "2026-11-23",
+    "sha256": "49fe6d78737d8256524db64b3d800e822b64f044b17b5ba35860f96c4197258c",
+    "rows": 736,
+    "old_sha256": "49fe6d78737d8256524db64b3d800e822b64f044b17b5ba35860f96c4197258c",
+    "unchanged": true
+  }
+}

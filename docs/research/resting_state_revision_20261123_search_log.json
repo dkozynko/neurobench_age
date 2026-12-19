@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-23",
+  "review_type": "Structured critical review, single analyst; not an exhaustive systematic review",
+  "searches": [
+    {
+      "source": "Consensus",
+      "query": "resting state EEG self supervised pretraining foundation models age cognition reliability year:2020-2026",
+      "date": "2026-11-23",
+      "coverage": "ranked discovery; not exhaustive"
+    },
+    {
+      "source": "web",
+      "date": "2026-11-23",
+      "queries": [
+        "EEG resting state pretraining foundation model November 2026",
+        "EEG foundation models spectral temporal dynamics resting state 2026 pretraining",
+        "EEG brain age cross cohort normative model resting state 2026"
+      ],
+      "coverage": "ranked search"
+    },
+    {
+      "source": "web",
+      "date": "2026-11-23",
+      "queries": [
+        "\"resting-state\" EEG \"self-supervised\" pretraining 2026 2025",
+        "EEG foundation model spectral bias temporal structure phase randomization 2026",
+        "EEG age cognitive information foundation model brain age gap clinical altered aged 2026"
+      ],
+      "coverage": "ranked search"
+    },
+    {
+      "source": "web",
+      "date": "2026-11-23",
+      "queries": [
+        "resting state EEG pretraining subject identity invariant state trait INCEPT 2026",
+        "resting state EEG age prediction self supervised normative age site confounding external validation 2026",
+        "\"EEG\" \"foundation\" \"2026\" \"November\" resting",
+        "\"EEG\" \"pretraining\" \"2026\" \"October\" resting"
+      ],
+      "coverage": "ranked search"
+    },
+    {
+      "source": "web",
+      "date": "2026-11-23",
+      "queries": [
+        "EEG pretraining reference equivariant montage invariant foundation model 2026",
+        "resting EEG normative representation learning self supervised brain age multidimensional 2026",
+        "EEG foundation model conditional invariance age site physiology 2026",
+        "EEG foundation model learning missing channels measurement operator identifiability 2026"
+      ],
+      "coverage": "ranked search targeting novelty rivals"
+    },
+    {
+      "source": "web",
+      "date": "2026-11-23",
+      "queries": [
+        "\"Resting EEG as a condition-dependent ageing phenotype\"",
+        "\"Test–retest reliability of resting-state EEG\" \"a759y\"",
+        "\"Source-space EEG alpha activity reveals brain age gaps\"",
+        "\"ds004148\" \"healthy\""
+      ],
+      "coverage": "targeted verification"
+    },
+    {
+      "source": "web",
+      "date": "2026-11-23",
+      "queries": [
+        "site.neurips.cc Conferences 2026 ReviewerGuidelines originality quality significance",
+        "\"EEG microstates\" \"executive functions\" \"2024\" registered report 140"
+      ],
+      "coverage": "targeted primary-source discovery"
+    }
+  ],
+  "additional_discovery": "Targeted author/title/DOI lookups and backward references are recorded in the evidence ledger and fulltext-access log. The web log covers recorded query batches, not a reconstructed exhaustive search history.",
+  "pubmed_log": "resting_state_revision_20261123_pubmed.json",
+  "arxiv_metadata": "resting_state_revision_20261123_arxiv.json"
+}

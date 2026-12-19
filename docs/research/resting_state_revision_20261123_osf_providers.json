@@ -1,0 +1,328 @@
+{
+  "providers": {
+    "data": [
+      {
+        "id": "a759y:osfstorage",
+        "type": "files",
+        "attributes": {
+          "kind": "folder",
+          "name": "osfstorage",
+          "path": "/",
+          "node": "a759y",
+          "provider": "osfstorage"
+        },
+        "relationships": {
+          "files": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/files/osfstorage/",
+                "meta": {}
+              }
+            }
+          },
+          "root_folder": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/files/5f6363991d60a1005ab0168f/",
+                "meta": {}
+              }
+            },
+            "data": {
+              "id": "5f6363991d60a1005ab0168f",
+              "type": "files"
+            }
+          },
+          "target": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/",
+                "meta": {
+                  "type": "nodes"
+                }
+              }
+            },
+            "data": {
+              "type": "nodes",
+              "id": "a759y"
+            }
+          }
+        },
+        "links": {
+          "upload": "https://files.de-1.osf.io/v1/resources/a759y/providers/osfstorage/",
+          "new_folder": "https://files.de-1.osf.io/v1/resources/a759y/providers/osfstorage/?kind=folder",
+          "storage_addons": "https://api.osf.io/v2/addons/?filter%5Bcategories%5D=storage"
+        }
+      },
+      {
+        "id": "c2e96d41-43d7-4953-b75f-f9c8c3dc0a03",
+        "type": "files",
+        "attributes": {
+          "kind": "folder",
+          "path": "/",
+          "node": "a759y",
+          "provider": "dropbox"
+        },
+        "relationships": {
+          "files": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/files/dropbox/",
+                "meta": {}
+              }
+            }
+          },
+          "target": {
+            "links": {
+              "related": {
+                "href": "https://api.osf.io/v2/nodes/a759y/",
+                "meta": {
+                  "type": "nodes"
+                }
+              }
+            },
+            "data": {
+              "type": "nodes",
+              "id": "a759y"
+            }
+          }
+        },
+        "links": {
+          "upload": "https://files.osf.io/v1/resources/a759y/providers/dropbox/",
+          "new_folder": "https://files.osf.io/v1/resources/a759y/providers/dropbox/?kind=folder",
+          "storage_addons": "https://api.osf.io/v2/addons/?filter%5Bcategories%5D=storage"
+        }
+      }
+    ],
+    "links": {
+      "first": null,
+      "last": null,
+      "prev": null,
+      "next": null,
+      "meta": {
+        "total": 2,
+        "per_page": 10
+      }
+    },
+    "meta": {
+      "version": "2.0"
+    }
+  },
+  "dropbox": [
+    {
+      "url": "https://api.osf.io/v2/nodes/a759y/files/dropbox/",
+      "response": {
+        "data": [
+          {
+            "id": "641c46454395ac0bf8a82164",
+            "type": "files",
+            "attributes": {
+              "guid": "xzvnb",
+              "checkout": null,
+              "name": "retest.zip",
+              "kind": "file",
+              "path": "/retest.zip",
+              "size": null,
+              "provider": "dropbox",
+              "materialized_path": "/retest.zip",
+              "last_touched": "2026-11-23T13:43:55.798264",
+              "date_modified": "2023-03-23T09:27:35",
+              "date_created": "2023-03-23T09:27:35Z",
+              "extra": {
+                "hashes": {
+                  "md5": null,
+                  "sha256": null
+                }
+              },
+              "tags": [],
+              "current_user_can_comment": false,
+              "current_version": 1,
+              "show_as_unviewed": false
+            },
+            "relationships": {
+              "versions": {
+                "links": {
+                  "related": {
+                    "href": "https://api.osf.io/v2/files/641c46454395ac0bf8a82164/versions/",
+                    "meta": {}
+                  }
+                }
+              },
+              "comments": {
+                "links": {
+                  "related": {
+                    "href": "https://api.osf.io/v2/nodes/a759y/comments/?filter%5Btarget%5D=xzvnb",
+                    "meta": {}
+                  }
+                }
+              },
+              "node": {
+                "links": {
+                  "related": {
+                    "href": "https://api.osf.io/v2/nodes/a759y/",
+                    "meta": {}
+                  }
+                },
+                "data": {
+                  "id": "a759y",
+                  "type": "nodes"
+                }
+              },
+              "target": {
+                "links": {
+                  "related": {
+                    "href": "https://api.osf.io/v2/nodes/a759y/",
+                    "meta": {
+                      "type": "nodes"
+                    }
+                  }
+                },
+                "data": {
+                  "type": "nodes",
+                  "id": "a759y"
+                }
+              },
+              "cedar_metadata_records": {
+                "links": {
+                  "related": {
+                    "href": "https://api.osf.io/v2/files/641c46454395ac0bf8a82164/cedar_metadata_records/",
+                    "meta": {}
+                  }
+                }
+              }
+            },
+            "links": {
+              "info": "https://api.osf.io/v2/files/641c46454395ac0bf8a82164/",
+              "move": "https://files.osf.io/v1/resources/a759y/providers/dropbox/retest.zip",
+              "upload": "https://files.osf.io/v1/resources/a759y/providers/dropbox/retest.zip",
+              "delete": "https://files.osf.io/v1/resources/a759y/providers/dropbox/retest.zip",
+              "download": "https://osf.io/download/xzvnb/",
+              "render": "https://mfr.osf.io/render?url=https%3A%2F%2Fosf.io%2Fdownload%2Fxzvnb%2F%3Fdirect%26mode%3Drender",
+              "html": "https://osf.io/a759y/files/dropbox/retest.zip",
+              "self": "https://api.osf.io/v2/files/641c46454395ac0bf8a82164/",
+              "iri": "https://osf.io/xzvnb"
+            }
+          },
+          {
+            "id": "641c46454395ac0bf8a82166",
+            "type": "files",
+            "attributes": {
+              "guid": "kb7zd",
+              "checkout": null,
+              "name": "test.zip",
+              "kind": "file",
+              "path": "/test.zip",
+              "size": null,
+              "provider": "dropbox",
+              "materialized_path": "/test.zip",
+              "last_touched": "2026-11-23T13:43:55.803469",
+              "date_modified": "2023-03-23T10:33:22",
+              "date_created": "2023-03-23T10:33:22Z",
+              "extra": {
+                "hashes": {
+                  "md5": null,
+                  "sha256": null
+                }
+              },
+              "tags": [],
+              "current_user_can_comment": false,
+              "current_version": 1,
+              "show_as_unviewed": false
+            },
+            "relationships": {
+              "versions": {
+                "links": {
+                  "related": {
+                    "href": "https://api.osf.io/v2/files/641c46454395ac0bf8a82166/versions/",
+                    "meta": {}
+                  }
+                }
+              },
+              "comments": {
+                "links": {
+                  "related": {
+                    "href": "https://api.osf.io/v2/nodes/a759y/comments/?filter%5Btarget%5D=kb7zd",
+                    "meta": {}
+                  }
+                }
+              },
+              "node": {
+                "links": {
+                  "related": {
+                    "href": "https://api.osf.io/v2/nodes/a759y/",
+                    "meta": {}
+                  }
+                },
+                "data": {
+                  "id": "a759y",
+                  "type": "nodes"
+                }
+              },
+              "target": {
+                "links": {
+                  "related": {
+                    "href": "https://api.osf.io/v2/nodes/a759y/",
+                    "meta": {
+                      "type": "nodes"
+                    }
+                  }
+                },
+                "data": {
+                  "type": "nodes",
+                  "id": "a759y"
+                }
+              },
+              "cedar_metadata_records": {
+                "links": {
+                  "related": {
+                    "href": "https://api.osf.io/v2/files/641c46454395ac0bf8a82166/cedar_metadata_records/",
+                    "meta": {}
+                  }
+                }
+              }
+            },
+            "links": {
+              "info": "https://api.osf.io/v2/files/641c46454395ac0bf8a82166/",
+              "move": "https://files.osf.io/v1/resources/a759y/providers/dropbox/test.zip",
+              "upload": "https://files.osf.io/v1/resources/a759y/providers/dropbox/test.zip",
+              "delete": "https://files.osf.io/v1/resources/a759y/providers/dropbox/test.zip",
+              "download": "https://osf.io/download/kb7zd/",
+              "render": "https://mfr.osf.io/render?url=https%3A%2F%2Fosf.io%2Fdownload%2Fkb7zd%2F%3Fdirect%26mode%3Drender",
+              "html": "https://osf.io/a759y/files/dropbox/test.zip",
+              "self": "https://api.osf.io/v2/files/641c46454395ac0bf8a82166/",
+              "iri": "https://osf.io/kb7zd"
+            }
+          }
+        ],
+        "links": {
+          "first": null,
+          "last": null,
+          "prev": null,
+          "next": null,
+          "meta": {
+            "total": 2,
+            "per_page": 10
+          }
+        },
+        "meta": {
+          "version": "2.0"
+        }
+      }
+    }
+  ],
+  "archive_access_probes": [
+    {
+      "name": "retest.zip",
+      "url": "https://osf.io/download/xzvnb/",
+      "status": 200,
+      "content_range": null,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "test.zip",
+      "url": "https://osf.io/download/kb7zd/",
+      "status": 200,
+      "content_range": null,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

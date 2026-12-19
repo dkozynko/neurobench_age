@@ -1,0 +1,24 @@
+dataset,kind,stage_or_reason,people,represented_sessions,rest_recordings,longitudinal_recording_pairs,detail
+HBN,inventory,participants.tsv,257,,,,
+HBN,inventory,resting_task_files,223,223,223,0,RestingState availability flags matched to snapshot .set paths
+HBN,checkpoint,rest_window_verified,220,220,220,0,
+HBN,checkpoint,signal_decoded,220,220,220,0,
+HBN,exclusion,fewer_than_two_clean_epochs,57,57,57,0,
+HBN,exclusion,manifest_resting_state_unavailable,34,0,0,0,
+HBN,exclusion,no_verified_120s_rest_interval,3,3,3,0,
+HBN,checkpoint,passed_QC,163,163,163,0,
+HBN,QC_breakdown,accepted_2_of_3_epochs,28,28,28,0,
+HBN,QC_breakdown,accepted_3_of_3_epochs,135,135,135,0,
+LEMON,inventory,MPI_demographic_table,227,,,,
+LEMON,inventory,BIDS_EEG_people_linked_to_MPI,215,215,215,0,BIDS sex missing for every row; exact-key join to MPI CSV
+LEMON,exclusion,MPI_ID_without_BIDS_EEG,12,0,0,0,
+LEMON,checkpoint,rest_window_verified,213,213,213,0,
+LEMON,checkpoint,signal_decoded,213,213,213,0,
+LEMON,exclusion,missing_rest_events,1,1,1,0,
+LEMON,exclusion,unverified_rest_interval,1,1,1,0,
+LEMON,checkpoint,passed_QC,213,213,213,0,
+LEMON,QC_breakdown,accepted_2_of_3_epochs,2,2,2,0,
+LEMON,QC_breakdown,accepted_3_of_3_epochs,211,211,211,0,
+HBN,role,labelled_source,163,163,163,0,
+LEMON,role,unlabelled_calibration,40,40,40,0,
+LEMON,role,held_out_people,173,173,173,0,Two predictions per test recording; longitudinal recording pairs = 0

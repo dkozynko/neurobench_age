@@ -1,0 +1,14 @@
+{
+  "started_utc": "2026-12-19T08:23:58.655992+00:00",
+  "finished_utc": "2026-12-19T08:25:32.850354+00:00",
+  "elapsed_seconds": 94.19451604108326,
+  "split_sha256": "ea96a94df5e7a2aa873ba2204e47ccc46de3fe2625dafb003a9302bd155cbad6",
+  "edf_files_verified": 218,
+  "edf_bytes": 278050848,
+  "metadata_bytes": {
+    "SHA256SUMS.txt": 259919,
+    "RECORDS": 25942,
+    "64_channel_sharbrough.png": 63288
+  },
+  "downloader_sha256": "da37286e6cdd3a16b2bac9eb742570dc0c1caf118ec11c832d11a592200d3368"
+}

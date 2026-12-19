@@ -1,0 +1,2446 @@
+{
+  "date": "2026-11-30",
+  "review": "Targeted single-reviewer prior-art search, not an exhaustive systematic review. Bibliographic search and forward citations are independent overlapping routes. Returned display strings from web search include discovery-only items; shortlisted findings and their interpretation are given in the accompanying report.",
+  "screening": {
+    "europe_pmc_unique_doi_or_source_id": 153,
+    "openalex_unique_citing_works": 96,
+    "web_query_count_in_recorded_batches": 55,
+    "formal_queries_use_title_abstract_with_first_publication_date_filter": "1900-01-01 through 2026-11-30",
+    "supplement": "Manual source verification, alternative publisher lookups, dataset documentation and citation chaining are additional."
+  },
+  "europe_pmc": [
+    {
+      "group": "A",
+      "query": "TITLE_ABS:(EEG OR electroencephalogra*) AND TITLE_ABS:(\"eyes closed\" OR \"resting state\" OR \"resting EEG\") AND TITLE_ABS:(\"vigilance regulation\" OR \"arousal regulation\" OR \"vigilance decline\" OR \"arousal stability\" OR \"alpha attenuation\" OR VIGALL)",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=(TITLE_ABS%3A(EEG%20OR%20electroencephalogra*)%20AND%20TITLE_ABS%3A(%22eyes%20closed%22%20OR%20%22resting%20state%22%20OR%20%22resting%20EEG%22)%20AND%20TITLE_ABS%3A(%22vigilance%20regulation%22%20OR%20%22arousal%20regulation%22%20OR%20%22vigilance%20decline%22%20OR%20%22arousal%20stability%22%20OR%20%22alpha%20attenuation%22%20OR%20VIGALL))%20AND%20FIRST_PDATE%3A%5B1900-01-01%20TO%202026-11-30%5D&format=json&pageSize=225&resultType=lite",
+      "hitCount": 67,
+      "items": [
+        {
+          "id": "41589606",
+          "source": "MED",
+          "doi": "10.1111/nyas.70194",
+          "year": "2026",
+          "title": "Periodic and Aperiodic Electroencephalographic Rhythms During Vigilance Transitions in Alzheimer's Disease Mild Cognitive Impairment."
+        },
+        {
+          "id": "42606304",
+          "source": "MED",
+          "doi": "10.1177/15500594261471242",
+          "year": "2026",
+          "title": "Clinical EEG In Modern Psychiatry: Diagnostics and Prediction."
+        },
+        {
+          "id": "PPR1325818",
+          "source": "PPR",
+          "doi": "10.21203/rs.3.rs-11118324/v1",
+          "year": "2026",
+          "title": "Artifact Removal Quality Assessment (ARQA): A Recording-Level Audit of EEG Artifact Removal Using Internal Preservation Controls"
+        },
+        {
+          "id": "39316999",
+          "source": "MED",
+          "doi": "10.1016/j.psychres.2024.116165",
+          "year": "2024",
+          "title": "EEG measures of brain arousal in relation to symptom improvement in patients with major depressive disorder: Results from a randomized placebo-controlled clinical trial."
+        },
+        {
+          "id": "42609404",
+          "source": "MED",
+          "doi": "10.3389/fnins.2026.1910878",
+          "year": "2026",
+          "title": "Exploring the differences in neural oscillation mechanisms before and after sleep deprivation."
+        },
+        {
+          "id": "41834908",
+          "source": "MED",
+          "doi": "10.3389/fnhum.2026.1665301",
+          "year": "2026",
+          "title": "EEG alpha reactivity in cognitive aging and dementia: clinical implications and cholinergic mechanisms."
+        },
+        {
+          "id": "37749014",
+          "source": "MED",
+          "doi": "10.1016/j.clinph.2023.08.018",
+          "year": "2023",
+          "title": "EEG wakefulness regulation in transdiagnostic patients after a recent suicide attempt."
+        },
+        {
+          "id": "42168727",
+          "source": "MED",
+          "doi": "10.1007/s11357-026-02325-5",
+          "year": "2026",
+          "title": "Abnormal periodic and aperiodic resting-state electroencephalographic markers in Lewy body and Alzheimer's diseases with cognitive decline."
+        },
+        {
+          "id": "41700307",
+          "source": "MED",
+          "doi": "10.1002/dad2.70275",
+          "year": "2026",
+          "title": "EEG network reorganization across Alzheimer's disease, frontotemporal dementia, and dementia with Lewy bodies."
+        },
+        {
+          "id": "38087743",
+          "source": "MED",
+          "doi": "10.1016/j.bja.2023.10.037",
+          "year": "2024",
+          "title": "Preoperative electroencephalographic alpha-power changes with eyes opening are associated with postoperative attention impairment and inattention-related delirium severity."
+        },
+        {
+          "id": "40498398",
+          "source": "MED",
+          "doi": "10.1007/s11357-025-01703-9",
+          "year": "2026",
+          "title": "The compensatory effect of education as revealed by resting-state electroencephalographic alpha rhythms in patients with dementia due to Parkinson's disease: findings from an exploratory study."
+        },
+        {
+          "id": "41398345",
+          "source": "MED",
+          "doi": "10.1038/s41598-025-28070-x",
+          "year": "2025",
+          "title": "NeuroFusionNet: a hybrid EEG feature fusion framework for accurate and explainable Alzheimer's Disease detection."
+        },
+        {
+          "id": "38272875",
+          "source": "MED",
+          "doi": "10.1038/s41398-024-02761-x",
+          "year": "2024",
+          "title": "EEG-vigilance regulation is associated with and predicts ketamine response in major depressive disorder."
+        },
+        {
+          "id": "31773256",
+          "source": "MED",
+          "doi": "10.1007/s00406-019-01085-y",
+          "year": "2020",
+          "title": "Is brain arousal regulation a predictor of response to psychostimulant therapy in adult ADHD patients?"
+        },
+        {
+          "id": "38416284",
+          "source": "MED",
+          "doi": "10.1007/s10548-024-01038-2",
+          "year": "2024",
+          "title": "Altered EEG Patterns in Individuals with Disorganized Attachment: An EEG Microstates Study."
+        },
+        {
+          "id": "38142464",
+          "source": "MED",
+          "doi": "10.1016/j.neurobiolaging.2023.11.010",
+          "year": "2024",
+          "title": "Poor reactivity of posterior electroencephalographic alpha rhythms during the eyes open condition in patients with dementia due to Parkinson's disease."
+        },
+        {
+          "id": "38250266",
+          "source": "MED",
+          "doi": "10.3389/fpsyt.2023.1294314",
+          "year": "2023",
+          "title": "The impact of emotional dysregulation and comorbid depressive symptoms on clinical features, brain arousal, and treatment response in adults with ADHD."
+        },
+        {
+          "id": "34729551",
+          "source": "MED",
+          "doi": "10.1016/j.ibneur.2021.09.002",
+          "year": "2021",
+          "title": "EEG revealed improved vigilance regulation after stress exposure under Nx4 - A randomized, placebo-controlled, double-blind, cross-over trial."
+        },
+        {
+          "id": "34175743",
+          "source": "MED",
+          "doi": "10.1016/j.jpsychires.2021.06.021",
+          "year": "2021",
+          "title": "NeuroPharm study: EEG wakefulness regulation as a biomarker in MDD."
+        },
+        {
+          "id": "35633803",
+          "source": "MED",
+          "doi": "10.3389/fpsyt.2022.820090",
+          "year": "2022",
+          "title": "Possible Effects of Bright Light Therapy on Electroencephalogram-Vigilance in the Treatment of Depression in Adolescents: A Pilot Study."
+        },
+        {
+          "id": "38351626",
+          "source": "MED",
+          "doi": "10.1111/jsr.14170",
+          "year": "2024",
+          "title": "Sleepy without stimulation: subjective and objective sleepiness in actigraphy-verified natural short sleepers."
+        },
+        {
+          "id": "29291475",
+          "source": "MED",
+          "doi": "10.1016/j.psychres.2017.12.043",
+          "year": "2018",
+          "title": "Brain arousal regulation in adults with attention-deficit/hyperactivity disorder (ADHD)."
+        },
+        {
+          "id": "36536080",
+          "source": "MED",
+          "doi": "10.1007/s10548-022-00933-w",
+          "year": "2023",
+          "title": "Effect of Acoustic fMRI-Scanner Noise on the Human Resting State."
+        },
+        {
+          "id": "41343912",
+          "source": "MED",
+          "doi": "10.1016/j.neurobiolaging.2025.11.008",
+          "year": "2026",
+          "title": "Electroencephalography, pupillometry, and behavioral evidence for locus coeruleus-noradrenaline system related tonic hyperactivity in older adults."
+        },
+        {
+          "id": "34679337",
+          "source": "MED",
+          "doi": "10.3390/brainsci11101272",
+          "year": "2021",
+          "title": "The Big Five Personality Traits and Brain Arousal in the Resting State."
+        },
+        {
+          "id": "33171860",
+          "source": "MED",
+          "doi": "10.3390/brainsci10110830",
+          "year": "2020",
+          "title": "Enhanced Vigilance Stability during Daytime in Insomnia Disorder."
+        },
+        {
+          "id": "PPR671746",
+          "source": "PPR",
+          "doi": "10.21203/rs.3.rs-3006924/v1",
+          "year": "2023",
+          "title": "Altered EEG patterns in individuals with disorganized attachment: an EEG microstates study"
+        },
+        {
+          "id": "36330876",
+          "source": "MED",
+          "doi": "10.1016/j.ijpsycho.2022.10.011",
+          "year": "2022",
+          "title": "What a single electroencephalographic (EEG) channel can tell us about patients with dementia due to Alzheimer's disease."
+        },
+        {
+          "id": "38249536",
+          "source": "MED",
+          "doi": "10.17816/cp6140",
+          "year": "2023",
+          "title": "EEG alpha band characteristics in patients with a depressive episode within recurrent and bipolar depression."
+        },
+        {
+          "id": "30182751",
+          "source": "MED",
+          "doi": "10.1177/1550059418795578",
+          "year": "2019",
+          "title": "Resting EEG Measures of Brain Arousal in a Multisite Study of Major Depression."
+        },
+        {
+          "id": "34777030",
+          "source": "MED",
+          "doi": "10.3389/fpsyt.2021.633880",
+          "year": "2021",
+          "title": "Brain Arousal as Measured by EEG-Assessment Differs Between Children and Adolescents With Attention-Deficit/Hyperactivity Disorder (ADHD) and Depression."
+        },
+        {
+          "id": "28605521",
+          "source": "MED",
+          "doi": "10.1093/sleep/zsx099",
+          "year": "2017",
+          "title": "Recorded and Reported Sleepiness: The Association Between Brain Arousal in Resting State and Subjective Daytime Sleepiness."
+        },
+        {
+          "id": "PPR230761",
+          "source": "PPR",
+          "doi": "10.1101/2020.10.26.354647",
+          "year": "2020",
+          "title": "The Big Five personality traits and CNS arousal in the resting state"
+        },
+        {
+          "id": "26509803",
+          "source": "MED",
+          "doi": "10.1159/000437438",
+          "year": "2015",
+          "title": "Brain Arousal Regulation in Carriers of Bipolar Disorder Risk Alleles."
+        },
+        {
+          "id": "33112650",
+          "source": "MED",
+          "doi": "10.1089/brain.2019.0731",
+          "year": "2020",
+          "title": "Integration of Simultaneous Resting-State Electroencephalography, Functional Magnetic Resonance Imaging, and Eye-Tracker Methods to Determine and Verify Electroencephalography Vigilance Measure."
+        },
+        {
+          "id": "30448695",
+          "source": "MED",
+          "doi": "10.1016/j.jpsychires.2018.11.003",
+          "year": "2019",
+          "title": "Brain arousal regulation in SSRI-medicated patients with major depression."
+        },
+        {
+          "id": "26812192",
+          "source": "MED",
+          "doi": "10.1159/000441190",
+          "year": "2016",
+          "title": "Impact of Serum Cytokine Levels on EEG-Measured Arousal Regulation in Patients with Major Depressive Disorder and Healthy Controls."
+        },
+        {
+          "id": "30796933",
+          "source": "MED",
+          "doi": "10.1016/j.ijpsycho.2019.02.007",
+          "year": "2019",
+          "title": "EEG-vigilance regulation in Borderline Personality Disorder."
+        },
+        {
+          "id": "28345662",
+          "source": "MED",
+          "doi": "10.1038/srep45187",
+          "year": "2017",
+          "title": "Brain arousal regulation as response predictor for antidepressant therapy in major depression."
+        },
+        {
+          "id": "32824904",
+          "source": "MED",
+          "doi": "10.3390/brainsci10090569",
+          "year": "2020",
+          "title": "Fatigue in Cancer and Neuroinflammatory and Autoimmune Disease: CNS Arousal Matters."
+        },
+        {
+          "id": "25224885",
+          "source": "MED",
+          "doi": "10.1111/1440-1681.12311",
+          "year": "2014",
+          "title": "Alpha attenuation soon after closing the eyes as an objective indicator of sleepiness."
+        },
+        {
+          "id": "32352973",
+          "source": "MED",
+          "doi": "10.1371/journal.pcbi.1007662",
+          "year": "2020",
+          "title": "Inferring a simple mechanism for alpha-blocking by fitting a neural population model to EEG spectra."
+        },
+        {
+          "id": "33114486",
+          "source": "MED",
+          "doi": "10.3390/jcm9113425",
+          "year": "2020",
+          "title": "Daytime Neurophysiological Hyperarousal in Chronic Insomnia: A Study of qEEG."
+        },
+        {
+          "id": "28826021",
+          "source": "MED",
+          "doi": "10.1016/j.clinph.2017.07.406",
+          "year": "2017",
+          "title": "EEG-arousal regulation as predictor of treatment response in patients suffering from obsessive compulsive disorder."
+        },
+        {
+          "id": "35767236",
+          "source": "MED",
+          "doi": "10.23736/s2724-5683.22.06066-5",
+          "year": "2023",
+          "title": "Neural interfaces to monitor Interventional Cardiologists' mental workload: GAME-ON SAGA."
+        },
+        {
+          "id": "24997891",
+          "source": "MED",
+          "doi": "10.1007/s12402-014-0144-z",
+          "year": "2014",
+          "title": "Hyperactivity and sensation seeking as autoregulatory attempts to stabilize brain arousal in ADHD and mania?"
+        },
+        {
+          "id": "23022038",
+          "source": "MED",
+          "doi": "10.1016/j.clinph.2012.08.018",
+          "year": "2013",
+          "title": "EEG-vigilance regulation during the resting state in obsessive-compulsive disorder."
+        },
+        {
+          "id": "29877060",
+          "source": "MED",
+          "doi": "10.1002/brb3.1007",
+          "year": "2018",
+          "title": "Exposure to attachment narratives dynamically modulates cortical arousal during the resting state in the listener."
+        },
+        {
+          "id": "32300312",
+          "source": "MED",
+          "doi": "10.3389/fpsyt.2020.00200",
+          "year": "2020",
+          "title": "Reported and Recorded Sleepiness in Obesity and Depression."
+        },
+        {
+          "id": "29703947",
+          "source": "MED",
+          "doi": "10.1038/s41380-018-0052-2",
+          "year": "2019",
+          "title": "Human brain arousal in the resting state: a genome-wide association study."
+        },
+        {
+          "id": "PPR109630",
+          "source": "PPR",
+          "doi": "10.1101/2020.01.20.912386",
+          "year": "2020",
+          "title": "Inferring a simple mechanism for alpha-blocking by fitting a neural population model to EEG spectra"
+        },
+        {
+          "id": "29642849",
+          "source": "MED",
+          "doi": "10.1186/s12868-018-0419-y",
+          "year": "2018",
+          "title": "Impact of brain arousal and time-on-task on autonomic nervous system activity in the wake-sleep transition."
+        },
+        {
+          "id": "27148829",
+          "source": "MED",
+          "doi": "10.1080/07420528.2016.1178275",
+          "year": "2016",
+          "title": "Time to wake up: No impact of COMT Val158Met gene variation on circadian preferences, arousal regulation and sleep."
+        },
+        {
+          "id": "19945506",
+          "source": "MED",
+          "doi": "10.1016/j.neulet.2009.11.053",
+          "year": "2010",
+          "title": "Relation between resting EEG to cognitive performance and clinical symptoms in adults with attention-deficit/hyperactivity disorder."
+        },
+        {
+          "id": "28122495",
+          "source": "MED",
+          "doi": "10.1186/s12868-017-0340-9",
+          "year": "2017",
+          "title": "Evoked potentials and behavioral performance during different states of brain arousal."
+        },
+        {
+          "id": "32925046",
+          "source": "MED",
+          "doi": "10.3233/jad-200442",
+          "year": "2020",
+          "title": "Decreased Alpha Reactivity from Eyes-Closed to Eyes-Open in Non-Demented Older Adults with Alzheimer's Disease: A Combined EEG and [18F]florbetaben PET Study."
+        },
+        {
+          "id": "22998925",
+          "source": "MED",
+          "doi": "10.1186/1744-9081-8-50",
+          "year": "2012",
+          "title": "Time perception at different EEG-vigilance levels."
+        },
+        {
+          "id": "21722018",
+          "source": "MED",
+          "doi": "10.3109/15622975.2011.579164",
+          "year": "2012",
+          "title": "Hyperstable regulation of vigilance in patients with major depressive disorder."
+        },
+        {
+          "id": "21247259",
+          "source": "MED",
+          "doi": "10.3109/15622975.2010.545434",
+          "year": "2012",
+          "title": "Unstable EEG-vigilance in patients with cancer-related fatigue (CRF) in comparison to healthy controls."
+        },
+        {
+          "id": "26901357",
+          "source": "MED",
+          "doi": "10.1159/000437435",
+          "year": "2015",
+          "title": "Personalized Medicine: Review and Perspectives of Promising Baseline EEG Biomarkers in Major Depressive Disorder and Attention Deficit Hyperactivity Disorder."
+        },
+        {
+          "id": "20382071",
+          "source": "MED",
+          "doi": "10.1016/j.clinph.2010.03.021",
+          "year": "2010",
+          "title": "EEG-vigilance and response to stimulants in paediatric patients with attention deficit/hyperactivity disorder."
+        },
+        {
+          "id": "25754191",
+          "source": "MED",
+          "doi": "10.1111/jsr.12290",
+          "year": "2015",
+          "title": "Objective markers for sleep propensity: comparison between the Multiple Sleep Latency Test and the Vigilance Algorithm Leipzig."
+        },
+        {
+          "id": "17485865",
+          "source": "MED",
+          "doi": "10.2486/indhealth.45.217",
+          "year": "2007",
+          "title": "Effects of short-term exposure to whole-body vibration on wakefulness level."
+        },
+        {
+          "id": "17691225",
+          "source": "MED",
+          "doi": "10.55782/ane-2007-1645",
+          "year": "2007",
+          "title": "On light as an alerting stimulus at night."
+        },
+        {
+          "id": "9231951",
+          "source": "MED",
+          "doi": "10.1093/sleep/20.4.258",
+          "year": "1997",
+          "title": "The alpha attenuation test: assessing excessive daytime sleepiness in narcolepsy-cataplexy."
+        },
+        {
+          "id": "3350710",
+          "source": "MED",
+          "year": "1988",
+          "title": "Event-related EEG-spectra in a concept formation task."
+        },
+        {
+          "id": "989375",
+          "source": "MED",
+          "year": "1976",
+          "title": "[EEG aspects of waking-sleep behaviour and the chronophysiology of endogenous depressions]."
+        }
+      ]
+    },
+    {
+      "group": "B",
+      "query": "TITLE_ABS:(EEG OR electroencephalogra*) AND TITLE_ABS:(\"resting state\" OR \"resting EEG\" OR \"eyes closed\") AND TITLE_ABS:(forecast* OR \"future states\" OR \"future activity\" OR \"future dynamics\" OR \"initial minute\" OR \"first minute\")",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=(TITLE_ABS%3A(EEG%20OR%20electroencephalogra*)%20AND%20TITLE_ABS%3A(%22resting%20state%22%20OR%20%22resting%20EEG%22%20OR%20%22eyes%20closed%22)%20AND%20TITLE_ABS%3A(forecast*%20OR%20%22future%20states%22%20OR%20%22future%20activity%22%20OR%20%22future%20dynamics%22%20OR%20%22initial%20minute%22%20OR%20%22first%20minute%22))%20AND%20FIRST_PDATE%3A%5B1900-01-01%20TO%202026-11-30%5D&format=json&pageSize=225&resultType=lite",
+      "hitCount": 32,
+      "items": [
+        {
+          "id": "42739231",
+          "source": "MED",
+          "doi": "10.3390/diagnostics16172801",
+          "year": "2026",
+          "title": "Beside Resting-State EEG in the Diagnosis and Prognosis of Patients with Disorders of Consciousness."
+        },
+        {
+          "id": "42217010",
+          "source": "MED",
+          "doi": "10.1007/s00787-026-03050-2",
+          "year": "2026",
+          "title": "Analysis of electroencephalogram microstates and spectral power in children and adolescents with attention deficit hyperactivity disorder."
+        },
+        {
+          "id": "41682987",
+          "source": "MED",
+          "doi": "10.3390/jcm15031306",
+          "year": "2026",
+          "title": "Mapping Executive Function Performance Based on Resting-State EEG in Healthy Individuals: A Systematic and Mechanistic Review."
+        },
+        {
+          "id": "41483580",
+          "source": "MED",
+          "doi": "10.1016/j.pscychresns.2025.112121",
+          "year": "2026",
+          "title": "EEG biomarkers for a precision-medicine approach to noninvasive brain stimulation for major depressive disorder."
+        },
+        {
+          "id": "41701004",
+          "source": "MED",
+          "doi": "10.1002/epi4.70235",
+          "year": "2026",
+          "title": "Out of the lab, into real life: Evaluating at-home EEG self-monitoring."
+        },
+        {
+          "id": "41197164",
+          "source": "MED",
+          "doi": "10.1088/1741-2552/ae1c6f",
+          "year": "2025",
+          "title": "Toward in-silico data assessment for passive BCIs: generating EEG rhythms with GANs."
+        },
+        {
+          "id": "PPR1267408",
+          "source": "PPR",
+          "doi": "10.64898/2026.03.12.26348225",
+          "year": "2026",
+          "title": "Peak alpha frequency as a neural marker of postoperative pain outcomes in spinal fusion surgery"
+        },
+        {
+          "id": "PPR1096061",
+          "source": "PPR",
+          "doi": "10.21203/rs.3.rs-7771697/v1",
+          "year": "2025",
+          "title": "EEG Biomarkers for a Precision-Medicine Approach to Noninvasive Brain Stimulation for Major Depressive Disorder"
+        },
+        {
+          "id": "40030141",
+          "source": "MED",
+          "doi": "10.1162/neco_a_01743",
+          "year": "2025",
+          "title": "Enhanced EEG Forecasting: A Probabilistic Deep Learning Approach."
+        },
+        {
+          "id": "PPR1139281",
+          "source": "PPR",
+          "doi": "10.31234/osf.io/eancd_v1",
+          "year": "2026",
+          "title": "Birds of a Feather: Intrinsic neural alignment and personality jointly forecast the emergence of human friendship"
+        },
+        {
+          "id": "40644369",
+          "source": "MED",
+          "doi": "10.1162/jocn.a.70",
+          "year": "2025",
+          "title": "Electroencephalography Connectome-based Predictive Modeling of Nonverbal Intelligence Level in Healthy Individuals."
+        },
+        {
+          "id": "PPR1107325",
+          "source": "PPR",
+          "doi": "10.1101/2025.10.21.25338468",
+          "year": "2025",
+          "title": "Machine Learning Analysis of Routine EEG Accurately Predicts Anti-Seizure Medication Response"
+        },
+        {
+          "id": "PPR788468",
+          "source": "PPR",
+          "doi": "10.1101/2024.01.16.575836",
+          "year": "2024",
+          "title": "Enhanced EEG Forecasting: A Probabilistic Deep Learning Approach"
+        },
+        {
+          "id": "PPR935187",
+          "source": "PPR",
+          "doi": "10.1101/2024.11.04.621793",
+          "year": "2024",
+          "title": "EEG connectome-based predictive modeling of nonverbal intelligence level in healthy subjects"
+        },
+        {
+          "id": "38683718",
+          "source": "MED",
+          "doi": "10.1109/tnsre.2024.3394471",
+          "year": "2024",
+          "title": "Extracting Stress-Related EEG Patterns From Pre-Sleep EEG for Forecasting Slow-Wave Sleep Deficiency."
+        },
+        {
+          "id": "PPR1044786",
+          "source": "PPR",
+          "doi": "10.20944/preprints202507.0039.v1",
+          "year": "2025",
+          "title": "Predicting State Anxiety Level Change by EEG Parameters: A Pilot Study in Two Museum Settings"
+        },
+        {
+          "id": "40867186",
+          "source": "MED",
+          "doi": "10.3390/brainsci15080855",
+          "year": "2025",
+          "title": "Predicting State Anxiety Level Change Using EEG Parameters: A Pilot Study in Two Museum Settings."
+        },
+        {
+          "id": "36481871",
+          "source": "MED",
+          "doi": "10.1111/epi.17480",
+          "year": "2023",
+          "title": "Daily resting-state intracranial EEG connectivity for seizure risk forecasts."
+        },
+        {
+          "id": "36891599",
+          "source": "MED",
+          "doi": "10.30773/pi.2022.0294",
+          "year": "2023",
+          "title": "The Usefulness of Quantitative Electroencephalography in Diagnosis and Severity Evaluation of Delirium: A Retrospective Study."
+        },
+        {
+          "id": "PPR551753",
+          "source": "PPR",
+          "doi": "10.21203/rs.3.rs-2092561/v1",
+          "year": "2022",
+          "title": "Resting-State EEG Reveals Abnormal Microstates Characteristics of Depression with Insomnia"
+        },
+        {
+          "id": "37783038",
+          "source": "MED",
+          "doi": "10.1016/j.eplepsyres.2023.107232",
+          "year": "2023",
+          "title": "Can heart rate variability identify a high-risk state of upcoming seizure?"
+        },
+        {
+          "id": "38043370",
+          "source": "MED",
+          "doi": "10.1016/j.pscychresns.2023.111764",
+          "year": "2024",
+          "title": "Non-linear processing and reinforcement learning to predict rTMS treatment response in depression."
+        },
+        {
+          "id": "25224885",
+          "source": "MED",
+          "doi": "10.1111/1440-1681.12311",
+          "year": "2014",
+          "title": "Alpha attenuation soon after closing the eyes as an objective indicator of sleepiness."
+        },
+        {
+          "id": "34653002",
+          "source": "MED",
+          "doi": "10.1109/tnsre.2021.3120369",
+          "year": "2021",
+          "title": "Innate Muscle Patterns Reproduction During Afferent Somatosensory Input With Vojta Therapy in Healthy Adults. A Randomized Controlled Trial."
+        },
+        {
+          "id": "35741673",
+          "source": "MED",
+          "doi": "10.3390/brainsci12060788",
+          "year": "2022",
+          "title": "A Brief Introduction to Magnetoencephalography (MEG) and Its Clinical Applications."
+        },
+        {
+          "id": "25166725",
+          "source": "MED",
+          "doi": "10.1378/chest.13-3050",
+          "year": "2015",
+          "title": "Delirium detection using EEG: what and how to measure."
+        },
+        {
+          "id": "35360238",
+          "source": "MED",
+          "doi": "10.3389/fphys.2022.817268",
+          "year": "2022",
+          "title": "Real-Time Algorithm for Detrended Cross-Correlation Analysis of Long-Range Coupled Processes."
+        },
+        {
+          "id": "27733638",
+          "source": "MED",
+          "doi": "10.1177/1550059416673271",
+          "year": "2017",
+          "title": "Generalizability of Frequency Weighting Curve for Extraction of Spectral Drowsy Component From the EEG Signals Recorded in Eyes-Closed Condition."
+        },
+        {
+          "id": "10487785",
+          "source": "MED",
+          "doi": "10.1006/ccog.1999.0403",
+          "year": "1999",
+          "title": "Autonomic and EEG patterns during eyes-closed rest and transcendental meditation (TM) practice: the basis for a neural model of TM practice."
+        },
+        {
+          "id": "7800159",
+          "source": "MED",
+          "doi": "10.1159/000119147",
+          "year": "1994",
+          "title": "Diazepam and sulpiride effects on frequency domain EEG source locations."
+        },
+        {
+          "id": "16115797",
+          "source": "MED",
+          "doi": "10.1016/j.clinph.2005.06.011",
+          "year": "2005",
+          "title": "Nonlinear dynamical analysis of EEG and MEG: review of an emerging field."
+        },
+        {
+          "id": "10574295",
+          "source": "MED",
+          "doi": "10.1016/s1388-2457(99)00099-1",
+          "year": "1999",
+          "title": "Dynamics of the human alpha rhythm: evidence for non-linearity?"
+        }
+      ]
+    },
+    {
+      "group": "C",
+      "query": "TITLE_ABS:(EEG OR electroencephalogra*) AND TITLE_ABS:(\"resting state\" OR \"eyes closed\" OR \"resting EEG\") AND TITLE_ABS:(\"nonlinear prediction\" OR \"non-linear prediction\" OR \"long-range temporal correlations\" OR \"time-lagged\" OR \"temporal predictability\") AND TITLE_ABS:(individual OR subject* OR surrogate* OR test-retest)",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=(TITLE_ABS%3A(EEG%20OR%20electroencephalogra*)%20AND%20TITLE_ABS%3A(%22resting%20state%22%20OR%20%22eyes%20closed%22%20OR%20%22resting%20EEG%22)%20AND%20TITLE_ABS%3A(%22nonlinear%20prediction%22%20OR%20%22non-linear%20prediction%22%20OR%20%22long-range%20temporal%20correlations%22%20OR%20%22time-lagged%22%20OR%20%22temporal%20predictability%22)%20AND%20TITLE_ABS%3A(individual%20OR%20subject*%20OR%20surrogate*%20OR%20test-retest))%20AND%20FIRST_PDATE%3A%5B1900-01-01%20TO%202026-11-30%5D&format=json&pageSize=225&resultType=lite",
+      "hitCount": 49,
+      "items": [
+        {
+          "id": "PPR1208569",
+          "source": "PPR",
+          "doi": "10.31234/osf.io/jckyh_v1",
+          "year": "2026",
+          "title": "Association between Anomalous Subjective Recall and Long-Range Temporal Correlations in Resting-State EEG: An Individual-Differences Study of Depersonalization Tendency"
+        },
+        {
+          "id": "PPR1359714",
+          "source": "PPR",
+          "doi": "10.64898/2026.11.04.764182",
+          "year": "2026",
+          "title": "Age-specific pediatric templates improve EEG source-reconstructed biomarkers in children"
+        },
+        {
+          "id": "PPR1350321",
+          "source": "PPR",
+          "doi": "10.31234/osf.io/34jhy_v4",
+          "year": "2026",
+          "title": "Resting-state alpha scale-free dynamics predict individual differences in the balance between reward-learned and preference-based values during free choice"
+        },
+        {
+          "id": "PPR1297545",
+          "source": "PPR",
+          "doi": "10.64898/2026.08.07.743470",
+          "year": "2026",
+          "title": "Near-critical brain dynamics track effortlessness during meditation"
+        },
+        {
+          "id": "42096869",
+          "source": "MED",
+          "doi": "10.1016/j.addbeh.2026.108730",
+          "year": "2026",
+          "title": "Abnormal temporal dynamics of high-frequency neural oscillations are associated with poor sleep quality in abstinent patients with alcohol use disorders."
+        },
+        {
+          "id": "41675691",
+          "source": "MED",
+          "doi": "10.3389/fnins.2025.1725623",
+          "year": "2025",
+          "title": "Dimensionality reduction of quantitative EEG and clinical profiles uncover associations with monogenic neurodevelopmental phenotypes in SNAREopathies."
+        },
+        {
+          "id": "PPR1129525",
+          "source": "PPR",
+          "doi": "10.31234/osf.io/34jhy_v3",
+          "year": "2025",
+          "title": "Scale-free alpha dynamics bias intrinsic over extrinsic values in free choice"
+        },
+        {
+          "id": "PPR1125008",
+          "source": "PPR",
+          "doi": "10.31234/osf.io/34jhy_v2",
+          "year": "2025",
+          "title": "Scale-free alpha dynamics bias intrinsic over extrinsic values in free choice"
+        },
+        {
+          "id": "41271013",
+          "source": "MED",
+          "doi": "10.1016/j.bpsc.2025.11.002",
+          "year": "2025",
+          "title": "Noncanonical Neural-Hemodynamic Coupling by Default and in Schizophrenia."
+        },
+        {
+          "id": "38450096",
+          "source": "MED",
+          "doi": "10.3389/fninf.2024.1339590",
+          "year": "2024",
+          "title": "Long-range temporal correlations in resting state alpha oscillations in major depressive disorder and obsessive-compulsive disorder."
+        },
+        {
+          "id": "PPR923416",
+          "source": "PPR",
+          "doi": "10.31234/osf.io/34jhy",
+          "year": "2024",
+          "title": "Scale-free alpha dynamics bias intrinsic over extrinsic values in free choice"
+        },
+        {
+          "id": "PPR966746",
+          "source": "PPR",
+          "doi": "10.1101/2025.01.14.25320216",
+          "year": "2025",
+          "title": "Noncanonical EEG-BOLD coupling by default and in schizophrenia"
+        },
+        {
+          "id": "36611116",
+          "source": "MED",
+          "doi": "10.1007/s10548-022-00936-7",
+          "year": "2023",
+          "title": "Scale-Free Dynamics in Instantaneous Alpha Frequency Fluctuations: Validation, Test-Retest Reliability and Its Relationship with Task Manipulations."
+        },
+        {
+          "id": "37550300",
+          "source": "MED",
+          "doi": "10.1038/s41467-023-40056-9",
+          "year": "2023",
+          "title": "Brain criticality predicts individual levels of inter-areal synchronization in human electrophysiological data."
+        },
+        {
+          "id": "PPR575263",
+          "source": "PPR",
+          "doi": "10.1101/2022.11.24.517800",
+          "year": "2022",
+          "title": "Brain criticality predicts individual synchronization levels in humans"
+        },
+        {
+          "id": "37265651",
+          "source": "MED",
+          "doi": "10.1007/s11571-022-09852-9",
+          "year": "2023",
+          "title": "Aberrant temporal correlations of ongoing oscillations in disorders of consciousness on multiple time scales."
+        },
+        {
+          "id": "34506972",
+          "source": "MED",
+          "doi": "10.1016/j.bpsc.2021.08.009",
+          "year": "2023",
+          "title": "Prediction of Behavioral Improvement Through Resting-State Electroencephalography and Clinical Severity in a Randomized Controlled Trial Testing Bumetanide in Autism Spectrum Disorder."
+        },
+        {
+          "id": "33828446",
+          "source": "MED",
+          "doi": "10.3389/fnins.2021.632922",
+          "year": "2021",
+          "title": "Critical Dynamics in Spontaneous Resting-State Oscillations Are Associated With the Attention-Related P300 ERP in a Go/Nogo Task."
+        },
+        {
+          "id": "34302905",
+          "source": "MED",
+          "doi": "10.1016/j.neuroscience.2021.07.012",
+          "year": "2021",
+          "title": "Wired to Punish? Electroencephalographic Study of the Resting-state Neuronal Oscillations Underlying Third-party Punishment."
+        },
+        {
+          "id": "33431948",
+          "source": "MED",
+          "doi": "10.1038/s41598-020-79444-2",
+          "year": "2021",
+          "title": "Association between long-range temporal correlations in intrinsic EEG activity and subjective sense of identity."
+        },
+        {
+          "id": "29740303",
+          "source": "MED",
+          "doi": "10.3389/fnhum.2018.00159",
+          "year": "2018",
+          "title": "Long-Range Temporal Correlations in Alpha Oscillations Stabilize Perception of Ambiguous Visual Stimuli."
+        },
+        {
+          "id": "33394133",
+          "source": "MED",
+          "doi": "10.1186/s13408-020-00100-0",
+          "year": "2021",
+          "title": "Noisy network attractor models for transitions between EEG microstates."
+        },
+        {
+          "id": "PPR325488",
+          "source": "PPR",
+          "doi": "10.31234/osf.io/fxw3c",
+          "year": "2020",
+          "title": "Neuronal noise to identity confusion - association between long-range temporal correlations in intrinsic EEG activity and subjective sense of identity"
+        },
+        {
+          "id": "PPR659326",
+          "source": "PPR",
+          "doi": "10.21203/rs.3.rs-2911395/v1",
+          "year": "2023",
+          "title": "Propofol reversibly attenuates short-range microstate ordering and 20 Hz microstate oscillations"
+        },
+        {
+          "id": "31379629",
+          "source": "MED",
+          "doi": "10.3389/fpsyt.2019.00517",
+          "year": "2019",
+          "title": "Long-Range Temporal Correlations in Resting State Beta Oscillations are Reduced in Schizophrenia."
+        },
+        {
+          "id": "PPR99821",
+          "source": "PPR",
+          "doi": "10.1101/818229",
+          "year": "2019",
+          "title": "The Dynamics of Resting-State Alpha Oscillations Predict Individual Differences in Creativity"
+        },
+        {
+          "id": "38228923",
+          "source": "MED",
+          "doi": "10.1007/s10548-023-01023-1",
+          "year": "2024",
+          "title": "Propofol Reversibly Attenuates Short-Range Microstate Ordering and 20 Hz Microstate Oscillations."
+        },
+        {
+          "id": "27148107",
+          "source": "MED",
+          "doi": "10.3389/fpsyg.2016.00492",
+          "year": "2016",
+          "title": "Resting-State Subjective Experience and EEG Biomarkers Are Associated with Sleep-Onset Latency."
+        },
+        {
+          "id": "27965584",
+          "source": "MED",
+          "doi": "10.3389/fphys.2016.00576",
+          "year": "2016",
+          "title": "More Severe Insomnia Complaints in People with Stronger Long-Range Temporal Correlations in Wake Resting-State EEG."
+        },
+        {
+          "id": "30517844",
+          "source": "MED",
+          "doi": "10.1016/j.neuroimage.2018.12.001",
+          "year": "2019",
+          "title": "Power and temporal dynamics of alpha oscillations at rest differentiate cognitive performance involving sustained and phasic cognitive control."
+        },
+        {
+          "id": "28438968",
+          "source": "MED",
+          "doi": "10.1523/jneurosci.3209-16.2017",
+          "year": "2017",
+          "title": "Neural Mechanisms of Cognitive Dissonance (Revised): An EEG Study."
+        },
+        {
+          "id": "30420813",
+          "source": "MED",
+          "doi": "10.3389/fphys.2018.01511",
+          "year": "2018",
+          "title": "Long-Range Temporal Correlations of Patients in Minimally Conscious State Modulated by Spinal Cord Stimulation."
+        },
+        {
+          "id": "31306772",
+          "source": "MED",
+          "doi": "10.1016/j.neuroimage.2019.116015",
+          "year": "2019",
+          "title": "From neuronal to psychological noise - Long-range temporal correlations in EEG intrinsic activity reduce noise in internally-guided decision making."
+        },
+        {
+          "id": "23825424",
+          "source": "MED",
+          "doi": "10.1523/jneurosci.2816-12.2013",
+          "year": "2013",
+          "title": "Long-range temporal correlations in resting-state α oscillations predict human timing-error dynamics."
+        },
+        {
+          "id": "29910723",
+          "source": "MED",
+          "doi": "10.3389/fninf.2018.00030",
+          "year": "2018",
+          "title": "Information-Theoretical Analysis of EEG Microstate Sequences in Python."
+        },
+        {
+          "id": "28268682",
+          "source": "MED",
+          "doi": "10.1109/embc.2016.7591075",
+          "year": "2016",
+          "title": "The long-range temporal correlations of broadband EEG oscillations in poststroke depression subjects with basal ganglia infarction."
+        },
+        {
+          "id": "29331064",
+          "source": "MED",
+          "doi": "10.1002/hbm.23971",
+          "year": "2018",
+          "title": "Controlling the Temporal Structure of Brain Oscillations by Focused Attention Meditation."
+        },
+        {
+          "id": "27256308",
+          "source": "MED",
+          "doi": "10.1016/j.clinph.2016.04.028",
+          "year": "2016",
+          "title": "Modulation of critical brain dynamics using closed-loop neurofeedback stimulation."
+        },
+        {
+          "id": "29548241",
+          "source": "MED",
+          "doi": "10.1103/physreve.97.022415",
+          "year": "2018",
+          "title": "Mutual information identifies spurious Hurst phenomena in resting state EEG and fMRI data."
+        },
+        {
+          "id": "28673879",
+          "source": "MED",
+          "doi": "10.1016/j.neuroimage.2017.06.062",
+          "year": "2017",
+          "title": "Information-theoretical analysis of resting state EEG microstate sequences - non-Markovianity, non-stationarity and periodicities."
+        },
+        {
+          "id": "23401536",
+          "source": "MED",
+          "doi": "10.1073/pnas.1216855110",
+          "year": "2013",
+          "title": "Neuronal long-range temporal correlations and avalanche dynamics are correlated with behavioral scaling laws."
+        },
+        {
+          "id": "21917796",
+          "source": "MED",
+          "doi": "10.1523/jneurosci.1678-11.2011",
+          "year": "2011",
+          "title": "Scale-free modulation of resting-state neuronal oscillations reflects prolonged brain maturation in humans."
+        },
+        {
+          "id": "20490424",
+          "source": "MED",
+          "doi": "10.3414/me09-02-0031",
+          "year": "2010",
+          "title": "Quantifying changes in EEG complexity induced by photic stimulation."
+        },
+        {
+          "id": "21216649",
+          "source": "MED",
+          "doi": "10.1016/j.medengphy.2010.12.003",
+          "year": "2011",
+          "title": "k-Nearest neighbour local linear prediction of scalp EEG activity during intermittent photic stimulation."
+        },
+        {
+          "id": "12659294",
+          "source": "MED",
+          "doi": "10.55782/ane-2002-1445",
+          "year": "2002",
+          "title": "Testing for non-linearity in EEG signal of healthy subjects."
+        },
+        {
+          "id": "11736210",
+          "source": "MED",
+          "doi": "10.1103/physreve.64.061907",
+          "year": "2001",
+          "title": "Indications of nonlinear deterministic and finite-dimensional structures in time series of brain electrical activity: dependence on recording region and brain state."
+        },
+        {
+          "id": "9682843",
+          "source": "MED",
+          "doi": "10.1016/s0304-3940(98)00287-0",
+          "year": "1998",
+          "title": "Use of non-linear EEG analysis to study abnormal brain dynamics in deaf human subjects."
+        },
+        {
+          "id": "11160408",
+          "source": "MED",
+          "doi": "10.1523/jneurosci.21-04-01370.2001",
+          "year": "2001",
+          "title": "Long-range temporal correlations and scaling behavior in human brain oscillations."
+        },
+        {
+          "id": "10574295",
+          "source": "MED",
+          "doi": "10.1016/s1388-2457(99)00099-1",
+          "year": "1999",
+          "title": "Dynamics of the human alpha rhythm: evidence for non-linearity?"
+        }
+      ]
+    },
+    {
+      "group": "D",
+      "query": "TITLE_ABS:(EEG OR electroencephalogra*) AND TITLE_ABS:(\"sleep onset\" OR \"vigilance fluctuations\" OR drowsiness) AND TITLE_ABS:(\"minutes ahead\" OR \"first minute\" OR \"early prediction\" OR \"onset forecasting\" OR \"initial EEG\" OR \"sleep onset prediction\" OR \"anticipating\" OR \"predicting sleep onset\")",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=(TITLE_ABS%3A(EEG%20OR%20electroencephalogra*)%20AND%20TITLE_ABS%3A(%22sleep%20onset%22%20OR%20%22vigilance%20fluctuations%22%20OR%20drowsiness)%20AND%20TITLE_ABS%3A(%22minutes%20ahead%22%20OR%20%22first%20minute%22%20OR%20%22early%20prediction%22%20OR%20%22onset%20forecasting%22%20OR%20%22initial%20EEG%22%20OR%20%22sleep%20onset%20prediction%22%20OR%20%22anticipating%22%20OR%20%22predicting%20sleep%20onset%22))%20AND%20FIRST_PDATE%3A%5B1900-01-01%20TO%202026-11-30%5D&format=json&pageSize=225&resultType=lite",
+      "hitCount": 9,
+      "items": [
+        {
+          "id": "42506044",
+          "source": "MED",
+          "doi": "10.3390/neurolint18070122",
+          "year": "2026",
+          "title": "A Rare EEG Finding of Eye Closure Sensitivity in a Child with Genetic Generalized Epilepsy: A Case Report."
+        },
+        {
+          "id": "27148107",
+          "source": "MED",
+          "doi": "10.3389/fpsyg.2016.00492",
+          "year": "2016",
+          "title": "Resting-State Subjective Experience and EEG Biomarkers Are Associated with Sleep-Onset Latency."
+        },
+        {
+          "id": "25570439",
+          "source": "MED",
+          "doi": "10.1109/embc.2014.6944071",
+          "year": "2014",
+          "title": "Automatic sleep onset detection using single EEG sensor."
+        },
+        {
+          "id": "29685555",
+          "source": "MED",
+          "doi": "10.1016/j.neucli.2018.04.001",
+          "year": "2018",
+          "title": "Prevalence of benign epileptiform variants during initial EEG examination in French military aircrew."
+        },
+        {
+          "id": "25224885",
+          "source": "MED",
+          "doi": "10.1111/1440-1681.12311",
+          "year": "2014",
+          "title": "Alpha attenuation soon after closing the eyes as an objective indicator of sleepiness."
+        },
+        {
+          "id": "18003564",
+          "source": "MED",
+          "doi": "10.1109/iembs.2007.4353898",
+          "year": "2007",
+          "title": "Physiological indicators based sleep onset prediction for the avoidance of driving accidents."
+        },
+        {
+          "id": "10195824",
+          "source": "MED",
+          "doi": "10.1097/00000374-199903000-00017",
+          "year": "1999",
+          "title": "A twin study of genetic influences on the acute adaptation of the EEG to alcohol."
+        },
+        {
+          "id": "6187544",
+          "source": "MED",
+          "doi": "10.1016/0013-4694(83)90161-x",
+          "year": "1983",
+          "title": "The effect of sleep deprivation on the EEG in epilepsy."
+        },
+        {
+          "id": "9456463",
+          "source": "MED",
+          "doi": "10.1093/sleep/20.11.982",
+          "year": "1997",
+          "title": "Descriptive physiological data on a sleep bruxism population."
+        }
+      ]
+    }
+  ],
+  "openalex_forward": [
+    {
+      "seed": "W2122853448",
+      "url": "https://api.openalex.org/works?filter=cites:W2122853448,to_publication_date:2026-11-30&select=id,doi,publication_year,title&per_page=100",
+      "hits": 34,
+      "items": [
+        {
+          "id": "https://openalex.org/W3027488724",
+          "doi": "https://doi.org/10.1186/s12868-020-00569-1",
+          "publication_year": 2020,
+          "title": "The impact of mental fatigue on brain activity: a comparative study both in resting state and task state using EEG"
+        },
+        {
+          "id": "https://openalex.org/W4308154317",
+          "doi": "https://doi.org/10.1016/j.neuroimage.2022.119720",
+          "publication_year": 2022,
+          "title": "An orderly sequence of autonomic and neural events at transient arousal changes"
+        },
+        {
+          "id": "https://openalex.org/W2345189285",
+          "doi": "https://doi.org/10.5665/sleep.5744",
+          "publication_year": 2016,
+          "title": "Wake High-Density Electroencephalographic Spatiospectral Signatures of Insomnia"
+        },
+        {
+          "id": "https://openalex.org/W2947247245",
+          "doi": "https://doi.org/10.1007/s11325-019-01866-8",
+          "publication_year": 2019,
+          "title": "Inside the clinical evaluation of sleepiness: subjective and objective tools"
+        },
+        {
+          "id": "https://openalex.org/W2899228437",
+          "doi": "https://doi.org/10.1109/embc.2018.8512666",
+          "publication_year": 2018,
+          "title": "Mental Fatigue Estimation Using EEG in a Vigilance Task and Resting States"
+        },
+        {
+          "id": "https://openalex.org/W4396685982",
+          "doi": "https://doi.org/10.1016/j.apergo.2024.104304",
+          "publication_year": 2024,
+          "title": "Diurnal biological effects of correlated colour temperature and its exposure timing on alertness, cognition, and mood in an enclosed environment"
+        },
+        {
+          "id": "https://openalex.org/W4399442307",
+          "doi": "https://doi.org/10.1007/s10548-024-01053-3",
+          "publication_year": 2024,
+          "title": "Fatigue in Multiple Sclerosis: A Resting-State EEG Microstate Study"
+        },
+        {
+          "id": "https://openalex.org/W4390010584",
+          "doi": "https://doi.org/10.1007/s11517-023-02983-z",
+          "publication_year": 2023,
+          "title": "Driving fatigue detection based on brain source activity and ARMA model"
+        },
+        {
+          "id": "https://openalex.org/W4414249906",
+          "doi": "https://doi.org/10.1080/00140139.2025.2544814",
+          "publication_year": 2025,
+          "title": "Effects of dynamic lighting on neurobehavioral performance under different mental states in the working area of a space station"
+        },
+        {
+          "id": "https://openalex.org/W2900689258",
+          "doi": "https://doi.org/10.1016/j.ijpsycho.2018.11.005",
+          "publication_year": 2018,
+          "title": "Can we feel like being neither alert nor sleepy? The electroencephalographic signature of this subjective sub-state of wake state yields an accurate measure of objective sleepiness level"
+        },
+        {
+          "id": "https://openalex.org/W4200318580",
+          "doi": "https://doi.org/10.1007/s11055-021-01187-y",
+          "publication_year": 2021,
+          "title": "Quo Vadis, Chronopsychology?"
+        },
+        {
+          "id": "https://openalex.org/W4382981835",
+          "doi": "https://doi.org/10.1016/j.jsmc.2023.05.007",
+          "publication_year": 2023,
+          "title": "Assessment of Vigilance and Fatigue"
+        },
+        {
+          "id": "https://openalex.org/W4386161256",
+          "doi": "https://doi.org/10.3390/bioengineering10091009",
+          "publication_year": 2023,
+          "title": "Unsupervised Multitaper Spectral Method for Identifying REM Sleep in Intracranial EEG Recordings Lacking EOG/EMG Data"
+        },
+        {
+          "id": "https://openalex.org/W4402398007",
+          "doi": "https://doi.org/10.1088/1361-6579/ad7930",
+          "publication_year": 2024,
+          "title": "How to quantify sleepiness during an attempt to sleep?"
+        },
+        {
+          "id": "https://openalex.org/W3109141412",
+          "doi": "https://doi.org/10.1088/1361-6579/abcdf3",
+          "publication_year": 2021,
+          "title": "Age- and gender-associated differences in the sleepy brain’s electroencephalogram"
+        },
+        {
+          "id": "https://openalex.org/W2530626311",
+          "doi": "https://doi.org/10.1177/1550059416673271",
+          "publication_year": 2016,
+          "title": "Generalizability of Frequency Weighting Curve for Extraction of Spectral Drowsy Component From the EEG Signals Recorded in Eyes-Closed Condition"
+        },
+        {
+          "id": "https://openalex.org/W2106215851",
+          "doi": "https://doi.org/10.1007/s11818-015-0015-7",
+          "publication_year": 2015,
+          "title": "Can sleepiness be evaluated quickly, directly, objectively, and in absolute terms? Scoring of alert/drowsy components of the resting electroencephalogram spectrum"
+        },
+        {
+          "id": "https://openalex.org/W4210458346",
+          "doi": "https://doi.org/10.47513/mmd.v14i1.831",
+          "publication_year": 2022,
+          "title": "Temporal changes in electroencephalographic power spectrum on passive listening to three selected melodic scales of Indian music on healthy young individuals - a randomized controlled trial"
+        },
+        {
+          "id": "https://openalex.org/W4392389434",
+          "doi": "https://doi.org/10.17488/rmib.45.1.1",
+          "publication_year": 2024,
+          "title": "Preventive Detection of Driver Drowsiness from EEG Signals using Fuzzy Expert Systems"
+        },
+        {
+          "id": "https://openalex.org/W3203826607",
+          "doi": "https://doi.org/10.1007/s40846-021-00659-3",
+          "publication_year": 2021,
+          "title": "Detection of Vigil and Fatigue States During Laparoscopic Tasks Based on EEG Patterns: Towards Neuroergonomics in Medical Training"
+        },
+        {
+          "id": "https://openalex.org/W4411060469",
+          "doi": "https://doi.org/10.1177/09727531251341665",
+          "publication_year": 2025,
+          "title": "Machine Learning Approaches to Evaluate EEG Correlates of Relaxation Between Supine and Sitting Postures in Eyes-closed Condition"
+        },
+        {
+          "id": "https://openalex.org/W7171494840",
+          "doi": "https://doi.org/10.1016/j.sleep.2026.109180",
+          "publication_year": 2026,
+          "title": "Electroencephalographic correlates of sleepiness: A meta-analysis and narrative review"
+        },
+        {
+          "id": "https://openalex.org/W2952377893",
+          "doi": "https://doi.org/10.1016/j.heares.2018.12.006",
+          "publication_year": 2018,
+          "title": "The power of language: Functional brain network topology of deaf and hearing in relation to sign language experience"
+        },
+        {
+          "id": "https://openalex.org/W4281959596",
+          "doi": "https://doi.org/10.3389/fpsyg.2022.823700",
+          "publication_year": 2022,
+          "title": "Task-Modulated Oscillation Differences in Auditory and Spoken Chinese-English Bilingual Processing: An Electroencephalography Study"
+        },
+        {
+          "id": "https://openalex.org/W2178815720",
+          "doi": "https://doi.org/10.1027/1614-0001/a000178",
+          "publication_year": 2015,
+          "title": "Gender Difference in Timing of Nocturnal Rise of Subjective Sleepiness"
+        },
+        {
+          "id": "https://openalex.org/W2056690809",
+          "doi": "https://doi.org/10.1016/j.neulab.2015.03.001",
+          "publication_year": 2015,
+          "title": "Elektrophysiologische Methoden zur Erfassung der Wachheitsregulation und Vigilanz"
+        },
+        {
+          "id": "https://openalex.org/W3190688197",
+          "doi": null,
+          "publication_year": 2020,
+          "title": "Development and Analysis of a Vibration Based Sleep Improvement Device"
+        },
+        {
+          "id": "https://openalex.org/W2953404266",
+          "doi": "https://doi.org/10.9746/jcmsi.12.142",
+          "publication_year": 2019,
+          "title": "Investigation of Dynamic Transition of Learning Contents Based on Brain Waves"
+        },
+        {
+          "id": "https://openalex.org/W4283720393",
+          "doi": "https://doi.org/10.23736/s2724-5683.22.06066-5",
+          "publication_year": 2022,
+          "title": "Neural interfaces to monitor Interventional Cardiologists' mental workload: GAME-ON SAGA"
+        },
+        {
+          "id": "https://openalex.org/W4393322599",
+          "doi": "https://doi.org/10.12677/ap.2024.143171",
+          "publication_year": 2024,
+          "title": "Mental Fatigue and Its Neural Mechanisms"
+        },
+        {
+          "id": "https://openalex.org/W2612569719",
+          "doi": null,
+          "publication_year": 2017,
+          "title": "\"Advances in neuroimaging and pharmacology: an example using nicotine\""
+        },
+        {
+          "id": "https://openalex.org/W2899433547",
+          "doi": null,
+          "publication_year": 2018,
+          "title": "How do individual thalamic nuclei contribute to the loss of occipital alpha power (8-11 Hz) and the onset of frontal spindle power (11-17 Hz) during sleep onset?"
+        },
+        {
+          "id": "https://openalex.org/W7223184909",
+          "doi": "https://doi.org/10.1016/j.sleep.2026.109327",
+          "publication_year": 2026,
+          "title": "Psychomotor vigilance is multidimensional: evidence from index network analysis, parameter review, and neuroimaging"
+        },
+        {
+          "id": "https://openalex.org/W7236091994",
+          "doi": "https://doi.org/10.1016/j.enbuild.2026.118545",
+          "publication_year": 2026,
+          "title": "Correlated color temperature and human task performance in a terrestrial space Station simulation: an EEG-based multimodal assessment of neurobehavioral responses"
+        }
+      ]
+    },
+    {
+      "seed": "W2141872124",
+      "url": "https://api.openalex.org/works?filter=cites:W2141872124,to_publication_date:2026-11-30&select=id,doi,publication_year,title&per_page=100",
+      "hits": 52,
+      "items": [
+        {
+          "id": "https://openalex.org/W4313333261",
+          "doi": "https://doi.org/10.1016/j.neuroimage.2022.119810",
+          "publication_year": 2022,
+          "title": "Alterations in rhythmic and non‐rhythmic resting‐state EEG activity and their link to cognition in older age"
+        },
+        {
+          "id": "https://openalex.org/W3209582190",
+          "doi": "https://doi.org/10.1007/s11920-021-01299-9",
+          "publication_year": 2021,
+          "title": "EEG Neurofeedback for Anxiety Disorders and Post-Traumatic Stress Disorders: A Blueprint for a Promising Brain-Based Therapy"
+        },
+        {
+          "id": "https://openalex.org/W4297147003",
+          "doi": "https://doi.org/10.3390/app12199560",
+          "publication_year": 2022,
+          "title": "Quantitative Electroencephalogram (qEEG) as a Natural and Non-Invasive Window into Living Brain and Mind in the Functional Continuum of Healthy and Pathological Conditions"
+        },
+        {
+          "id": "https://openalex.org/W4310137702",
+          "doi": "https://doi.org/10.1016/j.ijpsycho.2022.11.015",
+          "publication_year": 2022,
+          "title": "Vigilance described by the time-on-task effect in EEG activity during a cued Go/NoGo task"
+        },
+        {
+          "id": "https://openalex.org/W2894846911",
+          "doi": "https://doi.org/10.1038/s41598-018-33228-x",
+          "publication_year": 2018,
+          "title": "Changes in brain arousal (EEG-vigilance) after therapeutic sleep deprivation in depressive patients and healthy controls"
+        },
+        {
+          "id": "https://openalex.org/W2779213135",
+          "doi": "https://doi.org/10.1016/j.psychres.2017.12.043",
+          "publication_year": 2017,
+          "title": "Brain arousal regulation in adults with attention-deficit/hyperactivity disorder (ADHD)"
+        },
+        {
+          "id": "https://openalex.org/W2292428495",
+          "doi": "https://doi.org/10.1159/000439384",
+          "publication_year": 2015,
+          "title": "Assessment of Wakefulness and Brain Arousal Regulation in Psychiatric Research"
+        },
+        {
+          "id": "https://openalex.org/W2600819453",
+          "doi": "https://doi.org/10.1038/srep45187",
+          "publication_year": 2017,
+          "title": "Brain arousal regulation as response predictor for antidepressant therapy in major depression"
+        },
+        {
+          "id": "https://openalex.org/W2987106572",
+          "doi": "https://doi.org/10.1038/s41398-019-0632-1",
+          "publication_year": 2019,
+          "title": "Vulnerability to bipolar disorder is linked to sleep and sleepiness"
+        },
+        {
+          "id": "https://openalex.org/W2605370774",
+          "doi": "https://doi.org/10.3758/s13415-017-0506-z",
+          "publication_year": 2017,
+          "title": "A closer look at the relationship between the default network, mind wandering, negative mood, and depression"
+        },
+        {
+          "id": "https://openalex.org/W2534016214",
+          "doi": "https://doi.org/10.1111/bdi.12440",
+          "publication_year": 2016,
+          "title": "Early report on brain arousal regulation in manic vs depressive episodes in bipolar disorder"
+        },
+        {
+          "id": "https://openalex.org/W3106801791",
+          "doi": "https://doi.org/10.1007/s00406-020-01216-w",
+          "publication_year": 2020,
+          "title": "Fatigue and brain arousal in patients with major depressive disorder"
+        },
+        {
+          "id": "https://openalex.org/W3204063498",
+          "doi": "https://doi.org/10.3390/brainsci11101272",
+          "publication_year": 2021,
+          "title": "The Big Five Personality Traits and Brain Arousal in the Resting State"
+        },
+        {
+          "id": "https://openalex.org/W4401305956",
+          "doi": "https://doi.org/10.1016/j.sleep.2024.07.029",
+          "publication_year": 2024,
+          "title": "Integration of tai chi and repetitive transcranial magnetic stimulation for sleep disturbances in older adults: A pilot randomized controlled trial"
+        },
+        {
+          "id": "https://openalex.org/W4391260827",
+          "doi": "https://doi.org/10.1038/s41398-024-02761-x",
+          "publication_year": 2024,
+          "title": "EEG-vigilance regulation is associated with and predicts ketamine response in major depressive disorder"
+        },
+        {
+          "id": "https://openalex.org/W4412108462",
+          "doi": "https://doi.org/10.1162/imag.a.91",
+          "publication_year": 2025,
+          "title": "Multimodal state-dependent connectivity analysis of arousal and autonomic centers in the brainstem and basal forebrain"
+        },
+        {
+          "id": "https://openalex.org/W2626099494",
+          "doi": "https://doi.org/10.1093/sleep/zsx099",
+          "publication_year": 2017,
+          "title": "Recorded and Reported Sleepiness: The Association Between Brain Arousal in Resting State and Subjective Daytime Sleepiness"
+        },
+        {
+          "id": "https://openalex.org/W2507843120",
+          "doi": "https://doi.org/10.1080/15622975.2016.1224924",
+          "publication_year": 2016,
+          "title": "Sleep disturbances and upregulation of brain arousal during daytime in depressed versus non-depressed elderly subjects"
+        },
+        {
+          "id": "https://openalex.org/W2583089714",
+          "doi": "https://doi.org/10.1186/s12868-017-0340-9",
+          "publication_year": 2017,
+          "title": "Evoked potentials and behavioral performance during different states of brain arousal"
+        },
+        {
+          "id": "https://openalex.org/W2802272509",
+          "doi": "https://doi.org/10.1038/s41380-018-0052-2",
+          "publication_year": 2018,
+          "title": "Human brain arousal in the resting state: a genome-wide association study"
+        },
+        {
+          "id": "https://openalex.org/W2346538863",
+          "doi": "https://doi.org/10.1080/07420528.2016.1178275",
+          "publication_year": 2016,
+          "title": "Time to wake up: No impact of COMT Val158Met gene variation on circadian preferences, arousal regulation and sleep"
+        },
+        {
+          "id": "https://openalex.org/W2803917681",
+          "doi": "https://doi.org/10.1186/s12868-018-0419-y",
+          "publication_year": 2018,
+          "title": "Impact of brain arousal and time-on-task on autonomic nervous system activity in the wake-sleep transition"
+        },
+        {
+          "id": "https://openalex.org/W2547613528",
+          "doi": "https://doi.org/10.1177/0004867416676369",
+          "publication_year": 2016,
+          "title": "Why do stimulants not work in typical depression?"
+        },
+        {
+          "id": "https://openalex.org/W3200101073",
+          "doi": "https://doi.org/10.3389/fdgth.2021.686068",
+          "publication_year": 2021,
+          "title": "How to Design a Relevant Corpus for Sleepiness Detection Through Voice?"
+        },
+        {
+          "id": "https://openalex.org/W4392119553",
+          "doi": "https://doi.org/10.1016/j.neucli.2023.102937",
+          "publication_year": 2024,
+          "title": "Sleepiness should be reinvestigated through the lens of clinical neurophysiology: A mixed expertal and big-data Natural Language Processing approach"
+        },
+        {
+          "id": "https://openalex.org/W4280560758",
+          "doi": "https://doi.org/10.21437/speechprosody.2022-13",
+          "publication_year": 2022,
+          "title": "Does sleepiness influence reading pauses in hypersomniac patients?"
+        },
+        {
+          "id": "https://openalex.org/W2898717567",
+          "doi": "https://doi.org/10.1016/j.jpsychires.2018.11.003",
+          "publication_year": 2018,
+          "title": "Brain arousal regulation in SSRI-medicated patients with major depression"
+        },
+        {
+          "id": "https://openalex.org/W2500158539",
+          "doi": "https://doi.org/10.1016/b978-0-12-802456-0.00012-1",
+          "publication_year": 2016,
+          "title": "Arousal Regulation in Affective Disorders"
+        },
+        {
+          "id": "https://openalex.org/W2298008269",
+          "doi": "https://doi.org/10.1007/s00213-016-4268-z",
+          "publication_year": 2016,
+          "title": "Tobacco use is associated with reduced amplitude and intensity dependence of the cortical auditory evoked N1-P2 component"
+        },
+        {
+          "id": "https://openalex.org/W2805433307",
+          "doi": "https://doi.org/10.1002/brb3.1007",
+          "publication_year": 2018,
+          "title": "Exposure to attachment narratives dynamically modulates cortical arousal during the resting state in the listener"
+        },
+        {
+          "id": "https://openalex.org/W2267729066",
+          "doi": "https://doi.org/10.1159/000437438",
+          "publication_year": 2015,
+          "title": "Brain Arousal Regulation in Carriers of Bipolar Disorder Risk Alleles"
+        },
+        {
+          "id": "https://openalex.org/W2915461711",
+          "doi": "https://doi.org/10.1016/j.ijpsycho.2019.02.007",
+          "publication_year": 2019,
+          "title": "EEG-vigilance regulation in Borderline Personality Disorder"
+        },
+        {
+          "id": "https://openalex.org/W4386485593",
+          "doi": "https://doi.org/10.1016/j.clinph.2023.08.018",
+          "publication_year": 2023,
+          "title": "EEG wakefulness regulation in transdiagnostic patients after a recent suicide attempt"
+        },
+        {
+          "id": "https://openalex.org/W4391820335",
+          "doi": "https://doi.org/10.1111/jsr.14170",
+          "publication_year": 2024,
+          "title": "Sleepy without stimulation: subjective and objective sleepiness in actigraphy‐verified natural short sleepers"
+        },
+        {
+          "id": "https://openalex.org/W4402737621",
+          "doi": "https://doi.org/10.1016/j.psychres.2024.116165",
+          "publication_year": 2024,
+          "title": "EEG measures of brain arousal in relation to symptom improvement in patients with major depressive disorder: Results from a randomized placebo-controlled clinical trial"
+        },
+        {
+          "id": "https://openalex.org/W2547753947",
+          "doi": "https://doi.org/10.1016/bs.pbr.2016.06.001",
+          "publication_year": 2016,
+          "title": "Fatigue with up- vs downregulated brain arousal should not be confused"
+        },
+        {
+          "id": "https://openalex.org/W3097734950",
+          "doi": "https://doi.org/10.3390/brainsci10110830",
+          "publication_year": 2020,
+          "title": "Enhanced Vigilance Stability during Daytime in Insomnia Disorder"
+        },
+        {
+          "id": "https://openalex.org/W2977412889",
+          "doi": "https://doi.org/10.1016/j.neuropharm.2019.107807",
+          "publication_year": 2019,
+          "title": "Spatiotemporal brain activation pattern following acute citalopram challenge is dose dependent and associated with neuroticism: A human phMRI study"
+        },
+        {
+          "id": "https://openalex.org/W3014953562",
+          "doi": "https://doi.org/10.3389/fpsyt.2020.00200",
+          "publication_year": 2020,
+          "title": "Reported and Recorded Sleepiness in Obesity and Depression"
+        },
+        {
+          "id": "https://openalex.org/W4312019064",
+          "doi": "https://doi.org/10.1007/s10548-022-00933-w",
+          "publication_year": 2022,
+          "title": "Effect of Acoustic fMRI-Scanner Noise on the Human Resting State"
+        },
+        {
+          "id": "https://openalex.org/W4412629881",
+          "doi": "https://doi.org/10.1016/j.pscychresns.2025.112035",
+          "publication_year": 2025,
+          "title": "The relationship between α4β2-nicotinic acetylcholine receptor availability and brain arousal regulation as assessed by 2-[18F]F-A85380 PET and EEG following nicotine cessation in male individuals with nicotine dependence"
+        },
+        {
+          "id": "https://openalex.org/W7135066333",
+          "doi": "https://doi.org/10.64898/2026.03.09.710652",
+          "publication_year": 2026,
+          "title": "Arousal state alters brain network switching and moderates cognitive task performance"
+        },
+        {
+          "id": "https://openalex.org/W3093874271",
+          "doi": "https://doi.org/10.1101/2020.10.26.354647",
+          "publication_year": 2020,
+          "title": "The Big Five personality traits and CNS arousal in the resting state"
+        },
+        {
+          "id": "https://openalex.org/W3147642361",
+          "doi": "https://doi.org/10.1007/978-3-662-61814-1_6",
+          "publication_year": 2020,
+          "title": "Differentiellpsychologische Perspektive in der Klinischen Psychologie"
+        },
+        {
+          "id": "https://openalex.org/W4414638874",
+          "doi": "https://doi.org/10.1007/978-1-0716-4603-8_13",
+          "publication_year": 2025,
+          "title": "Electroencephalography-Vigilance Measures in Response to Ketamine Effects in Major Depressive Disorder"
+        },
+        {
+          "id": "https://openalex.org/W7128375493",
+          "doi": "https://doi.org/10.71058/jodac.v10i02005",
+          "publication_year": 2026,
+          "title": "NEURO-PHYSIOLOGICAL SIGNATURES OF PEAK PERFORMANCE [A QUANTITATIVE qEEG PERSPECTIVE]"
+        },
+        {
+          "id": "https://openalex.org/W7147474269",
+          "doi": "https://doi.org/10.70675/b8cad511z7a26z42b3zb202z31fed5288c5e",
+          "publication_year": 2016,
+          "title": "EEG-fMRI and dMRI data fusion in healthy subjects and temporal lobe epilepsy : towards a trimodal structure-function network characterization of the human brain"
+        },
+        {
+          "id": "https://openalex.org/W7149478948",
+          "doi": "https://doi.org/10.70675/3bb511a1za582z4458za9d7z2bda595f8108",
+          "publication_year": 2020,
+          "title": "Dynamics of attention and arousal in healthy and migraine populations"
+        },
+        {
+          "id": "https://openalex.org/W7150838798",
+          "doi": "https://doi.org/10.70675/95687375z22abz4572zbfc3zf9d672de42b0",
+          "publication_year": 2021,
+          "title": "Impacts of a midday nap on cognitive and physical performances according to the nap environment and prior nocturnal sleep"
+        },
+        {
+          "id": "https://openalex.org/W7150921049",
+          "doi": "https://doi.org/10.70675/e8669cefz980fz4fc6zbc44z07ad3ca56810",
+          "publication_year": 2022,
+          "title": "Nouveaux biomarqueurs vocaux pour la détection automatique de la somnolence"
+        },
+        {
+          "id": "https://openalex.org/W7221486523",
+          "doi": null,
+          "publication_year": 2025,
+          "title": "Parameterised resting state EEG, network integrity, structure and cognition in Parkinson's disease"
+        },
+        {
+          "id": "https://openalex.org/W7238560167",
+          "doi": null,
+          "publication_year": 2026,
+          "title": "Mind the State: Towards Unified, Context-Aware EEG-to-fMRI Synthesis"
+        }
+      ]
+    },
+    {
+      "seed": "W4224273392",
+      "url": "https://api.openalex.org/works?filter=cites:W4224273392,to_publication_date:2026-11-30&select=id,doi,publication_year,title&per_page=100",
+      "hits": 10,
+      "items": [
+        {
+          "id": "https://openalex.org/W4415841664",
+          "doi": "https://doi.org/10.1038/s41598-025-23662-z",
+          "publication_year": 2025,
+          "title": "Reliability and state-dependency of EEG connectivity, complexity and network characteristics"
+        },
+        {
+          "id": "https://openalex.org/W4392252299",
+          "doi": "https://doi.org/10.1162/imag_a_00109",
+          "publication_year": 2024,
+          "title": "Previous motor task performance impacts phase-based EEG resting-state connectivity states"
+        },
+        {
+          "id": "https://openalex.org/W4224306114",
+          "doi": "https://doi.org/10.1134/s0362119722020141",
+          "publication_year": 2022,
+          "title": "Longitudinal Study of Intraindividual Variability in Integral Parameters of the Structure Function of Multichannel EEG"
+        },
+        {
+          "id": "https://openalex.org/W4321100329",
+          "doi": "https://doi.org/10.3389/fnana.2023.1069210",
+          "publication_year": 2023,
+          "title": "Comparative analysis of four nuclei in the human brainstem: Individual differences, left-right asymmetry, species differences"
+        },
+        {
+          "id": "https://openalex.org/W7162240054",
+          "doi": "https://doi.org/10.1007/978-3-032-20450-9_7",
+          "publication_year": 2026,
+          "title": "Basic Time Concepts in EEG Practice"
+        },
+        {
+          "id": "https://openalex.org/W7162259767",
+          "doi": "https://doi.org/10.1007/978-3-032-20450-9_9",
+          "publication_year": 2026,
+          "title": "Applying Statistics in Your EEG Research"
+        },
+        {
+          "id": "https://openalex.org/W7162995031",
+          "doi": "https://doi.org/10.1016/j.isci.2026.116166",
+          "publication_year": 2026,
+          "title": "High-frequency EEG synchronization modes as a stable biometric signature in humans"
+        },
+        {
+          "id": "https://openalex.org/W7203463067",
+          "doi": "https://doi.org/10.64898/2026.08.10.743841",
+          "publication_year": 2026,
+          "title": "Developmental Trajectories of Dynamic Brain Network Organization and Their Alteration in Tourette Syndrome"
+        },
+        {
+          "id": "https://openalex.org/W7222866104",
+          "doi": "https://doi.org/10.21203/rs.3.rs-10958631/v1",
+          "publication_year": 2026,
+          "title": "A common neural mechanism underlies experiences of passage of time"
+        },
+        {
+          "id": "https://openalex.org/W7225004992",
+          "doi": "https://doi.org/10.64898/2026.10.26.761764",
+          "publication_year": 2026,
+          "title": "Longitudinal EEG identification using sensor-level phase and complex coherency across sessions and functional states"
+        }
+      ]
+    }
+  ],
+  "web_discovery": [
+    {
+      "query_batch": 1,
+      "queries": [
+        "resting state scalp EEG predicting future individual vigilance decline first minute subsequent minutes VIGALL trajectories baseline spectral matched subjects Putilov Huang awakening resting eyes closed forecast EEG",
+        "resting EEG vigilance classification predicting upcoming EEG vigilance stages temporal prediction VIGALL forecast future decline individual eye closure stable subjects Olbrich alpha time course temporal dynamics resting",
+        "resting-state EEG predictability resting alpha long-range temporal correlation phase randomized surrogate individual variance amplitude prediction minutes future prediction healthy awake EEG state"
+      ],
+      "returned_titles_and_urls": [
+        "VIGALL 2.0: Analyzing different functional brain states during resting states (https://pressrelease.brainproducts.com/vigall/)",
+        "Enhanced EEG Forecasting: A Probabilistic Deep Learning Approach. (https://pubmed.ncbi.nlm.nih.gov/40030141/)",
+        "Resting EEG Measures of Brain Arousal in a Multisite Study of Major Depression (https://pmc.ncbi.nlm.nih.gov/articles/PMC6384132/)",
+        "*EEG measures of brain arousal in the multisite EMBARC project* (https://psychophysiology.cpmc.columbia.edu/sites/default/files/pdf/ulke2018a.pdf)",
+        "11212 • The Journal of Neuroscience, July 3, 2013 • 33(27):11212–11220 (https://www.jneurosci.org/content/jneuro/33/27/11212.full.pdf)",
+        "Power‐law dynamics in neuronal and behavioral data introduce spurious correlations (https://pmc.ncbi.nlm.nih.gov/articles/PMC6869015/)",
+        "Time perception at different EEG-vigilance levels (https://pmc.ncbi.nlm.nih.gov/articles/PMC3506441/)",
+        "State sensitivity and five-year longitudinal stability of resting-state EEG biomarker candidates in healthy adults (https://pmc.ncbi.nlm.nih.gov/articles/PMC13323486/)",
+        "Huang et al. Neuropsychiatric Electrophysiology  (2015) 1:13 (https://files.core.ac.uk/download/pdf/81049785.pdf)",
+        "The wandering mood: psychological and neural determinants of rest-related negative affect (https://pmc.ncbi.nlm.nih.gov/articles/PMC3872732/)",
+        "Enhanced Vigilance Stability during Daytime in Insomnia Disorder (https://pmc.ncbi.nlm.nih.gov/articles/PMC7695157/)",
+        "Multimodal state-dependent connectivity analysis of arousal and autonomic centers in the brainstem and basal forebrain (https://pmc.ncbi.nlm.nih.gov/articles/PMC11601260/)",
+        "Effects of EEG-vigilance regulation patterns on early perceptual processes in human visual cortex (https://www.sciencedirect.com/science/article/abs/pii/S1388245713007384)",
+        "EEG wakefulness regulation in transdiagnostic patients after a recent suicide attempt (https://doi.org/10.1016/j.clinph.2023.08.018)",
+        "Long-Range Temporal Correlations and Scaling Behavior in Human Brain Oscillations (https://www.jneurosci.org/content/jneuro/21/4/1370.full.pdf)",
+        "Vulnerability in Vigilance Fluctuations During Daytime: Evidence From Behaviour and Resting-State EEG (https://onlinelibrary.wiley.com/doi/10.1111/jsr.70428)",
+        "This is an electronic reprint of the original article. (https://acris.aalto.fi/ws/portalfiles/portal/178257800/Enhanced_EEG_Forecasting_-_A_Probabilistic_Deep_Learning_Approach.pdf)",
+        "Minkwitz et al. Behavioral and Brain Functions 2012, 8:50 (https://d-nb.info/1238770711/34)",
+        "Inter- and Intra-Subject Variability in EEG: A Systematic Survey (https://arxiv.org/abs/2602.01019)",
+        "EEGSync: Unitary Temporal Alignment Method for Naturalistic and Resting-State EEG (https://arxiv.org/abs/2611.24017)",
+        "Prediction of Reaction Time and Vigilance Variability from Spatiospectral Features of Resting-State EEG in a Long Sustained Attention Task (https://arxiv.org/abs/1910.10076)",
+        "Decline of long-range temporal correlations in the human brain during sustained wakefulness (https://arxiv.org/abs/1706.03835)",
+        "Study reveals why the brain 'zones out' when you're exhausted (https://www.livescience.com/health/sleep/study-reveals-why-the-brain-zones-out-when-youre-exhausted)",
+        "Talk: Regression-based EEG analysis reveals temporally scaled signals during interval timing - YouTube (https://www.youtube.com/watch?v=JZ49VKAAkys)",
+        "Andre Bastos - 2016 CCN Workshop: Predictive Coding - YouTube (https://www.youtube.com/watch?v=HBNOq1LAv-c)"
+      ]
+    },
+    {
+      "query_batch": 2,
+      "queries": [
+        "forecasting resting state EEG individual spectral trajectories minutes power envelopes participant-specific matched surrogate prediction cross dataset minute EEG forecasting awake without stimuli benchmark drift",
+        "brain dynamics forecasting resting EEG MEG predicting spectral power individuals identity-specific forecasting conditional brain network HIVE DyNeMo context-free resting future neural activity subject embeddings history",
+        "individual differences resting EEG predict later segments EEG spectral changes first to last minute alpha eyes closed intraindividual temporal dynamics individualized forecasting EEG autoregressive matched history"
+      ],
+      "returned_titles_and_urls": [
+        "Within and between-person correlates of the temporal dynamics of resting EEG microstates (https://www.sciencedirect.com/science/article/pii/S105381192030118X)",
+        "Individual stability of single-channel EEG measures over one year in healthy adults (https://www.nature.com/articles/s41598-025-13614-y)",
+        "EEG-World: Context-Conditioned Dynamics of the Watching Brain (https://pith.science/paper/2611.32825)",
+        "State sensitivity and five-year longitudinal stability of resting-state EEG biomarker candidates in healthy adults (https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.1885392/full)",
+        "Robustness of individualized inferences from longitudinal resting state EEG dynamics (https://onlinelibrary.wiley.com/doi/10.1111/ejn.15673)",
+        "Resting EEG as a condition-dependent ageing phenotype (https://www.sciencedirect.com/science/article/pii/S0197458026001685?fr=pjs)",
+        "Precision data-driven modeling of cortical dynamics reveals person-specific mechanisms underpinning brain electrophysiology (https://pubmed.ncbi.nlm.nih.gov/39823302/?dopt=Abstract)",
+        "Alpha oscillations and aperiodic neural dynamics jointly predict visual temporal resolution, confidence, and dependence on prior experience (https://doi.org/10.7554/eLife.110300.1.sa4)",
+        "Time-resolved parameterization of aperiodic and periodic brain activity (https://pmc.ncbi.nlm.nih.gov/articles/PMC9467511/)",
+        "Transient spectral events in resting state MEG predict individual task responses (https://pmc.ncbi.nlm.nih.gov/articles/PMC7116674/)",
+        "Temporal Structure in Sensorimotor Variability: A Stable Trait, But What For? (https://springerlink.fh-diploma.de/article/10.1007/s42113-022-00162-1)",
+        "Modelling discrete states and long-term dynamics in functional brain networks (https://pmc.ncbi.nlm.nih.gov/articles/PMC13214575/)",
+        "State sensitivity and five-year longitudinal stability of resting-state EEG biomarker candidates in healthy adults (https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.1885392/pdf)",
+        "EEG-World: Context-Conditioned Dynamics of the Watching Brain (https://accelresearching.com/accel-zinc-picolinate-50mg/?_=%2Fpdf%2F2611.32825%23nLw79nwZb1b3uPkZUsgpm5M%3D)",
+        "Temporal autocorrelation is predictive of age—An extensive MEG time-series analysis (https://www.pnas.org/doi/pdf/10.1073/pnas.2411098122)",
+        "Temporal Structure in Sensorimotor Variability: A Stable Trait, But What For? (https://orca.cardiff.ac.uk/id/eprint/154775/1/s42113-022-00162-1.pdf)",
+        "EEG-World: Context-Conditioned Dynamics of the Watching Brain (https://rt.http3.lol/index.php?q=aHR0cHM6Ly9hcnhpdi5vcmcvcGRmLzI2MTEuMzI4MjU)",
+        "eLife — Tools and resources (https://elifesciences.org/articles/77348.pdf)",
+        "Variability of model-free and model-based quantitative measures of EEG (https://arxiv.org/abs/1801.01711)",
+        "OHBM 2024 | Symposium | Chetan Gohil |  Inferring Dynamic Mixtures of Large-Scale Functional Brain… - YouTube (https://www.youtube.com/watch?v=fMcYy7qtofM)",
+        "Daniel Durstewitz: \"Deep Learning of dynamical systems for mechanistic insight and prediction in...\" - YouTube (https://www.youtube.com/watch?v=V8gVLQYgtJ8)",
+        "Prediction of Reaction Time and Vigilance Variability from Spatiospectral Features of Resting-State EEG in a Long Sustained Attention Task (https://arxiv.org/abs/1910.10076)",
+        "On the relation between EEG microstates and cross-spectra (https://arxiv.org/abs/2208.02540)",
+        "EEG microstates (https://en.wikipedia.org/wiki/EEG_microstates)"
+      ]
+    },
+    {
+      "query_batch": 3,
+      "queries": [
+        "EEG time series foundation models forecast spectral power history EEG-World NeuroWorld forecasting across unseen subjects context swap video history-only resting forecasting seconds minutes NeurIPS",
+        "resting state EEG individual fingerprints dynamics amplitude envelopes temporal information beyond power spectra spectrum matched surrogate multi dataset alpha resting state Spectral Temporal Dissociation EEG foundation models phase randomization",
+        "resting brain dynamics prediction forecasting individual brain activity resting EEG MEG time series shuffle history counterfactual swapped history person specific other individual spectral prediction resting MEG dynamic predictions"
+      ],
+      "returned_titles_and_urls": [
+        "EEG-World: Context-Conditioned Dynamics of the Watching Brain (https://arxiv.org/abs/2611.32825)",
+        "Transient spectral events in resting state MEG predict individual task responses (https://pmc.ncbi.nlm.nih.gov/articles/PMC7116674/)",
+        "Transient spectral events in resting state MEG predict individual task responses (https://www.sciencedirect.com/science/article/pii/S1053811920303050)",
+        "Transient spectral events in resting state MEG predict individual task responses (https://ora.ox.ac.uk/objects/uuid%3A7dc291f5-0136-485c-9b3b-4c5bf47014c9/files/r4x51hj09f)",
+        "EEG-World: Context-Conditioned Dynamics of the Watching Brain (https://arxiv.cnoctave.top/pdf/2611.32825)",
+        "EEG-World: Context-Conditioned Dynamics of the Watching Brain (https://rt.http3.lol/index.php?q=aHR0cHM6Ly9hcnhpdi5vcmcvcGRmLzI2MTEuMzI4MjU)",
+        "Robustness of individualized inferences from longitudinal resting state EEG dynamics (https://onlinelibrary.wiley.com/doi/10.1111/ejn.15673)",
+        "Foundation Model for Biological Temporal Data Dynamics with Experimental Validation (https://pmc.ncbi.nlm.nih.gov/articles/PMC13119304/)",
+        "Estimation and validation of individualized dynamic brain models with resting state fMRI (https://www.colelab.org/pubs/2020_SinghBraver.pdf)",
+        "EEG-FM-Audit: A Systematic Evaluation and Analysis Pipeline for EEG Foundation Models (https://borowiecki.dev/pdf/2605.26910)",
+        "Novel Modeling of Task vs. Rest Brain State Predictability Using a Dynamic Time Warping Spectrum: Comparisons and Contrasts with Other Standard Measures of Brain Dynamics (https://pmc.ncbi.nlm.nih.gov/articles/PMC4864071/)",
+        "Connectivity Analysis in EEG Data: A Tutorial Review of the State of the Art and Emerging Trends (https://www.mdpi.com/2306-5354/10/3/372)",
+        "Test–retest reliability of resting-state EEG in young and older adults (https://onlinelibrary.wiley.com/doi/10.1111/psyp.14268)",
+        "Irreversible functional network deformation induced by preprocessing scheme order in multivariate EEG recordings (https://pmc.ncbi.nlm.nih.gov/articles/PMC13655006/)",
+        "Robustness of individualized inferences from longitudinal resting state EEG dynamics (https://onlinelibrary.wiley.com/doi/full/10.1111/ejn.15673)",
+        "EEG-World: Context-Conditioned Dynamics of the Watching Brain (https://pith.science/paper/2611.32825)",
+        "Network modeling of dynamic brain interactions predicts emergence of neural information that supports human cognitive behavior (https://pmc.ncbi.nlm.nih.gov/articles/PMC9387855/)",
+        "Foundation Models for EEG Are Blind to Long-Range Temporal Correlations: A Spectral-Temporal Dissociation Behind Their Cross-Population Fragility (https://arxiv.org/abs/2607.24834)",
+        "NeurDuo-EEG: A Long-Sequence EEG Foundation Model with Persistent State and Explicit Memory (https://arxiv.org/abs/2609.38587)",
+        "EEGSync: Unitary Temporal Alignment Method for Naturalistic and Resting-State EEG (https://arxiv.org/abs/2611.24017)",
+        "The 2025 EEG Foundation Challenge - YouTube (https://www.youtube.com/watch?v=kSpnB_Rdo5c)",
+        "Daniel Durstewitz: \"Deep Learning of dynamical systems for mechanistic insight and prediction in...\" - YouTube (https://www.youtube.com/watch?v=V8gVLQYgtJ8)",
+        "World Models Are AI's Next Frontier (https://time.com/article/2026/07/15/world-models-are-ai-s-next-frontier/)",
+        "This AI finds patterns in visual brain activity and turns them into pictures (https://www.livescience.com/technology/artificial-intelligence/this-ai-finds-patterns-in-visual-brain-activity-and-turns-them-into-pictures)",
+        "Basement AI lab captures 10,000 hours of brain scans to train thought-to-text AI models - largest known neural dataset collected from thousands of humans over six months (https://www.tomshardware.com/tech-industry/artificial-intelligence/basement-lab-produces-10000-hours-of-neural-data-for-thought-to-text-research)",
+        "Neurophysiological Biomarker Toolbox (https://en.wikipedia.org/wiki/Neurophysiological_Biomarker_Toolbox)"
+      ]
+    },
+    {
+      "query_batch": 4,
+      "queries": [
+        "prediction progression from wakeful EEG alpha to arousal drop in healthy individuals initial resting alpha attenuation Donskaya Putilov subsequent prediction awake EEG minutes drowsiness nap awake matched other subjects",
+        "predicting future resting scalp EEG individualized forecast early drowsiness state matching vigilance spectral trajectory data resting EEG Putilov Donskaya Huang VIGALL citations",
+        "\"resting\" EEG temporal predictability state transitions forecasting awake resting spectral slope future minutes conditional EEG first seconds asleep matched awake spectral model external cohort prediction Amini"
+      ],
+      "returned_titles_and_urls": [
+        "Resting-State EEG for Continuous Prognostic Monitoring and Prediction of Coma Recovery after Acute Brain Injury (https://pmc.ncbi.nlm.nih.gov/articles/PMC13242683/)",
+        "EEG alpha phase shifts during transition from wakefulness to drowsiness (https://www.sciencedirect.com/science/article/pii/S0167876012001390)",
+        "# MODEL OF ALERTNESS REGULATION (https://academic.oup.com/sleep/article-pdf/18/1/1/13659939/sleep-18-1-1.pdf)",
+        "This is an electronic reprint of the original article. (https://acris.aalto.fi/ws/portalfiles/portal/178257800/Enhanced_EEG_Forecasting_-_A_Probabilistic_Deep_Learning_Approach.pdf)",
+        "Alpha attenuation soon after closing the eyes as an objective indicator of sleepiness (https://onlinelibrary.wiley.com/doi/abs/10.1111/1440-1681.12311)",
+        "Operational Definitions of Transition Onset Shape EEG Biomarker Timing in Drowsiness: A Single-Channel Method Comparison (https://www.mdpi.com/1424-8220/26/22/7243)",
+        "Multimodal state-dependent connectivity analysis of arousal and autonomic centers in the brainstem and basal forebrain (https://pmc.ncbi.nlm.nih.gov/articles/PMC11601260/)",
+        "B-APA.pdf (https://www.psychiatry.org/File%20Library/Psychiatrists/Directories/Library-and-Archive/task-force-reports/tfr1979_Biofeedback.pdf)",
+        "Microsoft Word - The Nature of Consciousness A Hypothesis.doc (https://cdn.auckland.ac.nz/assets/psych/about/our-people/documents/sue-pockett/TheNatureofConsciousnessAHypothesis.pdf)",
+        "REVIEWS",
+        "Evaluating Electroencephalogram-Based Predictive Model for Drowsiness Measurement to Reduce Accident Risk in Active Individuals: Protocol for a Preliminary Monocentric Study (https://pmc.ncbi.nlm.nih.gov/articles/PMC12912656/)",
+        "Tracking Temporal Hazard in the Human Electroencephalogram Using a Forward Encoding Model (https://www.eneuro.org/content/5/2/ENEURO.0017-18.2018)",
+        "Spectral-switching analysis reveals real-time neuronal network representations of concurrent spontaneous naturalistic behaviors in human brain (https://pmc.ncbi.nlm.nih.gov/articles/PMC11257469/)",
+        "An electrophysiological marker of arousal level in humans (https://pmc.ncbi.nlm.nih.gov/articles/PMC7394547/)",
+        "Resting-state EEG for continuous prognostic monitoring and prediction of coma recovery after acute brain injury (https://pubmed.ncbi.nlm.nih.gov/42114271/?fc=20230124170723&ff=20260713164836&v=2.20.0)",
+        "3. Delta and theta activity in the waking EEG increase progressively before falling asleep (Tanaka *et al.* 2000; De Gennaro *et al.* 2001a). (https://access.archive-ouverte.unige.ch/access/metadata/b385eb77-33e6-4a7d-9746-c7b726f48509/download)",
+        "Tracking wakefulness as it fades: Micro-measures of alertness (https://www.sciencedirect.com/science/article/pii/S1053811918303562)",
+        "Transient Topographical Dynamics of the Electroencephalogram Predict Brain Connectivity and Behavioural Responsiveness During Drowsiness (https://pmc.ncbi.nlm.nih.gov/articles/PMC6373294/)",
+        "Variability of model-free and model-based quantitative measures of EEG (https://arxiv.org/abs/1801.01711)",
+        "Prediction of Reaction Time and Vigilance Variability from Spatiospectral Features of Resting-State EEG in a Long Sustained Attention Task (https://arxiv.org/abs/1910.10076)",
+        "How do our brains wake up? (https://www.livescience.com/health/neuroscience/how-do-our-brains-wake-up)",
+        "Electroencephalography (https://en.wikipedia.org/wiki/Electroencephalography)",
+        "Neuroscience of sleep (https://en.wikipedia.org/wiki/Neuroscience_of_sleep)",
+        "Study reveals why the brain 'zones out' when you're exhausted (https://www.livescience.com/health/sleep/study-reveals-why-the-brain-zones-out-when-youre-exhausted)",
+        "Sleep and memory (https://en.wikipedia.org/wiki/Sleep_and_memory)"
+      ]
+    },
+    {
+      "query_batch": 5,
+      "queries": [
+        "EEG prediction spectrum resting awake future brain states minutes site:arxiv.org OR site:biorxiv.org OR site:openreview.net cross cohort spectral temporal dissociation conditional prediction brain EEG matched subject",
+        "forecasting variability scalp EEG alpha envelopes long-term predictability nonlinear prediction surrogate data other time segments resting awake resting alpha EEG time reversal local forecasting eyes closed field resting studies spectral equated nonlinear forecasting EEG state space Schreiber",
+        "personalized time series forecasting matched context same individual swap control conditioning time series conditional permutation importance autocorrelated data personalised brain neural forecasts dynamics negative controls same subject matched spectral"
+      ],
+      "returned_titles_and_urls": [
+        "k-Nearest neighbour local linear prediction of scalp EEG activity during intermittent photic stimulation. (https://pubmed.ncbi.nlm.nih.gov/21216649/)",
+        "Non-linear forecasting measurements of multichannel EEG dynamics. (https://pubmed.ncbi.nlm.nih.gov/7525235/)",
+        "EEG predictability: adequacy of non-linear forecasting methods (https://www.sciencedirect.com/science/article/pii/S0020710105800017)",
+        "Indications of nonlinear deterministic and finite-dimensional structures in time series of brain electrical activity: Dependence on recording region and brain state (https://doi.org/10.1103/PhysRevE.64.061907)",
+        "Detection and description of non-linear interdependence in normal multichannel human EEG data (https://www.sciencedirect.com/science/article/abs/pii/S1388245702000512)",
+        "stepien.vp - ppomorski,+6235.pdf (https://ane.pl/plugins/generic/pdfJsViewer/pdf.js/web/viewer.html?file=https%3A%2F%2Fane.pl%2Findex.php%2Fane%2Farticle%2Fdownload%2F1445%2F1445%2F1463)",
+        "PHYSICAL REVIEW E 67, 046204 (2003) (https://www.pspc.unige.it/~ecovision/pubs/papers/physrevE03.pdf)",
+        "Thalamic modulation of cortical linearity across arousal states (https://pmc.ncbi.nlm.nih.gov/articles/PMC13588182/)",
+        "PHYSICAL REVIEW E, VOLUME 64, 061907 (https://www.upf.edu/documents/229517819/232450661/Andrzejak-PhysicalReviewE2001.pdf/0e9a54b8-8993-b400-743e-4d64fa29fb63)",
+        "Surrogate Data Method Requires End-Matched Segmentation of Electroencephalographic Signals to Estimate Non-linearity (https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2018.01350/pdf)",
+        "Scalp EEG predicts intracranial brain activity in humans (https://pmc.ncbi.nlm.nih.gov/articles/PMC12026988/)",
+        "Stability, change, and reliable individual differences in electroencephalography measures: A lifespan perspective on progress and opportunities (https://pmc.ncbi.nlm.nih.gov/articles/PMC10262067/)",
+        "Predictability of sleep slow oscillation emergence and spatial extent from pre-onset neural dynamics (https://pmc.ncbi.nlm.nih.gov/articles/PMC13550440/)",
+        "Alpha Oscillations Reduce Temporal Long-Range Dependence in Spontaneous Human Brain Activity (https://pmc.ncbi.nlm.nih.gov/articles/PMC6596188/)",
+        "Diminished variability of alpha and beta band-limited power as a neural signature in schizophrenia (https://pmc.ncbi.nlm.nih.gov/articles/PMC13280145/)",
+        "International Federation of Clinical Neurophysiology (IFCN) â€“ EEG research workgroup: Recommendations on frequency and topographic analysis of resting state EEG rhythms. Part 1: Applications in clinical research studies (https://www.mknft.hu/wp-content/uploads/2019/09/2019.-Babiloni-et-al.-Recommendations-on-frequency-and-topographic-analysis-of-resting-state-EEG-rhythms.pdf)",
+        "Springer Series in Computational Neuroscience (https://nzdr.ru/data/media/biblio/kolxoz/B/BH/Steyn-Ross%20D.A.%2C%20Steyn-Ross%20M.%20%28eds.%29%20Modeling%20Phase%20Transitions%20in%20the%20Brain%20%28Springer%2C%202010%29%28ISBN%201441907955%29%28O%29%28325s%29_BH_.pdf)",
+        "PHYSICAL REVIEW E 86, 046206 (2012) (https://link.aps.org/pdf/10.1103/PhysRevE.86.046206)",
+        "Variability of model-free and model-based quantitative measures of EEG (https://arxiv.org/abs/1801.01711)",
+        "On the relation between EEG microstates and cross-spectra (https://arxiv.org/abs/2208.02540)",
+        "Time-varying EEG spectral power predicts evoked and spontaneous fMRI motor brain activity (https://arxiv.org/abs/2504.10752)",
+        "Conditional Time Series Forecasting with Convolutional Neural Networks (https://arxiv.org/abs/1703.04691)",
+        "Brain connectivity estimators (https://en.wikipedia.org/wiki/Brain_connectivity_estimators)",
+        "Talk: Regression-based EEG analysis reveals temporally scaled signals during interval timing - YouTube (https://www.youtube.com/watch?v=JZ49VKAAkys)"
+      ]
+    },
+    {
+      "query_batch": 6,
+      "queries": [
+        "OpenNeuro Dortmund ds005385 resting state EEG eyes closed duration 608 follow-up five years resting pre 2 minutes open closed Dortmund vital study",
+        "resting scalp EEG India Tanzania 2000 open eyes closed duration sampling order equipment two countries dataset metadata eNeuro 3 minutes EEG resting state artifact raw Emotiv 14",
+        "open dataset continuous eyes closed resting EEG 5 minutes 60 subjects three sessions ds004148 SRM ds003775 LEMON 60 seconds alternating resting duration primary source raw open Leipzig",
+        "NeurIPS 2026 main track evaluation criteria empirical insights evaluation datasets benchmarks call for papers novel evaluation NeurIPS official"
+      ],
+      "returned_titles_and_urls": [
+        "Why a platform-based approach matters for production readiness (https://www.techradar.com/pro/why-a-platform-based-approach-matters-for-production-readiness)",
+        "Evaluations and Datasets 2026 Reviewing Guidelines (https://neurips.cc/Conferences/2026/EvaluationsDatasetsReviewerGuidelines)",
+        "Evaluations & Datasets FAQ 2026 (https://neurips.cc/Conferences/2026/EvaluationsDatasetsFAQ)",
+        "2026 Competition Reviewer Guidelines (https://neurips.cc/Conferences/2026/CompetitionReviewerGuidelines)",
+        "EEG Data Quality in Large-Scale Field Studies in India and Tanzania (https://www.eneuro.org/content/12/7/ENEURO.0006-25.2025)",
+        "Normative age-related changes in resting-state EEG alpha power and theta/alpha ratio across eyes-open and eyes-closed conditions (https://pmc.ncbi.nlm.nih.gov/articles/PMC13457458/)",
+        "Long-term reliability and stability of parameterized resting state EEG: evidence from a five-year follow-up (https://pmc.ncbi.nlm.nih.gov/articles/PMC13456336/)",
+        "March 23, 2026 – NeurIPS Blog (https://blog.neurips.cc/2026%2F03%2F23/)",
+        "Resting-state EEG data before and after cognitive activity across the adult lifespan and a 5-year follow-up - NEMAR (https://www.nemar.org/dataset/on005385)",
+        "LEMON: MPI Leipzig Mind-Brain-Body EEG (Resting State) - NEMAR (https://www.nemar.org/dataset/nm000179)",
+        "Main Track Handbook 2026 (https://neurips.cc/Conferences/2026/MainTrackHandbook)",
+        "Resting-state EEG data before and after cognitive activity across the adult lifespan and a 5-year follow-up - NEMAR (https://nemar.org/dataset/on005385)",
+        "Resting-state EEG data before and after cognitive activity across the adult lifespan and a 5-year follow-up (https://www.nature.com/articles/s41597-024-03797-w.pdf)",
+        "NeurIPS 2026 Call For Competitions (https://neurips.cc/Conferences/2026/CallForCompetitions)",
+        "A test-retest resting, and cognitive state EEG dataset during multiple subject-driven states (https://www.nature.com/articles/s41597-022-01607-9.pdf)",
+        "EEG data quality in large scale field studies in India and Tanzania (https://www.eneuro.org/content/eneuro/early/2025/07/11/ENEURO.0006-25.2025.full.pdf)",
+        "EEG Data Quality in Large-Scale Field Studies in India and Tanzania (https://dspace.nm-aist.ac.tz/server/api/core/bitstreams/043d3cf2-9c71-416b-84ba-c1533c5d91b4/content)",
+        "Under review as a conference paper at ICLR 2025 (https://openreview.net/pdf/961aaf89bb23b7a5a8b699e2520a514d2541ab0f.pdf)",
+        "State sensitivity and five-year longitudinal stability of resting-state EEG biomarker candidates in healthy adults (https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.1885392/pdf)",
+        "An Investigation of the NeurIPS and ICML 2025 Position Tracks (https://arxiv.org/abs/2608.16894)",
+        "NeurIPS 2026 Reviews Are Out Today (22 July, AoE) — Discussion Thread [D] (https://www.reddit.com/r/MachineLearning/comments/1v3a2le/neurips_2026_reviews_are_out_today_22_july_aoe/)",
+        "Improving Reproducibility in Machine Learning Research (A Report from the NeurIPS 2019 Reproducibility Program) (https://arxiv.org/abs/2003.12206)",
+        "Conference on Neural Information Processing Systems (https://en.wikipedia.org/wiki/Conference_on_Neural_Information_Processing_Systems)",
+        "Science Is Drowning in AI Slop (https://www.theatlantic.com/science/2026/01/ai-slop-science-publishing/685704/?utm_source=apple_news)",
+        "NeurIPS 2026 by the numbers: LLM agent papers 105 → 488, and what 4,490 full texts say about how the field trains models (https://www.reddit.com/r/ResearchML/comments/1x5iayj/neurips_2026_by_the_numbers_llm_agent_papers_105/)",
+        "Electroencephalography (https://en.wikipedia.org/wiki/Electroencephalography)",
+        "Why serious AI builders are skipping third-party evals (https://www.techradar.com/pro/why-serious-ai-builders-are-skipping-third-party-evals)",
+        "AI Models Are Getting Smarter. New Tests Are Racing to Catch Up (https://time.com/7203729/ai-evaluations-safety/)",
+        "Deep dive: 4 NeurIPS 2023 best paper award papers - emergent ability, scaling, DPO, trustworthiness - YouTube (https://www.youtube.com/watch?v=LkED9wKI1TY)"
+      ]
+    },
+    {
+      "query_batch": 7,
+      "queries": [
+        "\"Cross-Cohort Spectral\" Zare EEG phase randomized representations identifiability forecasting time-shuffled EEG fingerprint resting EEG",
+        "\"Precision data-driven modeling of cortical dynamics reveals person-specific mechanisms\" fit prediction epochs resting EEG held-out paper forecasting trained individual's firing",
+        "\"Precision Forecasting of Brain Activity\" EEG 2026 input length next forecasting horizon rest 88 testing validation"
+      ],
+      "returned_titles_and_urls": [
+        "Precision data-driven modeling of cortical dynamics reveals person-specific mechanisms underpinning brain electrophysiology (https://pubmed.ncbi.nlm.nih.gov/39823302/?dopt=Abstract)",
+        "Precision data-driven modeling of cortical dynamics reveals person-specific mechanisms underpinning brain electrophysiology (https://bpb-us-e2.wpmucdn.com/sites.wustl.edu/dist/1/1008/files/2025/01/2025SinghPNAS.pdf)",
+        "Precision Forecasting of Brain Activity Using Reservoir Computing, Attention Networks, and Long Short-term Memory Blend (https://academic.oup.com/milmed/article/191/Supplement_1/520/8752113)",
+        "GitHub - MarziehzZare/eeg-fm-criticality-probe: Reproducibility code for Cross-Cohort Spectral–Temporal Dissociation in Frozen EEG Foundation-Model Representations (Paper 02 v2) · GitHub (https://github.com/MarziehzZare/eeg-fm-criticality-probe)",
+        "Reliability and disease sensitivity are dissociable properties of EEG foundation-model representations (https://www.biorxiv.org/content/10.64898/2026.08.19.745052v1.full)",
+        "A generalized scaling law reveals synchrony-driven reorganization of brain dynamics across human lifespan (https://pmc.ncbi.nlm.nih.gov/articles/PMC13652345/)",
+        "arXiv Troller (https://arxiv-troller.com/?q=paper%3A+2605.01043)",
+        "ORCID (https://orcid.org/0000-0003-4329-438X)",
+        "Maarten De Vos — Leuven Brain Institute (https://www.kuleuven.be/brain-institute/about-lbi/members/members/00050294/view?fromnr=51&pubsonpage=50&pubtype=journal-article&sortby=stitle)",
+        "Seizure Prediction Using Channel-Optimized Intracranial EEG With Variable Interictal and Preictal Durations (https://pmc.ncbi.nlm.nih.gov/articles/PMC13784330/)",
+        "What we fit determines what we can explain: empirical constraints in biophysical whole-brain modeling (https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.2003835/full)",
+        "The Identity Trap in EEG Foundation Models: A Diagnostic Audit (https://pith.science/paper/2606.06647)",
+        "Geometry of neural dynamics along the cortical attractor landscape reflects changes in attention (https://doi.org/10.1038/s41467-026-69041-8?urlappend=%3Futm_source%3Dresearchgate.net%26utm_medium%3Darticle)"
+      ]
+    },
+    {
+      "query_batch": 8,
+      "queries": [
+        "rest EEG personalized forecasting other subject matched spectral state transfer individual time series identity-swapped \"EEG\" forecasting alpha theta resting donor EEG history forecast time shuffling",
+        "conditional permutation test matching on covariates predictive variable importance Berrett Wang Fienberg conditional randomization test nearest neighbours paired predictive comparisons EEG subject fingerprint wrong segment",
+        "predicting future of resting-state brain activity from past person-specific across individuals MEG fMRI hidden Markov network forecasting rest fMRI which individual prediction forecast neural dynamics twins autoregressive"
+      ],
+      "returned_titles_and_urls": [
+        "Transient spectral events in resting state MEG predict individual task responses (https://www.sciencedirect.com/science/article/pii/S1053811920303050)",
+        "Transient spectral events in resting state MEG predict individual task responses (https://pmc.ncbi.nlm.nih.gov/articles/PMC7116674/)",
+        "The Conditional Permutation Test for Independence While Controlling for Confounders (https://academic.oup.com/jrsssb/article/82/1/175/7056014)",
+        "Stacking models of brain dynamics to improve prediction of subject traits in fMRI (https://pmc.ncbi.nlm.nih.gov/articles/PMC11886951/)",
+        "Brain network constraints and recurrent neural networks reproduce unique trajectories and state transitions seen over the span of minutes in resting-state fMRI (https://pmc.ncbi.nlm.nih.gov/articles/PMC7286308/)",
+        "The conditional permutation test for independence while controlling for confounders (https://wrap.warwick.ac.uk/id/eprint/139572/1/rssb.12340.pdf)",
+        "Predicting Individual Brain Functional Connectivity Using a Bayesian Hierarchical Model (https://pmc.ncbi.nlm.nih.gov/articles/PMC5303638/)",
+        "The conditional permutation test for independence while controlling for confounders (https://rss.onlinelibrary.wiley.com/doi/10.1111/rssb.12340)",
+        "The conditional permutation test for independence while controlling for confounders (https://arxiv.org/abs/1807.05405)",
+        "Probabilistic Forecasting and Information-Theoretic Analysis of Multivariate fMRI Dynamics (https://pmc.ncbi.nlm.nih.gov/articles/PMC13409728/)",
+        "Estimation and validation of individualized dynamic brain models with resting state fMRI (https://www.colelab.org/pubs/2020_SinghBraver.pdf)",
+        "Individual auto-regressive models for long-term prediction of BOLD fMRI signal (https://2022.ccneuro.org/proceedings/0000591.pdf)",
+        "Enhanced EEG Forecasting: A Probabilistic Deep Learning Approach. (https://pubmed.ncbi.nlm.nih.gov/40030141/)",
+        "Transient spectral events in resting state MEG predict individual task responses (https://www.sciencedirect.com/science/article/pii/S1053811920303050/pdf)",
+        "Transient spectral events in resting state MEG predict individual task responses (https://ora.ox.ac.uk/objects/uuid%3A7dc291f5-0136-485c-9b3b-4c5bf47014c9/files/r4x51hj09f)",
+        "Hidden Markov Modeling Reveals Prolonged “Baseline” State and Shortened Antagonistic State across the Adult Lifespan (https://academic.oup.com/cercor/article/32/2/439/6319927)",
+        "Predicting individual traits from models of brain dynamics accurately and reliably using the Fisher kernel (https://elifesciences.org/articles/95125)",
+        "The Prediction of Brain Activity from Connectivity: Advances and Applications (https://pmc.ncbi.nlm.nih.gov/articles/11107130/)",
+        "A Predictor-Informed Multi-Subject Bayesian Approach for Dynamic Functional Connectivity (https://arxiv.org/abs/2210.01281)",
+        "Daniel Durstewitz: \"Deep Learning of dynamical systems for mechanistic insight and prediction in...\" - YouTube (https://www.youtube.com/watch?v=V8gVLQYgtJ8)",
+        "C. Ahrends-Describing&predicting from transient patterns of brain function with Hidden Markov Models - YouTube (https://www.youtube.com/watch?v=kSeA3pGDdjk)",
+        "Accounting for Temporal Variability in Functional Magnetic Resonance Imaging Improves Prediction of Intelligence (https://arxiv.org/abs/2211.07429)",
+        "Modeling state-transition dynamics in resting-state brain signals by the hidden Markov and Gaussian mixture models (https://arxiv.org/abs/2001.08369)",
+        "This AI finds patterns in visual brain activity and turns them into pictures (https://www.livescience.com/technology/artificial-intelligence/this-ai-finds-patterns-in-visual-brain-activity-and-turns-them-into-pictures)",
+        "Permutation test (https://en.wikipedia.org/wiki/Permutation_test)",
+        "Matching (statistics) (https://en.wikipedia.org/wiki/Matching_%28statistics%29)",
+        "Propensity score matching (https://en.wikipedia.org/wiki/Propensity_score_matching)"
+      ]
+    },
+    {
+      "query_batch": 9,
+      "queries": [
+        "how data recorded Healthy Brain Network resting EEG 20 seconds eyes open 40 closed HBN LEMON resting state EEG alternating one minute eyes closed open official Babayan Leipzig open resting SRM EEG resting 3 min study dataset",
+        "site:neurips.cc Conferences 2026 main track call for papers NeurIPS use-inspired research scientific understanding negative results evaluations datasets benchmark contributions criteria",
+        "NeurDuo EEG holdout long horizon forecasting prediction minutes resting state person shuffled subject spectral context model has longer history than baseline pretraining"
+      ],
+      "returned_titles_and_urls": [
+        "Evaluations & Datasets FAQ 2026 (https://neurips.cc/Conferences/2026/EvaluationsDatasetsFAQ)",
+        "Main Track Handbook 2026 (https://neurips.cc/Conferences/2026/MainTrackHandbook)",
+        "2026 Reviewer Guidelines (https://neurips.cc/Conferences/2026/ReviewerGuidelines)",
+        "2026 Competition Reviewer Guidelines (https://neurips.cc/Conferences/2026/CompetitionReviewerGuidelines)",
+        "Evaluations and Datasets 2026 Reviewing Guidelines (https://neurips.cc/Conferences/2026/EvaluationsDatasetsReviewerGuidelines)",
+        "NeurIPS 2026 Call For Competitions (https://neurips.cc/Conferences/2026/CallForCompetitions)",
+        "Main Track Handbook 2026 (https://dev.neurips.cc/Conferences/2026/MainTrackHandbook)",
+        "Call for Papers 2026 (https://neurips.cc/Conferences/2026/CallForPapers)",
+        "LEMON: MPI Leipzig Mind-Brain-Body EEG (Resting State) - NEMAR (https://ww2.nemar.org/dataset/nm000179)",
+        "Evaluations & Datasets Hosting 2026 (https://neurips.cc/Conferences/2026/EvaluationsDatasetsHosting)",
+        "NeurDuo-EEG: A Long-Sequence EEG Foundation Model with Persistent State and Explicit Memory (https://arxiv.org/abs/2609.38587)",
+        "March 23, 2026 – NeurIPS Blog (https://blog.neurips.cc/2026%2F03%2F23/)",
+        "(https://datasetcatalog.nlm.nih.gov/dataset?q=0002239946)",
+        "NeurDuo-EEG: A Long-Sequence EEG Foundation Model with Persistent State and Explicit Memory (https://slimjectvitamins.com/accel-vitamin-b-complex-capsules/?_=%2Fpdf%2F2609.38587%23CD3DgejCa2b3OIySVEszRQc%3D)",
+        "Power shift and connectivity changes in healthy aging during resting-state EEG (https://iris.unitn.it/retrieve/handle/11572/354826/583252/Perinelli%26al_22NeuroImage.pdf)",
+        "Royal Netherlands Academy of Arts and Sciences (https://pure.knaw.nl/portal/files/9576125/Babayan2019.pdf)",
+        "J. Neural Eng. 21 (2024) 046050 — A Zanola et al (https://pure-oai.bham.ac.uk/ws/files/236102801/pdf.pdf)",
+        "Article",
+        "When your mind goes 'blank,' your brain activity resembles deep sleep, scans reveal (https://www.livescience.com/health/neuroscience/when-your-mind-goes-blank-your-brain-activity-resembles-deep-sleep-scans-reveal)"
+      ]
+    },
+    {
+      "query_batch": 10,
+      "queries": [
+        "large openly available dataset continuous eyes-closed EEG 3 minutes at least 500 healthy participants resting eyes closed 5 min EEG open with occipital electrodes data resting Pz Russian Cuban CMI MIPDB Oslo ID 1000 open",
+        "dataset resting eyes closed EEG 5 minutes more than 300 participants raw FAIR resting EEG Leipzig Cuban HarMNqEEG full time series open Yulin Wang 400 resting state EEG SPIS 5 minutes OpenNeuro data"
+      ],
+      "returned_titles_and_urls": [
+        "Raw resting-state EEG dataset with alternating eyes-open and eyes-closed recordings in healthy adults - NEMAR (https://www.nemar.org/dataset/on007987)",
+        "Raw resting-state EEG dataset with alternating eyes-open and eyes-closed recordings in healthy adults - NEMAR (https://nemar.org/dataset/on007987)",
+        "GitHub - OpenNeuroDatasets/ds007987: OpenNeuro dataset - Raw resting-state EEG dataset with alternating eyes-open and eyes-closed recordings in healthy adults · GitHub (https://github.com/OpenNeuroDatasets/ds007987)",
+        "A test-retest resting and cognitive state EEG dataset - NEMAR (https://nemar.org/dataset/on004148)",
+        "Brain-age estimation with a low-cost EEG-headset: effectiveness and implications for large-scale screening and brain optimization (https://pmc.ncbi.nlm.nih.gov/articles/PMC11077564/)",
+        "LEMON: MPI Leipzig Mind-Brain-Body EEG (Resting State) - NEMAR (https://nemar.org/dataset/nm000179)",
+        "Resting-state EEG data before and after cognitive activity across the adult lifespan and a 5-year follow-up - NEMAR (https://nemar.org/dataset/on005385)",
+        "The Cuban Human Brain Mapping Project, a young and middle age population-based EEG, MRI, and cognition dataset (https://www.nature.com/articles/s41597-021-00829-7)",
+        "A resting-state EEG dataset for sleep deprivation (https://www.nature.com/articles/s41597-024-03268-2.pdf)",
+        "Resting State Healthy EEG: The First Wave of the Cuban Normative Database (https://pmc.ncbi.nlm.nih.gov/articles/PMC7736237/)",
+        "DISCOVER-EEG: an open, fully automated EEG pipeline for biomarker discovery in clinical neuroscience (https://pmc.ncbi.nlm.nih.gov/articles/PMC10495446/)",
+        "SRM Resting-state EEG - NEMAR (https://www.nemar.org/dataset/on003775)",
+        "GitHub - dmarzzz/awesome-open-neuro-data: A curated list of open, freely available brain and nervous-system datasets. · GitHub (https://github.com/dmarzzz/awesome-open-neuro-data)",
+        "www.nature.com/sdata/ (https://pure.knaw.nl/ws/portalfiles/portal/9576125/Babayan2019.pdf)",
+        "Brain-age estimation with a low-cost EEG-headset: effectiveness and implications for large-scale screening and brain optimization (https://www.frontiersin.org/articles/10.3389/fnrgo.2024.1340732/pdf?isPublishedV2=False)",
+        "Resting-state EEG data before and after cognitive activity across the adult lifespan and a 5-year follow-up (https://www.nature.com/articles/s41597-024-03797-w.pdf)",
+        "Resting State Healthy EEG: The First Wave of the Cuban Normative Database (https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2020.555119/pdf?isPublishedV2=false)",
+        "OpenNeuro (https://en.wikipedia.org/wiki/OpenNeuro)",
+        "List of neuroscience databases (https://en.wikipedia.org/wiki/List_of_neuroscience_databases)"
+      ]
+    },
+    {
+      "query_batch": 11,
+      "queries": [
+        "India Tanzania resting EEG O1 O2 ten frontal electrodes posterior electrode montage portable ten EMOTIV EEG data quality India Tanzania electrodes prefrontal no occipital channels temporary eyes closed 3 min",
+        "site:openneuro.org/datasets/ds003775 resting EEG Pz Iceland SRM 111 EEG eyes closed channels 4 minutes site article EEG",
+        "site:openneuro.org rest eyes closed EEG 4 minutes young adult participants resting before digit span ds003838 electrodes Oz"
+      ],
+      "returned_titles_and_urls": [
+        "EEG Data Quality in Large-Scale Field Studies in India and Tanzania (https://pmc.ncbi.nlm.nih.gov/articles/PMC12309446/)",
+        "EEG data quality in large scale field studies in India and Tanzania (https://www.eneuro.org/content/eneuro/early/2025/07/11/ENEURO.0006-25.2025.full.pdf)",
+        "EEG data quality in large scale field studies in India and Tanzania (https://sapienlabs.org/wp-content/uploads/2025/07/ENEURO.0006-25.2025.full_.pdf)",
+        "EEG Data Quality in Large-Scale Field Studies in India and Tanzania (https://dspace.nm-aist.ac.tz/server/api/core/bitstreams/043d3cf2-9c71-416b-84ba-c1533c5d91b4/content)",
+        "EEG Data (https://www.emotiv.com/neuroscience/eeg-data)",
+        "The Acceptability, Feasibility, and Utility of Portable Electroencephalography to Study Resting-State Neurophysiology in Rural Communities (https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2022.802764/full)",
+        "High Variability Periods in the EEG Distinguish Cognitive Brain States (https://pmc.ncbi.nlm.nih.gov/articles/PMC10669877/)",
+        "Brain–Behavior Relationships in Children With ADHD: Resting‐state EEG Networks Underlying Executive Function and Neurological Soft Signs (https://pmc.ncbi.nlm.nih.gov/articles/PMC13493694/)",
+        "EEG Based Classification of Long-Term Stress Using Psychological Labeling (https://pmc.ncbi.nlm.nih.gov/articles/PMC7180785/)",
+        "EEG, pupillometry, ECG and photoplethysmography, and behavioral data in the digit span task and rest - OpenNeuro (https://openneuro.org/datasets/ds003838/versions/1.0.3)",
+        "A Polish Electroencephalography, Alzheimer’s Risk-genes, Lifestyle and Neuroimaging (PEARL-Neuro) Database - OpenNeuro (https://openneuro.org/datasets/ds004796/versions/1.0.9)",
+        "Beside Resting-State EEG in the Diagnosis and Prognosis of Patients with Disorders of Consciousness (https://pmc.ncbi.nlm.nih.gov/articles/PMC13564499/)",
+        "Ten quick tips for clinical electroencephalographic (EEG) data acquisition and signal processing (https://doi.org/10.7717%2Fpeerj-cs.2256)",
+        "A TMS/EEG protocol for the causal assessment of the functions of the oscillatory brain rhythms in perceptual and cognitive processes (https://pmc.ncbi.nlm.nih.gov/articles/PMC9168164/)",
+        "(https://scielo.isciii.es/scielo.php?lng=e&nrm=iso&pid=S1132-05592025000100005&script=sci_arttext)",
+        "10–20 system (EEG) (https://en.wikipedia.org/wiki/10%E2%80%9320_system_%28EEG%29)"
+      ]
+    },
+    {
+      "query_batch": 12,
+      "queries": [
+        "2024 2025 2026 \"EEG forecasting\" \"resting-state\" \"seconds\" forecasting band power minutes future spectral trajectories resting EEG preprint benchmark BENDR LUNA BrainOmni forecast",
+        "\"EEG\" \"minutes ahead\" power awake alpha resting forecasting eyes closed no task minute-long horizons band power dynamic spontaneous state forecast EEG arxiv bioRxiv OpenReview",
+        "site:openreview.net OR site:proceedings.neurips.cc EEG forecasting long-horizon brain signal spectral power pretraining time series benchmarking hidden EEG context individuals"
+      ],
+      "returned_titles_and_urls": [
+        "Study tests sleep-stage forecasts ten minutes ahead | Lyntev News (https://news.lyntev.com/news/sleep-stage-forecast-eeg-ten-minutes)",
+        "ICLR 2026 Workshop on Time Series in the Age of Large Models (TSALM) (https://openreview.net/pdf?id=sxjgTQMIQQ)",
+        "Self-Supervised Contrastive Pre-Training for Time Series via Time-Frequency Consistency (https://proceedings.neurips.cc/paper_files/paper/2022/file/194b8dac525581c346e30a2cebe9a369-Paper-Conference.pdf)",
+        "arXiv Troller (https://arxiv-troller.com/?q=paper%3A+2610.27461)",
+        "The Oscillome — A longitudinal atlas of one brain's electrical dynamics (https://www.theoscillome.com/)",
+        "Population Dynamics and Short-Horizon Forecastability of the Burst-Suppression Ratio After Cardiac Arrest: Implications for Closed-Loop Brain-State Monitoring (https://www.medrxiv.org/content/10.64898/2026.07.02.26357133v1.full)",
+        "Time Series Machine Learning for Classifying EEG (https://openreview.net/pdf?id=oPQpQlsfD0)",
+        "REVE: A Foundation Model for EEG (https://proceedings.neurips.cc/paper_files/paper/2025/file/20a917f77773ac0fa8bea2bdd6606b66-Paper-Conference.pdf)",
+        "A predictive approach to enhance time-series forecasting (https://openreview.net/pdf?id=AdsjAsnbuc)",
+        "Learning Structured Sleep Transitions with Sequential (https://openreview.net/pdf/4d7a3e8e2268da077c76144787f3acc88e855ccf.pdf)",
+        "EEGPT: Pretrained Transformer for Universal and Reliable Representation of EEG Signals (https://proceedings.neurips.cc/paper_files/paper/2024/hash/4540d267eeec4e5dbd9dae9448f0b739-Abstract-Conference.html)",
+        "DECODE: Dual-Enhanced Conditioned Diffusion for EEG Forecasting (https://www.researchgate.net/publication/402743210_DECODE_Dual-Enhanced_Conditioned_Diffusion_for_EEG_Forecasting)",
+        "Signals of Success and Struggle: Early Prediction and Physiological Signatures of Human Performance across Task Complexity | Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems (https://doi.org/10.1145/3772318.3791197)",
+        "A glimpse ahead: Forecasting 5.5-s human vigilance for enhanced safety in Industry 5.0 (https://www.sciencedirect.com/science/article/pii/S020852162500021X)",
+        "Benchmarking Probabilistic Time Series Forecasting Models on Neural Activity (https://www.researchgate.net/publication/396748121_Benchmarking_Probabilistic_Time_Series_Forecasting_Models_on_Neural_Activity)",
+        "AI discoveries in 2025 · AI Science Tracker (https://aisciencetracker.org/profiles/year-2025.html)",
+        "NeuroRVQ: Multi-Scale EEG Tokenization for Generative Large Brainwave Models (https://openreview.net/forum?id=m38Hle9Utx)",
+        "Open hub · neox-ai (https://neox-ai.com/open/)"
+      ]
+    },
+    {
+      "query_batch": 13,
+      "queries": [
+        "\"EEG\" \"matched\" arousal spectral similarity donor awake rest predicting future power history controls elapsed time power spectrum EEG autoregressive empirical matched participant time series unlabelled",
+        "alpha oscillation resting EEG ability to predict future envelope alpha bursts transition to lower state predictability of amplitude fluctuations individual dynamics other subject stationarity eyes closed continuous",
+        "resting EEG spatial spectral alteration vigilance transitions individual spectrotemporal evolution three minutes alpha resting-state EEG first minute remaining minutes cross-validation predicted alpha power future longitudinal temporal stability"
+      ],
+      "returned_titles_and_urls": [
+        "Dynamics of spontaneous transitions between global brain states (https://pmc.ncbi.nlm.nih.gov/articles/PMC6871463/)",
+        "Rhythmicity of neuronal oscillations delineates their cortical and spectral architecture (https://www.nature.com/articles/s42003-024-06083-y)",
+        "Alpha Oscillations Reduce Temporal Long-Range Dependence in Spontaneous Human Brain Activity (https://pmc.ncbi.nlm.nih.gov/articles/PMC6596188/)",
+        "Long-Range Temporal Correlations and Scaling Behavior in Human Brain Oscillations (https://pmc.ncbi.nlm.nih.gov/articles/PMC6762238/)",
+        "Resting EEG as a condition-dependent ageing phenotype (https://www.sciencedirect.com/science/article/pii/S0197458026001685?fr=pjs)",
+        "A generic neural factor linking resting-state neural dynamics and the brain’s response to unexpectedness in multilevel cognition (https://academic.oup.com/cercor/article/33/6/2931/6615421)",
+        "Relationships Between Spontaneous Alpha Oscillation and Brain Response Amid the Complexity of Brain Adaptation and Spectral Signal Composition (https://onlinelibrary.wiley.com/doi/10.1111/psyp.70087)",
+        "Tracking EEG network dynamics through transitions between eyes-closed, eyes-open, and task states (https://pmc.ncbi.nlm.nih.gov/articles/PMC11286934/)",
+        "State sensitivity and five-year longitudinal stability of resting-state EEG biomarker candidates in healthy adults (https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.1885392/full)",
+        "jcn.a.2419 1..23 (https://direct.mit.edu/jocn/article-pdf/doi/10.1162/JOCN.a.2419/2568461/jocn.a.2419.pdf)",
+        "Brain state dynamics differ between eyes open and eyes closed rest (https://pmc.ncbi.nlm.nih.gov/articles/PMC11237880/)",
+        "Mapping Executive Function Performance Based on Resting-State EEG in Healthy Individuals: A Systematic and Mechanistic Review (https://pmc.ncbi.nlm.nih.gov/articles/PMC12898202/)",
+        "Long-Range Temporal Correlations and Scaling Behavior in Human Brain Oscillations (https://www.jneurosci.org/content/jneuro/21/4/1370.full.pdf)",
+        "Dynamics of spontaneous transitions between global brain states (https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/hbm.20316?download=true)",
+        "A generic neural factor linking resting-state neural dynamics and the brain’s response to unexpectedness in multilevel cognition (https://cool.ntu.edu.tw/files/3524043/download?download_frd=1)",
+        "EEG microstates associated with intra- and inter-subject alpha variability (https://www.nature.com/articles/s41598-020-58787-w.pdf)",
+        "Alpha Oscillations: Implicated in Everything, Found Everywhere, but Not All at Once (https://escholarship.org/uc/item/6md9r28q)",
+        "Measurement and relevance of rhythmic and aperiodic human brain dynamics (https://edoc.hu-berlin.de/server/api/core/bitstreams/b553617c-a077-4220-b543-ba5b845d4469/content)",
+        "Prediction of Reaction Time and Vigilance Variability from Spatiospectral Features of Resting-State EEG in a Long Sustained Attention Task (https://arxiv.org/abs/1910.10076)",
+        "Alpha wave (https://en.wikipedia.org/wiki/Alpha_wave)",
+        "Differentiating resting brain states using ordinal symbolic analysis (https://arxiv.org/abs/1805.03933)",
+        "Neural oscillation (https://en.wikipedia.org/wiki/Neural_oscillation)",
+        "Electroencephalography (https://en.wikipedia.org/wiki/Electroencephalography)"
+      ]
+    },
+    {
+      "query_batch": 14,
+      "queries": [
+        "forecast resting state EEG \"power\" predicting band power 30 s 60 s ahead outside of seizure anesthesia workload forecasting EEG power spectral density many minute",
+        "resting EEG repeatability individual band-power drift 2 minutes 3 minutes alpha slope resting alpha variability duration awake first minute within same recording epoch time eyes-closed healthy vigilance drift",
+        "\"Precision Forecasting of Brain Activity\" forecasting time steps EEG evaluation within subject LSTM reservoir 88 prediction signal Horizon 10000 samples"
+      ],
+      "returned_titles_and_urls": [
+        "Time course and variability of power in different frequency bands of EEG during resting conditions. (https://pubmed.ncbi.nlm.nih.gov/15639128/)",
+        "Individual stability of single-channel EEG measures over one year in healthy adults (https://pmc.ncbi.nlm.nih.gov/articles/PMC12322233/)",
+        "State sensitivity and five-year longitudinal stability of resting-state EEG biomarker candidates in healthy adults (https://pmc.ncbi.nlm.nih.gov/articles/PMC13323486/)",
+        "Precision Forecasting of Brain Activity Using Reservoir Computing, Attention Networks, and Long Short-term Memory Blend (https://academic.oup.com/milmed/article/191/Supplement_1/520/8752113)",
+        "Test–retest reliability of resting-state EEG in young and older adults (https://onlinelibrary.wiley.com/doi/10.1111/psyp.14268)",
+        "Demonstrating Test-Retest Reliability of Electrophysiological Measures for Healthy Adults in a Multisite Study of Biomarkers of Antidepressant Treatment Response (https://pmc.ncbi.nlm.nih.gov/articles/PMC5181116/)",
+        "doi:10.1016/j.clinph.2007.07.022 (https://sccn.ucsd.edu/papers/napflin_EEGretest_clinph2007.pdf)",
+        "Test–retest reliability of resting-state EEG intrinsic neural timescales (https://doi.org/10.1093/cercor/bhaf034)",
+        "Fluctuations in EEG band power at subject‐specific timescales over minutes to days explain changes in seizure evolutions (https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/hbm.25796)",
+        "Diurnal variation in the quantitative EEG in healthy adult volunteers (https://pmc.ncbi.nlm.nih.gov/articles/PMC2014968/)",
+        "Stability, change, and reliable individual differences in electroencephalography measures: A lifespan perspective on progress and opportunities (https://pmc.ncbi.nlm.nih.gov/articles/PMC10262067/)",
+        "Resting-State EEG for Continuous Prognostic Monitoring and Prediction of Coma Recovery after Acute Brain Injury (https://pmc.ncbi.nlm.nih.gov/articles/PMC13242683/)",
+        "Effects of RF-EMF on the Human Resting-State EEG—the Inconsistencies in the Consistency. Part 1: Non-Exposure-Related Limitations of Comparability Between Studies (https://onlinelibrary.wiley.com/doi/full/10.1002/bem.22194)",
+        "795578 EEGXXX10.1177/1550059418795578Clinical EEG and NeuroscienceUlke et al (https://cdasr.mclean.harvard.edu/wp-content/uploads/2020/01/Ulke_CEN19.pdf)",
+        "doi:10.1016/j.clinph.2007.06.018 (https://steinng.hi.is/qeegeliability07.pdf)",
+        "Frequency and power of human alpha oscillations drift systematically with time-on-task (https://eprints.gla.ac.uk/180837/7/180837.pdf)",
+        "Measures of Resting State EEG Rhythms for Clinical Trials in Alzheimer’s Disease: (https://iris.uniroma1.it/bitstream/11573/1504607/3/Measures%20of%20Resting%20State%20EEG%20Rhythms%20for%20Clinical%20Trials%20in%20Alzheimer%E2%80%99s%20Disease.pdf)",
+        "Using spectral and temporal filters with EEG signal to predict the temporal lobe epilepsy outcome after antiseizure medication via machine learning (https://pmc.ncbi.nlm.nih.gov/articles/PMC10728218/)",
+        "Variability of model-free and model-based quantitative measures of EEG (https://arxiv.org/abs/1801.01711)",
+        "Fluctuations in EEG band power at subject-specific timescales over minutes to days explain changes in seizure evolutions (https://arxiv.org/abs/2012.07105)",
+        "Integration of Simultaneous Resting-State Electroencephalography, Functional Magnetic Resonance Imaging, and Eye-Tracker Methods to Determine and Verify Electroencephalography Vigilance Measure (https://arxiv.org/abs/1912.04975)",
+        "Time- and frequency-resolved covariance analysis for detection and characterization of seizures from intracraneal EEG recordings (https://arxiv.org/abs/1902.11236)",
+        "Resting-state EEG (RSEEG) Explained! | Neuroscience Methods 101 - YouTube (https://www.youtube.com/watch?v=nPaTG1f-JBU)",
+        "Quantitative electroencephalography (https://en.wikipedia.org/wiki/Quantitative_electroencephalography)"
+      ]
+    },
+    {
+      "query_batch": 15,
+      "queries": [
+        "\"DECODE: Dual-Enhanced Conditioned Diffusion for EEG Forecasting\" prediction horizons datasets scalp EEG resting band paper DOI",
+        "\"Benchmarking Probabilistic Time Series Forecasting Models on Neural Activity\" datasets seconds sleep EEG test subjects NeurIPS",
+        "\"Time course and variability\" resting EEG power minutes individual mean alpha temporal splitting Maltez prediction remaining EEG"
+      ],
+      "returned_titles_and_urls": [
+        "Time course and variability of power in different frequency bands of EEG during resting conditions. (https://pubmed.ncbi.nlm.nih.gov/15639128/)",
+        "DECODE: Dual-Enhanced Conditioned Diffusion for EEG Forecasting (https://arxiv.org/abs/2603.16885)",
+        "Benchmarking Probabilistic Time Series Forecasting Models on Neural Activity (https://pmc.ncbi.nlm.nih.gov/articles/PMC12633634/)",
+        "Benchmarking Probabilistic Time Series Forecasting Models on Neural Activity (https://arxiv.org/abs/2510.18037)",
+        "Benchmarking Probabilistic Time Series Forecasting Models on Neural Activity (https://openreview.net/pdf/dda4e73054a105bac5b21e6a29db2a15b762ea76.pdf)",
+        "Benchmarking Probabilistic Time Series Forecasting (https://openreview.net/pdf?id=D7dQzDyOBT)",
+        "Test–retest reliability of resting EEG spectra validates a statistical signature of persons (https://www.sciencedirect.com/science/article/pii/S138824570700394X)",
+        "DECODE: Dual-Enhanced Conditioned Diffusion for EEG Forecasting (https://www.researchgate.net/publication/402743210_DECODE_Dual-Enhanced_Conditioned_Diffusion_for_EEG_Forecasting)",
+        "Decode: Dual-Enhanced Conditioned Diffusion for EEG Forecasting (https://www.researchgate.net/publication/404385446_Decode_Dual-Enhanced_Conditioned_Diffusion_for_EEG_Forecasting)",
+        "Toward precision EEG: assessing the reliability of individual-level ERPs across EEG systems (https://pmc.ncbi.nlm.nih.gov/articles/PMC13102848/)",
+        "Bingtao Zhang's research works | Lanzhou Jiaotong University, Lanzhou and other places (https://www.researchgate.net/scientific-contributions/Bingtao-Zhang-2146823135)",
+        "Resting-state EEG features of cognitive fluctuations across the Lewy body disease spectrum (https://pmc.ncbi.nlm.nih.gov/articles/PMC13783671/)",
+        "THESIS ON NATURAL AND EXACT SCIENCES B41 (https://digikogu.taltech.ee/et/Download/3760e0d9-0f58-40d5-b648-7206cec29e09)",
+        "Downloads (https://nips.cc/Downloads/2025)",
+        "<table id=\"e1\"> (https://repositorio.unicauca.edu.co/bitstream/handle/123456789/1541/Determinaci%C3%B3n%20de%20la%20invariancia%20temporal%20de%20componentes%20principales%20e%20independientes%20en%20se%C3%B1ales%20EEG.pdf?isAllowed=y&sequence=1)",
+        "DECODE: DUAL-ENHANCED CONDITIONED DIFFUSION FOR EEG FORECASTING (https://cdn.aminer.cn/html/C6/3F/72/C63F72191242E090038F5BD0B629.html)",
+        "Absolute and relative variability changes of the resting state brain rhythms from childhood and adolescence to young adulthood (https://www.sciencedirect.com/science/article/abs/pii/S0304394021001257)",
+        "Observing changes in human functioning during induced sleep deficiency and recovery periods (https://journals.plos.org/plosone/article?gk_menu=dropline&id=10.1371%2Fjournal.pone.0255771)",
+        "JPR-50919-altered-resting-state-eeg-in-chronic-pancreatitis-patients-- (https://rcastoragev2.blob.core.windows.net/b01bd83762e9a545f8b8a15995c1d277/PMC3843642.pdf)"
+      ]
+    },
+    {
+      "query_batch": 16,
+      "queries": [
+        "\"Dynamics of spontaneous transitions between global brain states\" resting EEG states prediction alpha switches timescale",
+        "\"Precision Forecasting of Brain Activity\" \"samples\" healthy 88 time steps horizon prediction 2026 Brenner Chan",
+        "\"Probabilistic Forecasting and Information-Theoretic Analysis of Multivariate fMRI Dynamics\" timescale heldout individual prediction surrogates gaussian cross-validated forecasting subject specificity rate",
+        "resting EEG \"early\" \"late\" alpha EEG during eyes closed resting individual predict late EEG variability spectral trajectories healthy subjects across minutes cross-cohort replication baseline to future spectroscopy"
+      ],
+      "returned_titles_and_urls": [
+        "Probabilistic Forecasting and Information-Theoretic Analysis of Multivariate fMRI Dynamics (https://pmc.ncbi.nlm.nih.gov/articles/PMC13409728/)",
+        "Dynamics of spontaneous transitions between global brain states (https://pmc.ncbi.nlm.nih.gov/articles/PMC6871463/)",
+        "Precision Forecasting of Brain Activity Using Reservoir Computing, Attention Networks, and Long Short-term Memory Blend (https://academic.oup.com/milmed/article/191/Supplement_1/520/8752113)",
+        "Dynamics of spontaneous transitions between global brain states (https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/hbm.20316?download=true)",
+        "Occipital alpha-band brain waves when the eyes are closed are shaped by ongoing visual processes (https://openaccess.city.ac.uk/id/eprint/27825/1/s41598-022-05289-6.pdf)",
+        "Resting EEG as a condition-dependent ageing phenotype (https://www.sciencedirect.com/science/article/pii/S0197458026001685?fr=pjs)",
+        "Sensitive period for the plasticity of alpha activity in humans (https://pmc.ncbi.nlm.nih.gov/articles/PMC8167822/)",
+        "The electroencephalography protocol for the Accelerating Medicines Partnership® Schizophrenia Program: Reliability and stability of measures (https://doi.org/10.1038/s41537-025-00622-0)",
+        "Flexibility of intrinsic neural timescales during distinct behavioral states (https://www.nature.com/articles/s42003-024-07349-1)",
+        "Regularity and randomness in ageing: Differences in resting-state EEG complexity measured by largest Lyapunov exponent (https://pmc.ncbi.nlm.nih.gov/articles/PMC12172784/)",
+        "Dynamics of alpha suppression and enhancement may be related to resource competition in cross-modal cortical regions (https://pmc.ncbi.nlm.nih.gov/articles/PMC9017396/)",
+        "Observing changes in human functioning during induced sleep deficiency and recovery periods (https://doi.org/10.1371/journal.pone.0255771?trk=public_post_comment-text)",
+        "Test–retest reliability of resting-state EEG in young and older adults (https://onlinelibrary.wiley.com/doi/10.1111/psyp.14268)",
+        "Misinterpreting Electrophysiology in Human Cognitive Neuroscience (https://pmc.ncbi.nlm.nih.gov/articles/PMC13100568/)"
+      ]
+    }
+  ],
+  "additional_web_discovery": [
+  {
+    "query_batch": 17,
+    "queries": [
+      "publicly available resting-state EEG eyes closed time-varying vigilance labels drowsy alert expert annotations resting EEG no task open data Hori vigilance staging OpenNeuro resting physiological reference EEG-VIGALL PhysioNet wake drowsy epochs Leipzig",
+      "open resting EEG sleepiness no task eyes closed repeated Karolinska scale 5 min ds004148 physiological sleep deprivation open resting EEG KSS baseline sleep-deprived 71 subjects Wang dataset eyes closed after normal sleep resting 2024",
+      "A resting-state EEG dataset for sleep deprivation concurrent sleepiness measures Karolinska eyes closed 5 min baseline sleep deprived dataset individuals resting Wu Xiang data n sleep deprivation control"
+    ],
+    "returned_titles_and_urls": [
+      "A Resting-state EEG Dataset for Sleep Deprivation - NEMAR (https://nemar.org/dataset/on004902)",
+      "A resting-state EEG dataset for sleep deprivation (https://www.nature.com/articles/s41597-024-03268-2)",
+      "A Resting-state EEG Dataset for Sleep Deprivation - NEMAR (https://ww2.nemar.org/dataset/on004902)",
+      "A resting-state EEG dataset for sleep deprivation (https://www.nature.com/articles/s41597-024-03268-2.pdf)",
+      "A resting-state EEG dataset for sleep deprivation (https://pmc.ncbi.nlm.nih.gov/articles/PMC11043390/)",
+      "GitHub - OpenNeuroDatasets/ds004902: OpenNeuro dataset - A Resting-state EEG Dataset for Sleep Deprivation · GitHub (https://github.com/OpenNeuroDatasets/ds004902)",
+      "ON004902: eeg dataset, 71 subjects — EEG Dash (https://eegdash.org/api/dataset/eegdash.dataset.ON004902.html)",
+      "4K1-IS-2d-03 (https://www.jstage.jst.go.jp/article/pjsai/JSAI2025/0/JSAI2025_4K1IS2d03/_pdf/-char/ja)",
+      "GitHub - OpenNeuroDatasets/ds005385: OpenNeuro dataset - Resting-state EEG data before and after cognitive activity across the adult lifespan and a 5-year follow-up · GitHub (https://github.com/OpenNeuroDatasets/ds005385)",
+      "SRM Resting-state EEG · Dataset · Scalp to Source (https://eeg.neurokinetikz.com/datasets/srm/)",
+      "Impact of sleep deprivation on aperiodic activity: a resting-state EEG study (https://doi.org/10.1152/jn.00304.2024)",
+      "Exploring the differences in neural oscillation mechanisms before and after sleep deprivation (https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.1910878/full)",
+      "An EEG-based machine learning framework for diagnosing acute sleep deprivation (https://pmc.ncbi.nlm.nih.gov/articles/PMC12665582/)",
+      "KTH ROYAL INSTITUTE (https://www.diva-portal.org/smash/get/diva2%3A1702325/FULLTEXT01.pdf)",
+      "Reduced Resting-State EEG Power Spectra and Functional Connectivity after 24 and 36 Hours of Sleep Deprivation (https://pmc.ncbi.nlm.nih.gov/articles/PMC10296734/)",
+      "Reduced Resting-State EEG Power Spectra and Functional Connectivity after 24 and 36 Hours of Sleep Deprivation (https://www.mdpi.com/2076-3425/13/6/949/pdf?version=1686728740)",
+      "Integration of Simultaneous Resting-State Electroencephalography, Functional Magnetic Resonance Imaging, and Eye-Tracker Methods to Determine and Verify Electroencephalography Vigilance Measure (https://arxiv.org/abs/1912.04975)",
+      "Study reveals why the brain 'zones out' when you're exhausted (https://www.livescience.com/health/sleep/study-reveals-why-the-brain-zones-out-when-youre-exhausted)",
+      "I took the viral 15 minute sleep test to see if I'm sleep deprived - and the results surprised me (https://www.tomsguide.com/wellness/sleep/i-took-the-viral-15-minute-sleep-test-to-see-if-im-sleep-deprived-and-the-results-surprised-me)",
+      "When your mind goes 'blank,' your brain activity resembles deep sleep, scans reveal (https://www.livescience.com/health/neuroscience/when-your-mind-goes-blank-your-brain-activity-resembles-deep-sleep-scans-reveal)"
+    ]
+  },
+  {
+    "query_batch": 18,
+    "queries": [
+      "resting state EEG open dataset annotated vigilance alert drowsy epochs eyes closed open resting data subjective Karolinska VIGALL ground truth resting-state EEG datasets psychomotor outcomes optional independent arousal EEG ordinary awake resting pupil sleepiness OpenNeuro",
+      "test-retest dataset Wang ds004148 KSS SSS Stanford sleepiness Karolinska participants.tsv presleep scale time rest right after eyes closed variable file KSS session",
+      "OpenNeuro ds003838 eyes closed at rest eye tracking pupil during resting state heart rate rest eyes closed publisher article channel levels blood pressure EOG no psychiatric fatigue tests"
+    ],
+    "returned_titles_and_urls": [
+      "ds004148/participants.tsv at main · OpenNeuroDatasets/ds004148 · GitHub (https://github.com/OpenNeuroDatasets/ds004148/blob/main/participants.tsv)",
+      "A Resting-state EEG Dataset for Sleep Deprivation - NEMAR (https://nemar.org/dataset/on004902)",
+      "A resting-state EEG dataset for sleep deprivation (https://www.nature.com/articles/s41597-024-03268-2)",
+      "A resting-state EEG dataset for sleep deprivation (https://pmc.ncbi.nlm.nih.gov/articles/PMC11043390/)",
+      "GitHub - OpenNeuroDatasets/ds007987: OpenNeuro dataset - Raw resting-state EEG dataset with alternating eyes-open and eyes-closed recordings in healthy adults · GitHub (https://github.com/OpenNeuroDatasets/ds007987)",
+      "GitHub - OpenNeuroDatasets/ds005385: OpenNeuro dataset - Resting-state EEG data before and after cognitive activity across the adult lifespan and a 5-year follow-up · GitHub (https://github.com/OpenNeuroDatasets/ds005385)",
+      "ON004902: eeg dataset, 71 subjects — EEG Dash (https://eegdash.org/api/dataset/eegdash.dataset.ON004902.html)",
+      "GitHub - OpenNeuroDatasets/ds004902: OpenNeuro dataset - A Resting-state EEG Dataset for Sleep Deprivation · GitHub (https://github.com/OpenNeuroDatasets/ds004902)",
+      "GitHub - OpenNeuroDatasets/ds003838: OpenNeuro dataset - EEG, pupillometry, ECG and photoplethysmography, and behavioral data in the digit span task and rest · GitHub (https://github.com/OpenNeuroDatasets/ds003838)",
+      "A Resting-state EEG Dataset for Sleep Deprivation - NEMAR (https://ww2.nemar.org/dataset/on004902)",
+      "SRM Resting-state EEG · Dataset · Scalp to Source (https://eeg.neurokinetikz.com/datasets/srm/)",
+      "A resting-state EEG dataset for sleep deprivation (https://www.nature.com/articles/s41597-024-03268-2.pdf)",
+      "A test-retest resting, and cognitive state EEG dataset during multiple subject-driven states (https://www.nature.com/articles/s41597-022-01607-9)",
+      "www.nature.com/scientificdata (https://www.nature.com/articles/s41597-025-06540-1.pdf)",
+      "Resting-state EEG recordings with clinical and medication data from individuals with myotonic dystrophy type 1 (https://www.nature.com/articles/s41597-026-08526-z_reference.pdf)",
+      "Resting State Healthy EEG: The First Wave of the Cuban Normative Database (https://public-pages-files-2025.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2020.555119/pdf)",
+      "RoWDI: rolling window detection of sleep intrusions in the awake brain using fMRI (https://www.nzbri.org/resources/publications/659/Poudel_Journal-of-Neural-Engineering_2021.pdf)",
+      "X. Wang et al.                                                                 Building and Environment 273 (2025) 112733 (https://omu.repo.nii.ac.jp/record/2002887/files/2025000108.pdf)",
+      "Integration of Simultaneous Resting-State Electroencephalography, Functional Magnetic Resonance Imaging, and Eye-Tracker Methods to Determine and Verify Electroencephalography Vigilance Measure (https://arxiv.org/abs/1912.04975)",
+      "Stanford Sleepiness Scale (https://en.wikipedia.org/wiki/Stanford_Sleepiness_Scale)",
+      "Temporal dynamics of subjective sleepiness: A convergence analysis of two scales (https://arxiv.org/abs/2212.06501)",
+      "Eye tracking (https://en.wikipedia.org/wiki/Eye_tracking)",
+      "Study reveals why the brain 'zones out' when you're exhausted (https://www.livescience.com/health/sleep/study-reveals-why-the-brain-zones-out-when-youre-exhausted)"
+    ]
+  }
+],
+  "optional_validation": {"dataset":"ds004148","instrument":"KSS, one rating after the two rest conditions per session, valid integer 1 to 9","valid_responses_by_session":[57,58,57],"valid_all_three":56,"denominator_people":60},
+  "metadata": {
+    "eligibility": "A file pointer for a scalp EEG signal, first EC visit for each participant, pre-battery only in Dortmund, literal scalp electrodes O1 AND O2 in the original EEG channel table and sidecar RecordingDuration at least the threshold. Unique ID asserted within each study. Channel names and duration are necessary conditions. Source event timing, waveform continuity, quality and physiological wakefulness have not been verified in all files.",
+    "counts": [
+      {
+        "dataset": "ds003775",
+        "tree_sha": "cb354b249827d17fa0575b2b42521ba25982c16b",
+        "metadata_archive_sha256": "c948c3abfbbe1d45f526afa8c945f2654c12dd97b0cecc920e0c1b32ccfed73b",
+        "first_records_by_region": {
+          "all": {
+            "recordings": 111,
+            "O1_and_O2": 111,
+            "sec_120": 111,
+            "sec_120_O1_O2": 111,
+            "sec_120_F7_F8": 111,
+            "sec_150": 111,
+            "sec_150_O1_O2": 111,
+            "sec_150_F7_F8": 111,
+            "sec_180": 111,
+            "sec_180_O1_O2": 111,
+            "sec_180_F7_F8": 111
+          }
+        }
+      },
+      {
+        "dataset": "ds003838",
+        "tree_sha": "2b2929557878cbd1278c7ef5281f6f875b74152a",
+        "metadata_archive_sha256": "ad11bb9361f006e21e7f171fbe4c3dcdfb9f8ed5bf6dc452610d30f25c85ead6",
+        "first_records_by_region": {
+          "all": {
+            "recordings": 65,
+            "O1_and_O2": 65,
+            "sec_120": 65,
+            "sec_120_O1_O2": 65,
+            "sec_120_F7_F8": 65,
+            "sec_150": 65,
+            "sec_150_O1_O2": 65,
+            "sec_150_F7_F8": 65,
+            "sec_180": 65,
+            "sec_180_O1_O2": 65,
+            "sec_180_F7_F8": 65
+          }
+        }
+      },
+      {
+        "dataset": "ds004148",
+        "tree_sha": "0c740d838a2c33feeec0b6e514aea323d0e65ca4",
+        "metadata_archive_sha256": "610b5bbca01aee64adda3b5141537119f0bd1c66821087491ccd8eaa6ccb6583",
+        "first_records_by_region": {
+          "all": {
+            "recordings": 60,
+            "O1_and_O2": 60,
+            "sec_120": 60,
+            "sec_120_O1_O2": 60,
+            "sec_120_F7_F8": 60,
+            "sec_150": 60,
+            "sec_150_O1_O2": 60,
+            "sec_150_F7_F8": 60,
+            "sec_180": 60,
+            "sec_180_O1_O2": 60,
+            "sec_180_F7_F8": 60
+          }
+        }
+      },
+      {
+        "dataset": "ds005385",
+        "tree_sha": "6a558cd5852503e66df9ac7fdac2f3a7f4ed5f12",
+        "metadata_archive_sha256": "e67dcb5e9b14d7eb18796e463e9b089ee2edaeacd4a988bd7d4e3d94b2b26a4c",
+        "first_records_by_region": {
+          "all": {
+            "recordings": 608,
+            "O1_and_O2": 608,
+            "sec_120": 607,
+            "sec_120_O1_O2": 607,
+            "sec_120_F7_F8": 607,
+            "sec_150": 607,
+            "sec_150_O1_O2": 607,
+            "sec_150_F7_F8": 607,
+            "sec_180": 607,
+            "sec_180_O1_O2": 607,
+            "sec_180_F7_F8": 607
+          }
+        }
+      },
+      {
+        "dataset": "ds007358",
+        "tree_sha": "e66707eacf8836d009497ae836eb5fbc434af0c2",
+        "metadata_archive_sha256": "23a0f204b2f5927a337b31bfd3f8a22d5abbcacc319913d0ed41331d7a0fb824",
+        "first_records_by_region": {
+          "all": {
+            "recordings": 2000,
+            "O1_and_O2": 1834,
+            "sec_120": 1995,
+            "sec_120_O1_O2": 1829,
+            "sec_120_F7_F8": 1021,
+            "sec_150": 1990,
+            "sec_150_O1_O2": 1824,
+            "sec_150_F7_F8": 1020,
+            "sec_180": 1710,
+            "sec_180_O1_O2": 1584,
+            "sec_180_F7_F8": 956
+          },
+          "Tanzania": {
+            "recordings": 1000,
+            "O1_and_O2": 841,
+            "sec_120": 996,
+            "sec_120_O1_O2": 837,
+            "sec_120_F7_F8": 28,
+            "sec_150": 992,
+            "sec_150_O1_O2": 833,
+            "sec_150_F7_F8": 28,
+            "sec_180": 766,
+            "sec_180_O1_O2": 646,
+            "sec_180_F7_F8": 14
+          },
+          "India": {
+            "recordings": 1000,
+            "O1_and_O2": 993,
+            "sec_120": 999,
+            "sec_120_O1_O2": 992,
+            "sec_120_F7_F8": 993,
+            "sec_150": 998,
+            "sec_150_O1_O2": 991,
+            "sec_150_F7_F8": 992,
+            "sec_180": 944,
+            "sec_180_O1_O2": 938,
+            "sec_180_F7_F8": 942
+          }
+        }
+      }
+    ]
+  }
+}

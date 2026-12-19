@@ -1,0 +1,27 @@
+{
+  "status": "complete",
+  "started_utc": "2026-12-01T21:53:42.517+00:00",
+  "git_revision": "4e77ddab0719f7d6a1369f30a3c9fefdc6c93bf6",
+  "versions": {
+    "python": "3.13.11",
+    "numpy": "2.5.2",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.0"
+  },
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "sha256": {
+    "config.json": "06f5207ae354c1ab9b123f12fa40ee43e36d60cc756476bd03b9f939166d3930",
+    "protocol.md": "d5a9c885cc0950d4c219252fb98cee50708aa31b8b5323447565c9c42f9d9ec4",
+    "run_lemon_diagnostic.py": "55fc1a9a8fb8be753daa9efedec35f6de71c1572afdb446189ecae16c48d2db7",
+    "audit_lemon_diagnostic.py": "39eb60bedd954ff6fad55a4d2eee6313161ba0643e1e46bad4d1973d99283a87"
+  },
+  "observed_finished_utc": "2026-12-01T21:53:42.663+00:00",
+  "permutations_started_utc": "2026-12-01T21:53:42.664+00:00",
+  "first_permutation_finished_utc": "2026-12-01T21:53:42.682+00:00",
+  "first_permutation_seconds": 0.01759629196021706,
+  "estimated_999_permutation_seconds": 17.57869566825684,
+  "completed_permutations": 999,
+  "permutations_elapsed_seconds": 11.777569792000577,
+  "finished_utc": "2026-12-01T21:53:54.442+00:00",
+  "total_elapsed_seconds": 11.947934041032568
+}

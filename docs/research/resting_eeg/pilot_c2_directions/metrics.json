@@ -1,0 +1,31 @@
+{
+  "started_utc": "2026-12-19T00:22:50.017740+00:00",
+  "finished_utc": "2026-12-19T00:22:56.367719+00:00",
+  "protocol_sha256": "26d4221347f953a07e8997b60f53b347be165d04f37df4c52ccaddbeea4dc2c3",
+  "input_sha256": {
+    "hbn/cohort.npz": "418d3c50ab05e6bf8972f307696234aff5ccccb79accb74c691590f7155bd078",
+    "lemon/cohort.npz": "89cd6077367dfcc41ea4b01072fa844302ad1f85f532f4adcbcdbe370323cd97",
+    "hbn/labels.csv": "4fe81c97bdc4bdf20102f63f8842f0df68c8bc8bb39a7857afe38f521e6a8183",
+    "participant_manifest.csv": "dc9c44b4043367862219a7e2535e1c0f54cb6e69f9481e8271af09edf6a4cb6c"
+  },
+  "people": {
+    "HBN_F": 51,
+    "HBN_M": 112,
+    "LEMON_F": 79,
+    "LEMON_M": 134
+  },
+  "coordinates": "C2 tangent and StandardScaler, both fitted on HBN only",
+  "contrast": "F minus M",
+  "cosine": -0.45623157762565736,
+  "angle_degrees": 117.144204135235,
+  "norms_HBN_LEMON": [
+    1.5302770267572885,
+    0.7928062739981784
+  ],
+  "bootstrap": {
+    "seed": 20261219,
+    "repeats": 5000,
+    "cosine_p025": -0.608784479204198,
+    "cosine_p975": -0.06613785538800293
+  }
+}

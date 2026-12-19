@@ -1,0 +1,835 @@
+{
+  "audit_date": "2026-10-25",
+  "scope": "Public metadata and file-pointer manifests only. No EEG waveforms downloaded and no signal QC performed. Source branches are pinned by tree SHA. Totals combine different duration evidence levels and are planning estimates, not a ready training set.",
+  "catalog": {
+    "url": "https://huggingface.co/spaces/EEGDash/catalog/resolve/main/dataset_summary.csv",
+    "sha256": "49fe6d78737d8256524db64b3d800e822b64f044b17b5ba35860f96c4197258c",
+    "rows_screened": 736
+  },
+  "openneuro_manifests": [
+    {
+      "dataset": "ds005505",
+      "truncated": false,
+      "tree_sha": "6cbc18fcc39d87de0496e410d0a0815009772e0f",
+      "eeg": {
+        "records": 1342,
+        "people": 136,
+        "tasks": [
+          "DespicableMe",
+          "DiaryOfAWimpyKid",
+          "FunwithFractals",
+          "RestingState",
+          "ThePresent",
+          "contrastChangeDetection",
+          "seqLearning6target",
+          "seqLearning8target",
+          "surroundSupp",
+          "symbolSearch"
+        ]
+      },
+      "rest": {
+        "records": 136,
+        "people": 136,
+        "tasks": [
+          "RestingState"
+        ]
+      }
+    },
+    {
+      "dataset": "ds005506",
+      "truncated": false,
+      "tree_sha": "0ba0083e2103425dc7d2c763dcbb4db6ddff999a",
+      "eeg": {
+        "records": 1405,
+        "people": 150,
+        "tasks": [
+          "DespicableMe",
+          "DiaryOfAWimpyKid",
+          "FunwithFractals",
+          "RestingState",
+          "ThePresent",
+          "contrastChangeDetection",
+          "seqLearning6target",
+          "seqLearning8target",
+          "surroundSupp",
+          "symbolSearch"
+        ]
+      },
+      "rest": {
+        "records": 150,
+        "people": 150,
+        "tasks": [
+          "RestingState"
+        ]
+      }
+    },
+    {
+      "dataset": "ds005507",
+      "truncated": false,
+      "tree_sha": "2aa69a51cfd6775e4ae0e6d7e82c01d94fcff410",
+      "eeg": {
+        "records": 1812,
+        "people": 184,
+        "tasks": [
+          "DespicableMe",
+          "DiaryOfAWimpyKid",
+          "FunwithFractals",
+          "RestingState",
+          "ThePresent",
+          "contrastChangeDetection",
+          "seqLearning6target",
+          "seqLearning8target",
+          "surroundSupp",
+          "symbolSearch"
+        ]
+      },
+      "rest": {
+        "records": 184,
+        "people": 184,
+        "tasks": [
+          "RestingState"
+        ]
+      }
+    },
+    {
+      "dataset": "ds005508",
+      "truncated": false,
+      "tree_sha": "e8d72f3e5e15366841e90a59afb0f40177d9f07a",
+      "eeg": {
+        "records": 3342,
+        "people": 324,
+        "tasks": [
+          "DespicableMe",
+          "DiaryOfAWimpyKid",
+          "FunwithFractals",
+          "RestingState",
+          "ThePresent",
+          "contrastChangeDetection",
+          "seqLearning6target",
+          "seqLearning8target",
+          "surroundSupp",
+          "symbolSearch"
+        ]
+      },
+      "rest": {
+        "records": 322,
+        "people": 322,
+        "tasks": [
+          "RestingState"
+        ]
+      }
+    },
+    {
+      "dataset": "ds005509",
+      "truncated": false,
+      "tree_sha": "5cc5df364a3905200ec0578205ef06de3d4094a3",
+      "eeg": {
+        "records": 3326,
+        "people": 330,
+        "tasks": [
+          "DespicableMe",
+          "DiaryOfAWimpyKid",
+          "FunwithFractals",
+          "RestingState",
+          "ThePresent",
+          "contrastChangeDetection",
+          "seqLearning6target",
+          "seqLearning8target",
+          "surroundSupp",
+          "symbolSearch"
+        ]
+      },
+      "rest": {
+        "records": 329,
+        "people": 329,
+        "tasks": [
+          "RestingState"
+        ]
+      }
+    },
+    {
+      "dataset": "ds005510",
+      "truncated": false,
+      "tree_sha": "ddad3263cf4b17772b067ba2d0c0c16086262a26",
+      "eeg": {
+        "records": 1227,
+        "people": 135,
+        "tasks": [
+          "DespicableMe",
+          "DiaryOfAWimpyKid",
+          "FunwithFractals",
+          "RestingState",
+          "ThePresent",
+          "contrastChangeDetection",
+          "seqLearning6target",
+          "seqLearning8target",
+          "surroundSupp",
+          "symbolSearch"
+        ]
+      },
+      "rest": {
+        "records": 135,
+        "people": 135,
+        "tasks": [
+          "RestingState"
+        ]
+      }
+    },
+    {
+      "dataset": "ds005511",
+      "truncated": false,
+      "tree_sha": "cb22956069b639c268bdf1c18887c8c483d9a44d",
+      "eeg": {
+        "records": 3100,
+        "people": 381,
+        "tasks": [
+          "DespicableMe",
+          "DiaryOfAWimpyKid",
+          "FunwithFractals",
+          "RestingState",
+          "ThePresent",
+          "contrastChangeDetection",
+          "seqLearning6target",
+          "seqLearning8target",
+          "surroundSupp",
+          "symbolSearch"
+        ]
+      },
+      "rest": {
+        "records": 370,
+        "people": 370,
+        "tasks": [
+          "RestingState"
+        ]
+      }
+    },
+    {
+      "dataset": "ds005512",
+      "truncated": false,
+      "tree_sha": "dafd2b033081cc9fa3b8bd4a61dc1fab0416ab8a",
+      "eeg": {
+        "records": 2320,
+        "people": 257,
+        "tasks": [
+          "DespicableMe",
+          "DiaryOfAWimpyKid",
+          "FunwithFractals",
+          "RestingState",
+          "ThePresent",
+          "contrastChangeDetection",
+          "seqLearning6target",
+          "seqLearning8target",
+          "surroundSupp",
+          "symbolSearch"
+        ]
+      },
+      "rest": {
+        "records": 223,
+        "people": 223,
+        "tasks": [
+          "RestingState"
+        ]
+      }
+    },
+    {
+      "dataset": "ds005514",
+      "truncated": false,
+      "tree_sha": "edb40fcea8f7fdb5e20615c56698311875f59081",
+      "eeg": {
+        "records": 2885,
+        "people": 295,
+        "tasks": [
+          "DespicableMe",
+          "DiaryOfAWimpyKid",
+          "FunwithFractals",
+          "RestingState",
+          "ThePresent",
+          "contrastChangeDetection",
+          "seqLearning6target",
+          "seqLearning8target",
+          "surroundSupp",
+          "symbolSearch"
+        ]
+      },
+      "rest": {
+        "records": 269,
+        "people": 269,
+        "tasks": [
+          "RestingState"
+        ]
+      }
+    },
+    {
+      "dataset": "ds005515",
+      "truncated": false,
+      "tree_sha": "727fd9ce4526bfdffc10111349344556f6543d07",
+      "eeg": {
+        "records": 2516,
+        "people": 533,
+        "tasks": [
+          "DespicableMe",
+          "DiaryOfAWimpyKid",
+          "FunwithFractals",
+          "RestingState",
+          "ThePresent",
+          "contrastChangeDetection",
+          "surroundSupp",
+          "symbolSearch"
+        ]
+      },
+      "rest": {
+        "records": 479,
+        "people": 479,
+        "tasks": [
+          "RestingState"
+        ]
+      }
+    },
+    {
+      "dataset": "ds005516",
+      "truncated": false,
+      "tree_sha": "33816eec0a0fc02bc7028f28e45a5bc59446d374",
+      "eeg": {
+        "records": 3397,
+        "people": 430,
+        "tasks": [
+          "DespicableMe",
+          "DiaryOfAWimpyKid",
+          "FunwithFractals",
+          "RestingState",
+          "ThePresent",
+          "contrastChangeDetection",
+          "surroundSupp",
+          "symbolSearch"
+        ]
+      },
+      "rest": {
+        "records": 283,
+        "people": 283,
+        "tasks": [
+          "RestingState"
+        ]
+      }
+    },
+    {
+      "dataset": "ds003775",
+      "truncated": false,
+      "tree_sha": "cb354b249827d17fa0575b2b42521ba25982c16b",
+      "eeg": {
+        "records": 153,
+        "people": 111,
+        "tasks": [
+          "resteyesc"
+        ]
+      },
+      "rest": {
+        "records": 153,
+        "people": 111,
+        "tasks": [
+          "resteyesc"
+        ]
+      }
+    },
+    {
+      "dataset": "ds004148",
+      "truncated": false,
+      "tree_sha": "0c740d838a2c33feeec0b6e514aea323d0e65ca4",
+      "eeg": {
+        "records": 900,
+        "people": 60,
+        "tasks": [
+          "eyesclosed",
+          "eyesopen",
+          "mathematic",
+          "memory",
+          "music"
+        ]
+      },
+      "rest": {
+        "records": 360,
+        "people": 60,
+        "tasks": [
+          "eyesclosed",
+          "eyesopen"
+        ]
+      }
+    },
+    {
+      "dataset": "ds005385",
+      "truncated": false,
+      "tree_sha": "6a558cd5852503e66df9ac7fdac2f3a7f4ed5f12",
+      "eeg": {
+        "records": 3264,
+        "people": 608,
+        "tasks": [
+          "EyesClosed",
+          "EyesOpen"
+        ]
+      },
+      "rest": {
+        "records": 3264,
+        "people": 608,
+        "tasks": [
+          "EyesClosed",
+          "EyesOpen"
+        ]
+      }
+    },
+    {
+      "dataset": "ds006780",
+      "truncated": false,
+      "tree_sha": "799d1502296ba5f74033734e149160c3d333e470",
+      "eeg": {
+        "records": 2598,
+        "people": 139,
+        "tasks": [
+          "ASSR",
+          "AVSRT",
+          "Beepflash",
+          "FAST",
+          "IC",
+          "Restingstate",
+          "motor"
+        ]
+      },
+      "rest": {
+        "records": 686,
+        "people": 131,
+        "tasks": [
+          "Restingstate"
+        ]
+      }
+    },
+    {
+      "dataset": "ds004504",
+      "truncated": false,
+      "tree_sha": "63b2ec152bc3cd4487d131124f10f767ebe543bc",
+      "eeg": {
+        "records": 88,
+        "people": 88,
+        "tasks": [
+          "eyesclosed"
+        ]
+      },
+      "rest": {
+        "records": 88,
+        "people": 88,
+        "tasks": [
+          "eyesclosed"
+        ]
+      }
+    }
+  ],
+  "openneuro_duration_metadata": [
+    {
+      "dataset": "ds005505",
+      "tree_sha": "6cbc18fcc39d87de0496e410d0a0815009772e0f",
+      "metadata_archive_bytes": 1116622,
+      "rest_people": 136,
+      "duration_metadata_records": 136,
+      "recording_hours": 16.030626666666667,
+      "pre_recording_hours": null,
+      "min_duration_seconds": 343.268,
+      "max_duration_seconds": 1007.142
+    },
+    {
+      "dataset": "ds005506",
+      "tree_sha": "0ba0083e2103425dc7d2c763dcbb4db6ddff999a",
+      "metadata_archive_bytes": 1146669,
+      "rest_people": 150,
+      "duration_metadata_records": 150,
+      "recording_hours": 18.248127777777775,
+      "pre_recording_hours": null,
+      "min_duration_seconds": 13.6,
+      "max_duration_seconds": 1634.816
+    },
+    {
+      "dataset": "ds005507",
+      "tree_sha": "2aa69a51cfd6775e4ae0e6d7e82c01d94fcff410",
+      "metadata_archive_bytes": 1484561,
+      "rest_people": 184,
+      "duration_metadata_records": 184,
+      "recording_hours": 21.986252222222223,
+      "pre_recording_hours": null,
+      "min_duration_seconds": 183.788,
+      "max_duration_seconds": 1431.846
+    },
+    {
+      "dataset": "ds005508",
+      "tree_sha": "e8d72f3e5e15366841e90a59afb0f40177d9f07a",
+      "metadata_archive_bytes": 2679923,
+      "rest_people": 322,
+      "duration_metadata_records": 322,
+      "recording_hours": 35.79070111111111,
+      "pre_recording_hours": null,
+      "min_duration_seconds": 218.262,
+      "max_duration_seconds": 1359.594
+    },
+    {
+      "dataset": "ds005509",
+      "tree_sha": "5cc5df364a3905200ec0578205ef06de3d4094a3",
+      "metadata_archive_bytes": 2627424,
+      "rest_people": 329,
+      "duration_metadata_records": 329,
+      "recording_hours": 37.86977944444445,
+      "pre_recording_hours": null,
+      "min_duration_seconds": 342.42,
+      "max_duration_seconds": 1929.92
+    },
+    {
+      "dataset": "ds005510",
+      "tree_sha": "ddad3263cf4b17772b067ba2d0c0c16086262a26",
+      "metadata_archive_bytes": 997656,
+      "rest_people": 135,
+      "duration_metadata_records": 135,
+      "recording_hours": 14.758326111111112,
+      "pre_recording_hours": null,
+      "min_duration_seconds": 341.022,
+      "max_duration_seconds": 855.138
+    },
+    {
+      "dataset": "ds005511",
+      "tree_sha": "cb22956069b639c268bdf1c18887c8c483d9a44d",
+      "metadata_archive_bytes": 2459685,
+      "rest_people": 370,
+      "duration_metadata_records": 370,
+      "recording_hours": 41.31986944444444,
+      "pre_recording_hours": null,
+      "min_duration_seconds": 2.006,
+      "max_duration_seconds": 2588.916
+    },
+    {
+      "dataset": "ds005512",
+      "tree_sha": "dafd2b033081cc9fa3b8bd4a61dc1fab0416ab8a",
+      "metadata_archive_bytes": 1762012,
+      "rest_people": 223,
+      "duration_metadata_records": 223,
+      "recording_hours": 25.41077222222222,
+      "pre_recording_hours": null,
+      "min_duration_seconds": 121.538,
+      "max_duration_seconds": 1178.23
+    },
+    {
+      "dataset": "ds005514",
+      "tree_sha": "edb40fcea8f7fdb5e20615c56698311875f59081",
+      "metadata_archive_bytes": 2257903,
+      "rest_people": 269,
+      "duration_metadata_records": 269,
+      "recording_hours": 29.172361111111112,
+      "pre_recording_hours": null,
+      "min_duration_seconds": 5.884,
+      "max_duration_seconds": 1306.31
+    },
+    {
+      "dataset": "ds005515",
+      "tree_sha": "727fd9ce4526bfdffc10111349344556f6543d07",
+      "metadata_archive_bytes": 1167109,
+      "rest_people": 479,
+      "duration_metadata_records": 479,
+      "recording_hours": 54.29339777777778,
+      "pre_recording_hours": null,
+      "min_duration_seconds": 0.044,
+      "max_duration_seconds": 3581.752
+    },
+    {
+      "dataset": "ds005516",
+      "tree_sha": "33816eec0a0fc02bc7028f28e45a5bc59446d374",
+      "metadata_archive_bytes": 2470354,
+      "rest_people": 283,
+      "duration_metadata_records": 283,
+      "recording_hours": 31.239997222222225,
+      "pre_recording_hours": null,
+      "min_duration_seconds": 0.008,
+      "max_duration_seconds": 1377.944
+    },
+    {
+      "dataset": "ds003775",
+      "tree_sha": "cb354b249827d17fa0575b2b42521ba25982c16b",
+      "metadata_archive_bytes": 70003,
+      "rest_people": 111,
+      "duration_metadata_records": 153,
+      "recording_hours": 10.2,
+      "pre_recording_hours": null,
+      "min_duration_seconds": 240,
+      "max_duration_seconds": 240
+    },
+    {
+      "dataset": "ds004148",
+      "tree_sha": "0c740d838a2c33feeec0b6e514aea323d0e65ca4",
+      "metadata_archive_bytes": 671142,
+      "rest_people": 60,
+      "duration_metadata_records": 360,
+      "recording_hours": 30.0,
+      "pre_recording_hours": null,
+      "min_duration_seconds": 300,
+      "max_duration_seconds": 300
+    },
+    {
+      "dataset": "ds005385",
+      "tree_sha": "6a558cd5852503e66df9ac7fdac2f3a7f4ed5f12",
+      "metadata_archive_bytes": 1142514,
+      "rest_people": 608,
+      "duration_metadata_records": 3264,
+      "recording_hours": 169.35916666666665,
+      "pre_recording_hours": 84.46666666666667,
+      "min_duration_seconds": 60,
+      "max_duration_seconds": 293
+    },
+    {
+      "dataset": "ds004504",
+      "tree_sha": "63b2ec152bc3cd4487d131124f10f767ebe543bc",
+      "metadata_archive_bytes": 32476,
+      "rest_people": 88,
+      "duration_metadata_records": 88,
+      "recording_hours": 19.608416666666667,
+      "pre_recording_hours": null,
+      "min_duration_seconds": 307.1,
+      "max_duration_seconds": 1291.1
+    },
+    {
+      "dataset": "ds006780",
+      "tree_sha": "799d1502296ba5f74033734e149160c3d333e470",
+      "metadata_archive_bytes": 7481619,
+      "rest_people": 131,
+      "duration_metadata_records": 686,
+      "recording_hours": 13.305461154513889,
+      "pre_recording_hours": null,
+      "min_duration_seconds": 44.998046875,
+      "max_duration_seconds": 992.998046875
+    }
+  ],
+  "hbn_event_audit": {
+    "method": "Read task-RestingState event tables. Accept alternating EO->EC intervals of 18-22 seconds and EC->EO intervals of 38-42 seconds; cap each at nominal 20/40 seconds and take at most five intervals per state per recording. These are conservative annotation-derived candidate intervals, not EEG-QC results. Same-state marker duplication and noncanonical timing can omit real rest. No EEG waveform downloaded.",
+    "by_release": [
+      {
+        "dataset": "ds005505",
+        "events_files": 136,
+        "people_with_accepted_intervals": 136,
+        "people_with_at_least_290_seconds": 136,
+        "candidate_rest_hours": 11.33308111111111,
+        "files_with_seqLearning_start": 4
+      },
+      {
+        "dataset": "ds005506",
+        "events_files": 150,
+        "people_with_accepted_intervals": 148,
+        "people_with_at_least_290_seconds": 147,
+        "candidate_rest_hours": 12.25524,
+        "files_with_seqLearning_start": 5
+      },
+      {
+        "dataset": "ds005507",
+        "events_files": 184,
+        "people_with_accepted_intervals": 183,
+        "people_with_at_least_290_seconds": 183,
+        "candidate_rest_hours": 15.249625555555555,
+        "files_with_seqLearning_start": 9
+      },
+      {
+        "dataset": "ds005508",
+        "events_files": 322,
+        "people_with_accepted_intervals": 322,
+        "people_with_at_least_290_seconds": 321,
+        "candidate_rest_hours": 26.78834,
+        "files_with_seqLearning_start": 5
+      },
+      {
+        "dataset": "ds005509",
+        "events_files": 329,
+        "people_with_accepted_intervals": 328,
+        "people_with_at_least_290_seconds": 327,
+        "candidate_rest_hours": 27.316094999999997,
+        "files_with_seqLearning_start": 10
+      },
+      {
+        "dataset": "ds005510",
+        "events_files": 135,
+        "people_with_accepted_intervals": 135,
+        "people_with_at_least_290_seconds": 134,
+        "candidate_rest_hours": 11.244257222222222,
+        "files_with_seqLearning_start": 3
+      },
+      {
+        "dataset": "ds005511",
+        "events_files": 370,
+        "people_with_accepted_intervals": 366,
+        "people_with_at_least_290_seconds": 364,
+        "candidate_rest_hours": 30.405029444444445,
+        "files_with_seqLearning_start": 6
+      },
+      {
+        "dataset": "ds005512",
+        "events_files": 223,
+        "people_with_accepted_intervals": 221,
+        "people_with_at_least_290_seconds": 215,
+        "candidate_rest_hours": 18.277238333333333,
+        "files_with_seqLearning_start": 10
+      },
+      {
+        "dataset": "ds005514",
+        "events_files": 269,
+        "people_with_accepted_intervals": 265,
+        "people_with_at_least_290_seconds": 263,
+        "candidate_rest_hours": 22.05488777777778,
+        "files_with_seqLearning_start": 6
+      },
+      {
+        "dataset": "ds005515",
+        "events_files": 479,
+        "people_with_accepted_intervals": 475,
+        "people_with_at_least_290_seconds": 470,
+        "candidate_rest_hours": 39.376824444444445,
+        "files_with_seqLearning_start": 17
+      },
+      {
+        "dataset": "ds005516",
+        "events_files": 283,
+        "people_with_accepted_intervals": 274,
+        "people_with_at_least_290_seconds": 274,
+        "candidate_rest_hours": 22.832787777777774,
+        "files_with_seqLearning_start": 7
+      }
+    ],
+    "totals": {
+      "events_files": 2880,
+      "people_with_accepted_intervals": 2853,
+      "people_with_at_least_290_seconds": 2834,
+      "candidate_rest_hours": 237.13340666666667,
+      "files_with_seqLearning_start": 82
+    }
+  },
+  "india_tanzania": {
+    "dataset": "ds007358",
+    "source": "https://codeload.github.com/OpenNeuroDatasets/ds007358/tar.gz/e66707eacf8836d009497ae836eb5fbc434af0c2",
+    "metadata_archive_bytes": 1395847,
+    "sha256": "23a0f204b2f5927a337b31bfd3f8a22d5abbcacc319913d0ed41331d7a0fb824",
+    "task_counts_hours": {
+      "ec": {
+        "records": 2000,
+        "hours": 108.13742296006944,
+        "min_seconds": 2.9921875,
+        "max_seconds": 376.9921875
+      },
+      "eo": {
+        "records": 2000,
+        "hours": 106.46242296006945,
+        "min_seconds": 5.9921875,
+        "max_seconds": 368.9921875
+      },
+      "pc": {
+        "records": 2000,
+        "hours": 61.53520073784722,
+        "min_seconds": 1.9921875,
+        "max_seconds": 1201.9921875
+      }
+    },
+    "sample_channel_names": [
+      "TIME_STAMP_s",
+      "TIME_STAMP_ms",
+      "OR_TIME_STAMP_s",
+      "OR_TIME_STAMP_ms",
+      "COUNTER",
+      "INTERPOLATED",
+      "Fp1",
+      "AF3",
+      "F7",
+      "F5",
+      "FC3",
+      "FC2",
+      "F6",
+      "F8",
+      "AF4",
+      "Fp2",
+      "HighBitFlex",
+      "SaturationFlag",
+      "RAW_CQ",
+      "BATTERY",
+      "BATTERY_PERCENT",
+      "MarkerIndex",
+      "MarkerType",
+      "MarkerValueInt",
+      "MARKER_HARDWARE",
+      "CQ_Fp1",
+      "CQ_AF3",
+      "CQ_F7",
+      "CQ_F5",
+      "CQ_FC3",
+      "CQ_FC2",
+      "CQ_F6",
+      "CQ_F8",
+      "CQ_AF4",
+      "CQ_Fp2",
+      "CQ_Overall",
+      "EQ_SampleRateQua",
+      "EQ_OVERALL",
+      "EQ_Fp1",
+      "EQ_AF3",
+      "EQ_F7",
+      "EQ_F5",
+      "EQ_FC3",
+      "EQ_FC2",
+      "EQ_F6",
+      "EQ_F8",
+      "EQ_AF4",
+      "EQ_Fp2",
+      "CQ_CMS",
+      "CQ_DRL"
+    ],
+    "rest_hours": 214.59984592013888,
+    "participant_metadata": {
+      "people": 2000,
+      "site_counts": {
+        "India": 1000,
+        "Tanzania": 1000
+      },
+      "exact_age_nonmissing": 0,
+      "age_group_nonmissing": 1915,
+      "mhq_score_nonmissing": 1932,
+      "age_group_values_require_normalization": true
+    },
+    "access_probe": {
+      "method": "HTTP HEAD; one EDF file, no EEG samples downloaded",
+      "OpenNeuro_S3_status": 200,
+      "NEMAR_status": 200,
+      "all_files_verified": false
+    }
+  },
+  "lemon": {
+    "raw_directory_people": 220,
+    "nominal_minutes_per_person": 16,
+    "nominal_hours": 58.666666666666664,
+    "source": "https://ftp.gwdg.de/pub/misc/MPI-Leipzig_Mind-Brain-Body-LEMON/",
+    "evidence": "Directory audit in eeg_age_cognition_metadata_audit_20261025.json; nominal protocol duration, not summed recording headers."
+  },
+  "planning_totals": {
+    "core_people_summed_across_studies": 5940,
+    "core_hours_dortmund_pre_only": 654.6750025868056,
+    "core_hours_all_dortmund_rest": 739.5675025868055,
+    "core_datasets": [
+      "HBN eleven OpenNeuro releases",
+      "ds007358",
+      "ds005385",
+      "LEMON",
+      "ds003775",
+      "ds004148",
+      "ds004504"
+    ],
+    "conditional_tdbrain_people_published_2022": 1274,
+    "conditional_tdbrain_sessions_published_2022": 1346,
+    "conditional_tdbrain_nominal_hours": 89.73333333333333,
+    "core_plus_tdbrain_people": 7214,
+    "core_plus_tdbrain_hours_pre_only": 744.4083359201389,
+    "core_plus_tdbrain_hours_all_rest": 829.3008359201389
+  },
+  "caveats": [
+    "HBN participant IDs deduplicated across eleven releases: 2880 file-listed unique people, 2853 with intervals accepted by the conservative event parser. No raw/derivative mirrors counted twice.",
+    "Cross-study participant overlap has not been individually resolved; summed counts assume distinct cohorts.",
+    "Hours mix annotation-derived HBN intervals, JSON RecordingDuration elsewhere, and nominal LEMON protocol duration.",
+    "Dortmund post-acquisition recordings are resting state after a cognitive battery; preserve that state covariate or use pre-only sensitivity analysis.",
+    "Public India–Tanzania subset has 6000 files but only 4000 ec/eo files qualify; pc is an experimental task and excluded.",
+    "In sampled India–Tanzania sidecar, telemetry and time stamps are labeled EEG; select true scalp channels explicitly. Sample montage differs from 16-channel parent paper; do not blindly assume uniform hardware or montage.",
+    "SFARI ds006780 has 131 people with rest files versus 130 rest flags in prior participants metadata audit; it is excluded from the core sum pending reconciliation.",
+    "TDBRAIN is access-controlled via DUA; 2022 publication count does not verify current V3 file count or approval.",
+    "Holdout cohorts and all their visits must be reserved before pretraining; usable training totals will therefore be smaller."
+  ]
+}

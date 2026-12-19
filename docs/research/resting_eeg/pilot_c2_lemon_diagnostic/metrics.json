@@ -1,0 +1,55 @@
+{
+  "analysis": "exploratory_within_LEMON",
+  "independent_people": 213,
+  "class_counts": {
+    "M": 134,
+    "F": 79
+  },
+  "pooled_oof": {
+    "balanced_accuracy": 0.6232287927451351,
+    "auc": 0.6711694691101454,
+    "confusion_true_by_predicted_M_F": [
+      [
+        89,
+        45
+      ],
+      [
+        33,
+        46
+      ]
+    ],
+    "recall_M": 0.664179104477612,
+    "recall_F": 0.5822784810126582,
+    "ba_numerator": 13195,
+    "ba_denominator": 21172,
+    "positive_class": "F"
+  },
+  "permutation_null": {
+    "permutations": 999,
+    "mean_BA": 0.5030887679669089,
+    "quantiles_linear": {
+      "0.025": 0.41191904402040436,
+      "0.5": 0.5039675042508974,
+      "0.975": 0.5856579444549405
+    },
+    "tail_greater_or_equal": 1,
+    "one_sided_p_plus_one": 0.002
+  },
+  "observed_minus_null_mean_BA": 0.12014002477822616,
+  "supports_within_LEMON_predictability": true,
+  "checks": {
+    "unique_participant_ids": 213,
+    "oof_predictions_per_person": 1,
+    "observed_validation_sizes": [
+      43,
+      43,
+      43,
+      42,
+      42
+    ],
+    "train_validation_overlap": 0,
+    "observed_confusion_total": 213,
+    "fold_local_fits": 5000,
+    "within_age_label_counts_preserved_each_permutation": true
+  }
+}

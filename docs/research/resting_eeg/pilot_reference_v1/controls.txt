@@ -1,0 +1,16 @@
+SYNTHETIC ONLY. Positive margins in smooth grid: 24 / 24
+hidden variance 0 F / X rows, A B C columns [[0.918747 0.884059 0.858629]
+ [0.829234 0.747838 0.783458]] theta 0.02543
+hidden variance 0.25 F / X rows, A B C columns [[0.918747 0.884059 0.87736 ]
+ [0.829234 0.747838 0.806696]] theta 0.006699
+hidden variance 1 F / X rows, A B C columns [[0.918747 0.884059 0.897255]
+ [0.829234 0.747838 0.820301]] theta -0.013196
+hidden variance 4 F / X rows, A B C columns [[0.918747 0.884059 0.911373]
+ [0.829234 0.747838 0.826618]] theta -0.027314
+hidden variance 16 F / X rows, A B C columns [[0.918747 0.884059 0.916713]
+ [0.829234 0.747838 0.82855 ]] theta -0.032654
+Base synthetic diagnostic margin: 0.026084098311919823
+Focal perturbation at y = -4 margins [0.026158, 0.027426, 0.027685, 0.02162]
+Focal perturbation at y = 4 margins [0.026516, 0.03075, 0.02787, 0.017532]
+.                                                                        [100%]
+1 passed in 0.53s

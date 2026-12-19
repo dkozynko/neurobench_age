@@ -1,0 +1,124 @@
+{
+  "candidate": "C2",
+  "protocol": "v1",
+  "decision": "невизначено",
+  "definitions": {
+    "unit": "one person, one prediction per arm, F positive at probability >=0.5",
+    "primary": "LEMON test BA(adapted) minus BA(source-only), proportion units",
+    "balanced_accuracy": "(recall_M + recall_F)/2; chance = 0.5",
+    "auc": "ROC area using the unthresholded F probabilities, descriptive",
+    "uncertainty": "Paired test-person bootstrap within M/F, 10000 draws with replacement, percentile 95% CI, seed 20261201. Conditional on the fixed source fit and calibration cohort.",
+    "negative_control": "Permute LEMON test labels within published young/old age groups, keeping both group prevalence and adapted predictions fixed. Upper-tail Monte Carlo p includes ties and the plus-one correction.",
+    "worst_case_test_BA_halfwidth": "0.49 * sqrt(1/nM + 1/nF); required <=0.10"
+  },
+  "source_only": {
+    "balanced_accuracy": 0.4830076465590484,
+    "auc": 0.4342962333616539,
+    "confusion_true_by_predicted_M_F": [
+      [
+        45,
+        62
+      ],
+      [
+        30,
+        36
+      ]
+    ],
+    "BA_CI95": [
+      0.4072500708014727,
+      0.5594024355706598
+    ]
+  },
+  "adapted": {
+    "balanced_accuracy": 0.4692721608609459,
+    "auc": 0.4157462475219485,
+    "confusion_true_by_predicted_M_F": [
+      [
+        68,
+        39
+      ],
+      [
+        46,
+        20
+      ]
+    ],
+    "BA_CI95": [
+      0.39981591617105633,
+      0.5409940526762956
+    ]
+  },
+  "primary": {
+    "estimate": -0.013735485698102456,
+    "CI95": [
+      -0.0790144435004248,
+      0.049915038232795195
+    ]
+  },
+  "independent_people": {
+    "HBN_source": 163,
+    "LEMON_calibration": 40,
+    "LEMON_test": 173
+  },
+  "role_id_sha256": {
+    "HBN_source": "60663678b46a00dbdb847a13d3eb4301a5106a507b136b611139f4785b41e2c0",
+    "LEMON_calibration": "4a859d90353a93feeeef9019edf543e13b6f73eeb8877f17e171ce6cbabd00d0",
+    "LEMON_test": "86340ab35d623865424e6c37c8d26ef51374ce5eb2411516346e224d6a327950"
+  },
+  "integrity": "Valid shapes, finite SPD matrices, unique IDs and signal hashes, disjoint participant roles.",
+  "source_class_counts": {
+    "M": 112,
+    "F": 51
+  },
+  "within_source_oof": {
+    "balanced_accuracy": 0.6067051820728291,
+    "auc": 0.6953781512605043,
+    "confusion_true_by_predicted_M_F": [
+      [
+        81,
+        31
+      ],
+      [
+        26,
+        25
+      ]
+    ]
+  },
+  "test_class_counts": {
+    "M": 107,
+    "F": 66
+  },
+  "paired_discordance": {
+    "M": {
+      "only_adapted_correct": 23,
+      "only_source_only_correct": 0
+    },
+    "F": {
+      "only_adapted_correct": 0,
+      "only_source_only_correct": 16
+    }
+  },
+  "negative_control": {
+    "fixed_prediction_age_stratified_label_permutations": 9999,
+    "seed": 20261202,
+    "test_counts_by_age_group": {
+      "young": {
+        "M": 80,
+        "F": 36
+      },
+      "old": {
+        "M": 27,
+        "F": 30
+      }
+    },
+    "null_mean_BA": 0.5122006394918733,
+    "null_central_95pct_BA": [
+      0.44477485131690736,
+      0.5795100538091192
+    ],
+    "one_sided_p": 0.9112
+  },
+  "worst_case_test_BA_halfwidth": 0.07669292028292865,
+  "decision_reason": "Directional decision criteria were not met.",
+  "protocol_sha256": "3f9947ca1a1c0cb8a61cf14cd325499cf2b688a8710c6e4ae0fa3e195d478a3f",
+  "config_sha256": "107b8009648290f6f6860db5ddeb31cee76dbd761d031dd7ea027fd8ffcaf748"
+}
