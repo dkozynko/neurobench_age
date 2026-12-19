@@ -1,0 +1,21 @@
+{
+  "stage": "D",
+  "run": "d02",
+  "status": "completed",
+  "attempted": 109,
+  "decoded": 109,
+  "continuous_seconds": 6648.0,
+  "network_bytes": 0,
+  "output_sha256": {
+    "data/20261219-peak/d02/access.jsonl": "a5a4858f38b773cdce7eff86dbc51cc120cd47372c124e9f01e3cc48fb3f763c",
+    "data/20261219-peak/d02/bootstrap.npy": "2a3df777d01c709fb766313d23b6946cb2b18b655196d945998a35786f018aec",
+    "data/20261219-peak/d02/units.jsonl": "2124ecfc27bc1f6e51530fa1b14a2ac82b38174c3b0bd945225a773187b132ab",
+    "research/cycles/20261219-peak/runs/d02/STARTED": "7edb4c85d1141d0ca690ca86e14e25d7c95c8b30d146586be0c2c0b9c16af6eb",
+    "research/cycles/20261219-peak/runs/d02/controls.txt": "55493507b7aa18a8cc82091b1ff98b8c42bd6ab2fff3e518139c9c364bccb147",
+    "research/cycles/20261219-peak/runs/d02/estimate.json": "ebd59afafe8aaa2c278fd5e1eff49317f317579aef9460fe142e7e1a66dcb163",
+    "research/cycles/20261219-peak/runs/d02/inputs.json": "cfc570538a184b53d6cbb3b479679da128861637ea744194010e7af6ffb96193",
+    "research/cycles/20261219-peak/runs/d02/results.json": "782c29452c29c26d9b38c8d5693f88b29d9271a83a8314bb889269c3cfa5e7c6"
+  },
+  "finished_utc": "2026-12-19T14:07:10.720162+00:00",
+  "elapsed_s": 8.64006045809947
+}

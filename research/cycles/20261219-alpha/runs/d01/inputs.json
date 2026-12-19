@@ -1,0 +1,27 @@
+{
+  "stage": "D",
+  "run": "d01",
+  "command": "rtk proxy .venv/bin/python -B scripts/run_eeg_alpha.py",
+  "tests": ".venv/bin/python -B -m pytest -q -p no:cacheprovider tests/test_eeg_alpha.py",
+  "test_seconds": 1.491919666994363,
+  "python": "3.13.11",
+  "numpy": "2.5.2",
+  "scipy": "1.18.1",
+  "system": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "seed": 2026121902,
+  "bootstrap_draws": 9999,
+  "timeout_s": 250,
+  "input_sha256": {
+    "scripts/run_eeg_alpha.py": "5d6a1e9605af0b3a3036ef91cb0a3f220879db900a08d8895cfc9217168c8b91",
+    "tests/test_eeg_alpha.py": "1d64d06ffda1c95e804e5909d47efffc3410b066822e7122c6e10f6acb31243b",
+    "research/cycles/20261219-alpha/log.md": "5d615cf463895e594887f3591e9275e83b52dae03ee859b074f5829c00f53006",
+    "research/cycles/20261219-alpha/runs/m01/summary.json": "700e3f32f0bfb38854b78dbcc7064009a9fb8be6ad6ceaedf34a084907860c2b",
+    "data/20261219-alpha/m01/D.csv": "1d839e1b146d4cdf10c55ab0e201b8ac2e97cd9de8b89c36a9d55df724aba9bc",
+    "data/20261219-alpha/m01/roles.csv": "72f3675d23fbf51f9e38a7ec8b25985ab7067e7174721c5592ba6adbcf6e2baf",
+    "docs/research/resting_eeg/pilot_reference_v1/freeze.json": "d1a56bb7aff638278ccceb15ced5740189ceb170e04d81319da5388aca4ecb1d",
+    "research/cycles/20261219-alpha/runs/d01/controls.txt": "0f18846f02505ee432787dbe3891961c1d8a1fbe2c82d1b7deb7e21dde073c5c",
+    "scripts/run_eeg_reference.py": "a99ad3872d2ba0456520c49cfd20d6d21a5cb7c960fe3812b52c152f4d0fa6a8",
+    "scripts/download_eeg_reference.py": "da37286e6cdd3a16b2bac9eb742570dc0c1caf118ec11c832d11a592200d3368",
+    "scripts/eeg_reference_audit.py": "a8d9c3b2da3a962f3551ed156077bce98d2a08cbf5e773d2b6fc8096dd5bdfd7"
+  }
+}

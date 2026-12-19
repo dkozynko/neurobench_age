@@ -1,0 +1,28 @@
+{
+  "tests_command": "rtk proxy .venv/bin/python -B -c 'import subprocess,sys;subprocess.run([sys.executable,\"-B\",\"-m\",\"pytest\",\"-q\",\"-p\",\"no:cacheprovider\",\"tests/test_eeg_alpha_r.py\"],timeout=25,check=True)'",
+  "test_exit": 0,
+  "test_stdout": ".......                                                                  [100%]\n7 passed in 0.58s\n",
+  "tests_wall_s": 0.717888042,
+  "tests_budget_s": 60,
+  "tests_before_R": true,
+  "run_exit": 0,
+  "run_elapsed_s": 58.21976066706702,
+  "charged_s_including_tests_and_startup": 60,
+  "attempts": 1,
+  "retries": 0,
+  "scope": "Only R signals. No D or T signal requests or reads.",
+  "access": "128 paired-condition EDF files, one header and one non-overlapping central signal range each. 256 distinct completed HTTP 206 responses. ETag matched both requests, S3 version ID checked where present. Size and Content-Range matched the R manifest.",
+  "response_body_bytes": 808552688,
+  "estimated_http_header_bytes": 134670,
+  "estimated_inbound_http_bytes": 808687358,
+  "reserved_http_bytes": 875661552,
+  "limitations": "HTTP header sizes reconstructed from status lines and fields. Range checks do not verify whole-file hashes. Intervals are pointwise, resampling participant pairs.",
+  "local": "data/20261219-alpha/r01/",
+  "raw_sha256_log": "access.jsonl",
+  "sha256": {
+    "STARTED": "544fe4ef5acac984fd5983435ed2f0de84060450499c50fbc151ef6f301700a5",
+    "inputs.json": "bdaf6ab5ad8de50d1abd61dae5f147fdfe0c53dd6a6003ec1ae55d44c7661270",
+    "estimate.json": "d6d57fcdd8e5d41d1041841e0d631a76aa3683f2cf24412a32a96d88a3475007",
+    "results.json": "cdd27f60fa1611ed3b4183f4be428a1ea34552ffef06b0f0e1b9e3d56e06197c"
+  }
+}

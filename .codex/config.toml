@@ -1,0 +1,5 @@
+web_search = "live"
+
+[mcp_servers.consensus]
+url = "https://mcp.consensus.app/mcp"
+enabled_tools = ["search", "get_full_text", "get_citations", "get_references"]

@@ -1,0 +1,103 @@
+{
+  "run": "m02",
+  "version": 1,
+  "python": "3.13.7",
+  "command": "rtk proxy timeout 45 python3 -B research/cycles/20261219-peak/runs/m02/manifests.py",
+  "script_sha256": "e8556332403a46434e022176355ff94bf958281e991c6527535b025020b592c3",
+  "log_first_5034_bytes_sha256": "6a329feb14ecc718ba9d31bd27af2292b7a8116eded58e8dff5065682e09bcc5",
+  "inputs_sha256": {
+    "research/cycles/20261219-alpha/runs/m01/summary.json": "700e3f32f0bfb38854b78dbcc7064009a9fb8be6ad6ceaedf34a084907860c2b",
+    "data/20261219-alpha/m01/D.csv": "1d839e1b146d4cdf10c55ab0e201b8ac2e97cd9de8b89c36a9d55df724aba9bc",
+    "data/20261219-alpha/m01/roles.csv": "72f3675d23fbf51f9e38a7ec8b25985ab7067e7174721c5592ba6adbcf6e2baf",
+    "data/20261219-alpha/m01/tree.tar.gz": "e67dcb5e9b14d7eb18796e463e9b089ee2edaeacd4a988bd7d4e3d94b2b26a4c"
+  },
+  "D_version": "EEGMMIDB 1.0.0",
+  "D_scope": "R02 EC",
+  "D_excluded_EO_files": 109,
+  "DOI": "doi:10.18112/openneuro.ds005385.v1.0.3",
+  "commit": "6a558cd5852503e66df9ac7fdac2f3a7f4ed5f12",
+  "BIDS": "1.9.0",
+  "license": "CC0",
+  "seed": "2026121903",
+  "ordering": "sha256(UTF8(seed + \"|\" + sub-ID)) ascending",
+  "eligible_prior_unused": 464,
+  "Dortmund_roles": {
+    "R": 100,
+    "T": 160,
+    "unused": 204,
+    "excluded_R": 64,
+    "excluded_T": 80
+  },
+  "Dortmund_scope": "ses-1 acq-pre EyesClosed only. Roles apply to all visits and conditions.",
+  "unique_annex_SHA256E": 3264,
+  "combined_unique_EDF_hashes": 3482,
+  "exact_duplicate_EDF_hashes": 0,
+  "exact_ID_overlap": 0,
+  "physical_identity_and_family_links": "unknown",
+  "channels": 64,
+  "O1_O2_indices_zero_based": [
+    28,
+    30
+  ],
+  "sample_rate_Hz": 1000,
+  "units": "µV",
+  "reference": "FCz",
+  "assumed_header_bytes": 16896,
+  "assumed_Dortmund_bytes_per_second": 130000,
+  "planned_maximum_blocks_per_file": 49,
+  "assumed_one_second_blocks": true,
+  "HTTP_reserve_per_response": 262144,
+  "maximum_http_bytes": 1796907840,
+  "access_time_unknown": true,
+  "post_QC_N_unknown": true,
+  "EDF_headers_read": 0,
+  "raw_bytes_read": 0,
+  "EDF_checksums_verified_against_raw": false,
+  "network_bytes": 0,
+  "deviations": [],
+  "manifests": {
+    "D": {
+      "path": "data/20261219-peak/m02/D.csv",
+      "rows": 109,
+      "sha256": "7b46578b55a623f5eb28a5b926e1b1b0bc92b5214737d4c72f8e51a3c898cd83",
+      "full_bytes": 139056384,
+      "seconds_inferred": 6648,
+      "seconds_min_inferred": 60,
+      "seconds_max_inferred": 61,
+      "selected_seconds": 5232,
+      "assumed_bytes_per_second": 20640,
+      "fs": 160,
+      "channels": 64
+    },
+    "roles": {
+      "path": "data/20261219-peak/m02/roles.csv",
+      "rows": 608,
+      "sha256": "2b0939013cb7fb95b58ff5736941149d842fdc956805be5747ef661c5d02a126"
+    },
+    "R": {
+      "path": "data/20261219-peak/m02/R.csv",
+      "rows": 100,
+      "sha256": "aa5194b5e6488ab357abc8629936ece9c80c4ffbab6c8aa6d9dd2990c427b5e7",
+      "full_bytes": 2466229600,
+      "seconds_min": 181,
+      "seconds_max": 289,
+      "seconds_total": 18907,
+      "selected_seconds": 4800,
+      "one_extra_second_inferred": 51,
+      "maximum_http_bytes": 691118400
+    },
+    "T": {
+      "path": "data/20261219-peak/m02/T.csv",
+      "rows": 160,
+      "sha256": "60c99c7d455c6061d32efd2d8ac0e257c7bc45641e533b1655910c75866e4252",
+      "full_bytes": 3879953360,
+      "seconds_min": 60,
+      "seconds_max": 281,
+      "seconds_total": 29747,
+      "selected_seconds": 7680,
+      "one_extra_second_inferred": 78,
+      "maximum_http_bytes": 1105789440
+    }
+  },
+  "elapsed_seconds": 0.3907469171099365
+}

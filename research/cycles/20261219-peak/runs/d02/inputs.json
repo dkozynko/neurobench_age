@@ -1,0 +1,33 @@
+{
+  "stage": "D",
+  "run": "d02",
+  "command": "rtk proxy timeout 360 .venv/bin/python -B scripts/run_eeg_peak.py",
+  "tests": ".venv/bin/python -B -m pytest -q -p no:cacheprovider tests/test_eeg_peak.py",
+  "test_seconds": 1.5762395830824971,
+  "python": "3.13.11",
+  "numpy": "2.5.2",
+  "scipy": "1.18.1",
+  "pytest": "9.1.1",
+  "system": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "phase_seed": 2026121904,
+  "phase_stream": "PCG64(SeedSequence([phase_seed, 0, index_before_QC]))",
+  "surrogate_count": 399,
+  "bootstrap_rng": "PCG64",
+  "bootstrap_seed": 2026121905,
+  "bootstrap_draws": 9999,
+  "timeout_s": 360,
+  "test_timeout_s": 40,
+  "input_sha256": {
+    "scripts/run_eeg_peak.py": "2f277cfb03f3312ae0e83e49171ebad8315f62e8f0a66622590b21e413aff790",
+    "tests/test_eeg_peak.py": "0226c1f2dd7741838c11adf43bebd2a2c4171892b1a938ea11af617dd078f1e2",
+    "research/cycles/20261219-peak/log.md": "243a1e11731a1dc72642ca23ce26852668eb0d5e103897968041a6c8ad1ff278",
+    "research/cycles/20261219-peak/runs/m02/summary.json": "4396e213f60739f67a3cabcc7a26641014fadcd6bde18b6049ce65113186524a",
+    "data/20261219-peak/m02/D.csv": "7b46578b55a623f5eb28a5b926e1b1b0bc92b5214737d4c72f8e51a3c898cd83",
+    "research/cycles/20261219-peak/runs/d02/controls.txt": "55493507b7aa18a8cc82091b1ff98b8c42bd6ab2fff3e518139c9c364bccb147",
+    "research/cycles/20261219-peak/runs/d02/STARTED": "7edb4c85d1141d0ca690ca86e14e25d7c95c8b30d146586be0c2c0b9c16af6eb",
+    "scripts/run_eeg_alpha.py": "5d6a1e9605af0b3a3036ef91cb0a3f220879db900a08d8895cfc9217168c8b91",
+    "scripts/run_eeg_reference.py": "a99ad3872d2ba0456520c49cfd20d6d21a5cb7c960fe3812b52c152f4d0fa6a8",
+    "scripts/download_eeg_reference.py": "da37286e6cdd3a16b2bac9eb742570dc0c1caf118ec11c832d11a592200d3368",
+    "scripts/eeg_reference_audit.py": "a8d9c3b2da3a962f3551ed156077bce98d2a08cbf5e773d2b6fc8096dd5bdfd7"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "budget_seconds": 300,
+  "wall_seconds_including_imports": 5.989723,
+  "charged_seconds": 6,
+  "tests_before_exclusive_marker": true,
+  "pytest": "9.1.1",
+  "test_timeout_seconds": 40,
+  "exit_code": 0,
+  "attempts": 1,
+  "access": "D only. For each of 218 listed files one SHA-256 verification and one read_edf decode. No R or T signals or EDF headers.",
+  "network_bytes": 0,
+  "uncertainty": "Pointwise percentile intervals, PCG64 paired participant resampling. SD uses n-1.",
+  "sha256": {
+    "STARTED": "36ab1eee7d9b863ed75c3107c0b4248f105d136e8871016ca5baf87e31445a5f",
+    "controls.txt": "0f18846f02505ee432787dbe3891961c1d8a1fbe2c82d1b7deb7e21dde073c5c",
+    "inputs.json": "c9e3acc03fe46ec7943587541c0a41e12a5cdff23fde9aff0d5a921d885c2527",
+    "estimate.json": "db5078e88c9760d170026d75709da708764ffc2d8fc7c598be95da60c79ff033",
+    "results.json": "31a95b38a56df5fac67beda2a8f8ca05c92502454b9744466d784f62218eabe1"
+  }
+}

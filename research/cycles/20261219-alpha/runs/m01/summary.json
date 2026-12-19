@@ -1,0 +1,85 @@
+{
+  "run": "m01",
+  "version": 1,
+  "python": "3.13.7",
+  "script_sha256": "c33b239b76305cdf1bf26f4a0db413c8a06866c77dcbb9cda896e6550ddfa695",
+  "command": "rtk proxy python3 -B research/cycles/20261219-alpha/runs/m01/manifests.py",
+  "D_source": "docs/research/resting_eeg/pilot_reference_v1/qc.csv",
+  "D_version": "EEGMMIDB 1.0.0",
+  "D_columns": [
+    "id",
+    "path",
+    "run",
+    "condition",
+    "bytes",
+    "edf_sha256"
+  ],
+  "archive": "data/20261219-alpha/m01/tree.tar.gz",
+  "archive_sha256": "e67dcb5e9b14d7eb18796e463e9b089ee2edaeacd4a988bd7d4e3d94b2b26a4c",
+  "archive_bytes": 1142514,
+  "commit": "6a558cd5852503e66df9ac7fdac2f3a7f4ed5f12",
+  "DOI": "doi:10.18112/openneuro.ds005385.v1.0.3",
+  "BIDS": "1.9.0",
+  "license": "CC0",
+  "raw_bytes_read": 0,
+  "EDF_headers_read": 0,
+  "seed": "2026121901",
+  "ordering": "sha256(UTF8(seed + \"|\" + sub-ID)) ascending",
+  "paired": 608,
+  "unused": 464,
+  "ses2_ids": 208,
+  "participant_columns": [
+    "participant_id",
+    "sex",
+    "age",
+    "handedness",
+    "session1",
+    "late_ses1",
+    "session2",
+    "late_ses2"
+  ],
+  "physical_identity_and_family_links": "unknown",
+  "unique_annex_SHA256E": 3264,
+  "exact_duplicate_EDF_hashes": 0,
+  "exact_ID_overlap": 0,
+  "scope": "ses-1, acq-pre, EyesOpen and EyesClosed",
+  "QC_exclusions": 0,
+  "EDF_checksums_verified_against_raw": false,
+  "channels": 64,
+  "O1_O2_indices_zero_based": [
+    28,
+    30
+  ],
+  "sample_rate_Hz": 1000,
+  "units": "µV",
+  "reference": "FCz",
+  "manifests": {
+    "D": {
+      "path": "data/20261219-alpha/m01/D.csv",
+      "rows": 218,
+      "sha256": "1d839e1b146d4cdf10c55ab0e201b8ac2e97cd9de8b89c36a9d55df724aba9bc"
+    },
+    "roles": {
+      "path": "data/20261219-alpha/m01/roles.csv",
+      "rows": 608,
+      "sha256": "72f3675d23fbf51f9e38a7ec8b25985ab7067e7174721c5592ba6adbcf6e2baf"
+    },
+    "R": {
+      "path": "data/20261219-alpha/m01/R.csv",
+      "rows": 128,
+      "sha256": "71e9e950474a1d9fe24adbec875877b2f5bb6aff38368a3c3b9974202f949296",
+      "seconds_min": 181,
+      "seconds_max": 277,
+      "full_bytes": 3135552688
+    },
+    "T": {
+      "path": "data/20261219-alpha/m01/T.csv",
+      "rows": 160,
+      "sha256": "aa739cc096bbf27f89511bd0ef69639d4fc7d8f9e06126ff754d5cc67be5aaf2",
+      "seconds_min": 180,
+      "seconds_max": 239,
+      "full_bytes": 3890743360
+    }
+  },
+  "build_seconds": 6.459471832960844
+}
